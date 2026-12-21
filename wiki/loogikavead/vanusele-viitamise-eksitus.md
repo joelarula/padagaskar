@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Age"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Age"
 loogikavea_nimi: "Vanusele viitamise eksitus"
 ingliskeelne_nimi: "Argument from Age"
 keel: "eesti"
@@ -7,35 +8,36 @@ keel: "eesti"
 
 # Vanusele viitamise eksitus
 
-Loogikaviga, mis põhineb eksiarvamusel, et eelmistel põlvkondadel või muistsetel inimestel oli tänapäeva inimesest suurem tarkus. Selle tulemusel peetakse vanu ütlusi, traditsioonilisi uskumusi või "muistsete tarkust" automaatselt tõesemaks või väärtuslikumaks, arvestamata uusi teadmisi ja teaduse arengut.
+(tuntud ka kui: muistsete tarkus)
 
-Inimestel on kalduvus romantiseerida minevikku ja omistada ebamäärastele või segastele ajaloolistele tekstidele sügavat tähendust, mida tänapäevaste tekstide puhul peetaks mõttetuks.
+*Ingliskeelsed nimetused: Argument from Age, wisdom of the ancients*
 
-Tuntud ka kui: *muistsete tarkus*, *esivanemate tarkus*.
+**Kirjeldus:**
+Eksiarvamus, et eelmistel põlvkondadel oli tänapäeva inimesest suurem tarkus, mistõttu sellele tarkusele tuginevaid järeldusi peetakse tõeseks või tõesemaks, kui need tegelikult on.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Isik 1 väidab, et Y on tõene.
-Isik 1 oli muistne müstik (või lugupeetud vanema põlvkonna esindaja).
-Seetõttu on Y tõene.
+Isik 1 ütleb, et Y on tõene.
 
-### Näide #1
-"Swami Patooty kirjutas juba 6. sajandil: 'Enese teadmine on ühel päeval enese teadmine.' Milline sügav pärl! Tänapäeval enam sellist tarkust ei kohta."
+Isik 1 oli muistne müstik.
 
-**Selgitus:** See ütlus on ebamäärane ja sisuliselt tühi. Kui keegi ütleks seda täna sotsiaalmeedias, peetaks seda arusaamatuks hämamiseks. Kuna aga autor on 1500 aastat tagasi elanud "tark", kipuvad inimesed sellesse ise tähendust sisse lugema ja seda sügavaks pidama.
+Seega on Y tõene.
 
-### Näide #2
-"Minu vanaema ütles alati, et tervise hoidmiseks tuleb igal hommikul süüa muna ja peekonit. Tema elas 90-aastaseks, seega peab tal õigus olema."
+**Näide 1:**
 
-**Selgitus:** Kuigi vanaema nõuanne võib olla heatahtlik, ei tee tema vanus seda teaduslikult tõeseks. Meil on tänapäeval kaks põlvkonda rohkem teaduslikke teadmisi toitumise ja tervise kohta, mida vanaemal ei olnud. Tema pikk eluiga võis tuleneda paljudest muudest teguritest (nt geenid, elustiil), mitte tingimata peekoni söömisest.
+> Swami Patooty kirjutas juba 6. sajandil: „Iseennast tunda tähendab ühel päeval ise tunda.“ Selliseid pärleid tänapäeval ei leia!
 
-### Erand
-See ei ole loogikaviga juhul, kui vanus ongi väite tõesuse kriteerium.
-*Näide: "See vein on parem kui teine, sest see on 20 aastat vana ja laagerdunud."*
+**Selgitus:** Tänapäevalgi on palju ütlusi, mis on sama mitmetimõistetavad, hämarad ja mõttetud kui need, mis raiuti kivisse 1500 aastat tagasi – erinevus on tajus. Eriti „vana tarkuse“ puhul kipume mitmetimõistetavusse tähendust sisse lugema seal, kus seda pole, või seal, kus autori kavatsetud tähendust on võimatu teada.
 
-### Nõuanne
-Austa vanemaid ja ajalugu, kuid ära unusta kriitilist mõtlemist. Isegi muistsed kreeklased ütlesid lollusi. Tarkus ei sõltu sünniaastast, vaid esitatud argumentide sisust ja tõendusmaterjalist. Vanad ütlused on sageli ajatud just seetõttu, et neisse saab igaüks lugeda sisse seda, mida ta parasjagu uskuda tahab.
+**Näide 2:**
+
+> Minu vanaema ütles mulle, et terve olemiseks peaksin igal hommikul hommikusöögiks peekonit ja mune sööma.
+
+**Selgitus:** Tundub poliitiliselt ebakorrektne vihjata, et vanemad põlvkonnad ei ole „targad“, kuid tõsiasi on, et tarkus ei ole tingimata vanuse funktsioon. Meil on kahe põlvkonna jagu teaduslikke teadmisi, mida meie vanavanematel ei olnud, ja maailm on viimase kahe põlvkonna jooksul üsna palju muutunud. Kuigi mõni nõuanne võib olla ajatu, põhines teine, näiteks näites toodud nõuanne, tolle aja uskumustel ja tuleks minema visata nagu tükiline piimapakk.
+
+**Erand:** Kui vanus on otseselt seotud väite tõesusega, nagu ütluses „Vein muutub vanusega paremaks“.
+
+**Lõbus fakt:** Isegi muistsed kreeklased ütlesid rumalaid asju.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument from Age." https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Age
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

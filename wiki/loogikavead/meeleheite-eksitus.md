@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Desperation"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Desperation"
 loogikavea_nimi: "Meeleheite eksitus"
 ingliskeelne_nimi: "Appeal to Desperation"
 keel: "eesti"
@@ -7,37 +8,48 @@ keel: "eesti"
 
 # Meeleheite eksitus
 
-See loogikaviga seisneb väites, et mingi lahendus või ettepanek on õige ja vajalik lihtsalt seetõttu, et olukord on kriitiline ja "midagi peab ju ette võtma". Pakutavat lahendust ei hinnata selle tõhususe või loogilisuse põhjal, vaid seetõttu, et see on "midagi", mida saab teha.
+*Ingliskeelne nimetus: Appeal to Desperation*
 
-Seda nimetatakse ka poliitikas sageli "poliitiku eksituseks":
-1. Me peame midagi tegema.
-2. See on midagi.
-3. Järelikult me peame seda tegema.
+**Kirjeldus:**
+Argumenteerimine, et sinu järeldus, lahendus või ettepanek on õige selle põhjal, et midagi tuleb teha, ja sinu lahendus on „midagi“.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Midagi tuleb ette võtta.
+Midagi tuleb teha.
+
 X on midagi.
-Seega tuleb X ette võtta.
 
-### Näide #1
-"Meie linna kuritegevus on kontrolli alt väljas! Me peame midagi ette võtma! Ma pakun, et keelustame kõikides avalikes parkides jäätise söömise. On ilmselge, et me ei saa niisama pealt vaadata, ja see on konkreetne samm, mida saame kohe astuda."
+Seega tuleb teha X.
 
-**Selgitus:** Selles näites ei ole toodud ühtegi seost jäätise söömise ja kuritegevuse vahel. Rõhutakse vaid meeleheitele ("me ei saa niisama pealt vaadata") ja pakutakse suvalist tegevust, et jätta muljet tegutsemisest.
+**Näide 1:**
 
-### Näide #2
-**Esimees:** "Esmaspäevaks on firmal raha otsas. Kas on ettepanekuid?"
-**Felix:** "Pakun, et võtame viimased säästud ja ostame loto pileteid. See on meie ainus šanss!"
-**Esimees:** "Kuna muid ettepanekuid pole, siis nii teemegi."
+> Need on meeleheitlikud ajad ja meeleheitlikud ajad nõuavad meeleheitlikke meetmeid. Seega teen ettepaneku hävitada kõik hülgepojad. On ilmne, et midagi tuleb teha, ja see on midagi.
 
-**Selgitus:** Meeleheitlik olukord ei muuda halba lahendust (lotopiletid) heaks. Sageli on tegevusetus või muude võimaluste ootamine parem kui ilmselgelt kahjulik tegevus, kuid meeleheite eksitus surub peale suvalise sammu astumise.
+**Selgitus:** Ei esitata ühtegi põhjust, miks peaksime hävitama kõik hülgepojad. Võib-olla on põhjus selles, et neil kõigil on viirus, mis levib inimkonnale ja tapab meid kõiki, võib-olla jätab kõigi hülgepoegade hävitamine inimestele rohkem kala või võib-olla on kõigi hülgepoegade hävitamine viis lõpetada hülgepoegade nuiadega tapmine – kuid ilma nende või mis tahes muude põhjusteta ei ole meil millelegi toetuda peale meeleheite, et midagi tuleb teha.
 
-### Erand
-Väga kriitilistes ja ajakriitilistes olukordades (nt päästetööd), kus igasugune viivitus tähendab kindlat hukkumist, võib ka ebatõenäoline lahendus olla parem kui mittemidagitegemine. Kuid ka sellisel juhul peaks lahendust valima parima võimaliku (mitte suvalise) ratsionaalse põhjenduse alusel.
+**Näide 2:**
 
-### Nõuanne
-Püüa vältida olukordi, kus meeleheide ja emotsioonid saavad mõistusest võitu. Meeleheitlikud ajad ei nõua "meeleheitlikke meetmeid", vaid hoopis kainet kaalumist, et mitte olukorda suvaliste sammudega veelgi hullemaks muuta.
+> Esimees: Esmaspäeval on meil raha otsas. Ettepanekuid?
+>
+> Felix: Teen ettepaneku võtta see raha, mis meil on, ja minna Disney Worldi.
+>
+> Esimees: Muid ettepanekuid?
+>
+> (vaikus)
+>
+> Esimees: Kuna muid ettepanekuid ei ole, siis Disney World.
+
+**Selgitus:** Meeleheitlikud ajad ei nõua tingimata mis tahes meedet meetme puudumise asemel. Paljudel juhtudel on tegevusetus parem kui halb tegevus. Allesjäänud raha kulutamine üle hinnatud karastusjookidele ja millelegi, mis paistab olevat vardas küpsetatud jaanalinnukoivad, ei pruugi olla tark valik – eriti kui asjasse on kaasatud investorid.
+
+**Näide (Eesti):**
+
+> Meie linna kuritegevus on kontrolli alt väljas! Me peame midagi ette võtma! Ma pakun, et keelustame kõigis avalikes parkides jäätise söömise. On ilmselge, et me ei saa niisama pealt vaadata, ja see on konkreetne samm, mida saame kohe astuda.
+
+**Selgitus:** Jäätise söömise ja kuritegevuse vahel ei näidata ühtegi seost. Rõhutakse vaid meeleheitele („me ei saa niisama pealt vaadata“) ja pakutakse suvalist tegevust, et jätta tegutsemise mulje.
+
+**Erand:** Mõnikord, eriti olukordades, kus aeg on piiratud, on mingi tegevuse ettevõtmine parem kui tegevusetus ja paremate põhjenduste puudumisel peab võib-olla leppima parima olemasoleva põhjusega. Kuid põhjus, ükskõik kui kehv, tuleks siiski esitada – mitte lihtsalt järeldus.
+
+**Nipp:** Tee oma parima, et vältida meeleheitlikke olukordi, kus emotsioon võtab väga sageli mõistuse üle juhtimise. Kuigi kõiki meeleheitlikke olukordi ei saa vältida, saab paljusid vältida korraliku planeerimise ja ettenägelikkusega.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Desperation." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Desperation
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

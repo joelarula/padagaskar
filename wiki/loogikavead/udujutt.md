@@ -1,47 +1,59 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Ambiguity-Fallacy"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Ambiguity-Fallacy"
 loogikavea_nimi: "Udujutt"
 ingliskeelne_nimi: "Ambiguity Fallacy"
 keel: "eesti"
-alternatiivsed_nimed:
-  - "mitmetimõistetavuse eksitus"
-  - "amfiboolia"
 ---
 
-# Udujutt (Mitmetimõistetavuse eksitus)
+# Udujutt
 
-Olukord, kus argumendis kasutatakse ebaselget sõna või väljendit, millel on mitu võimalikku tähendust, ning seejärel tehakse järeldus, mis toetub neist vaid ühele (sageli valele või liialdatud) tõlgendusele.
+(tuntud ka kui: mitmetimõistetav väide, amfiboolia, amfiboloogia, semantiline mitmetimõistetavus, ebamäärasus)
 
-See loogikaviga tekib siis, kui arutelu käigus muutub mõiste sisu või kui kasutatakse meelega ebamääraseid termineid, et jätta mulje tõest, mida tegelikult pole esitatud.
+*Ingliskeelsed nimetused: Ambiguity Fallacy, ambiguous assertion, amphiboly, amphibology, semantical ambiguity, vagueness*
 
-Tuntud ka kui: *amfiboolia*, *amfiboloogia*, *semantiline ebamäärasus*, *mitmetimõistetavuse eksitus*.
+**Kirjeldus:**
+Kui argumendis kasutatakse ebaselget, mitme tähendusega väljendit, mis seega järeldust ei toeta. Mõned ütlevad, et mitmetimõistetavuse eksituse alla käivad ka üksiksõnad, mis on tegelikult konkreetne eksituse vorm, mida tuntakse kui *[kahemõttelisust](mitmetahenduslikkuse-eksitus.md)*.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Esitatakse väide X, mis on mitmetimõistetav.
-Tehakse järeldus Y, mis tugineb väite X ühele võimalikule tõlgendusele.
+*Esitatakse väide X.*
 
-### Näide #1
-"Teadlased ütlevad, et meil on universumist 'hea arusaam'. Seega peavad nad täpselt teadma, millal ja kuidas universum alguse sai."
+*Y järeldatakse X-i mitmetimõistetava tõlgenduse põhjal.*
 
-**Selgitus:** Väljend "hea arusaam" on mitmetimõistetav. Teadlaste jaoks võib see tähendada üldiste füüsikaseaduste tundmist, kuid järeldus eeldab ekslikult, et "hea arusaam" tähendab absoluutset ja detailset teadmist kõige kohta.
+**Näide 1:**
 
-### Näide #2
-"Kõik elusolendid pärinevad teistest elusolenditest. Järelikult pidi ka esimene eluvorm pärinema mingilt elusolendilt. See elusolend on Jumal."
+> Öeldakse, et meil on universumist hea arusaam. Seega teame täpselt, kuidas see alguse sai ja millal.
 
-**Selgitus:** Siin on kaks mitmetimõistetavust. Esiteks tähendab "pärinema" alguses bioloogilist paljunemist, aga järelduses räägitakse elu algupärast (loomisest). Teiseks tähendab "elusolend" alguses bioloogilist organismi, kuid järelduses viidatakse vaimsele ja immateriaalsele olendile. Mõiste sisu muutub keset arutelu.
+**Selgitus:** Mitmetimõistetavus seisneb siin selles, mida „hea arusaam“ täpselt tähendab. Järeldus eeldab palju paremat arusaama, kui eeldus vihjab; seega on meil tegemist *mitmetimõistetavuse eksitusega*.
 
-### Näide #3
-"Ma toetan vabadust! Seega pead sa lubama mul teha mida iganes ma tahan, ilma igasuguste piiranguteta."
+**Näide 2:**
 
-**Selgitus:** Mõiste "vabadus" on poliitilises ja filosoofilises mõttes väga lai ja mitmetahuline. Järeldus toetub äärmuslikule ja kitsale tõlgendusele, mis ei pruugi ühtida sellega, mida esialgse väitega silmas peeti.
+> Kõik elusolendid pärinevad teistest elusolenditest. Seega pidid ka esimesed eluvormid pärinema mingist elusolendist. See elusolend on Jumal.
 
-### Erand
-Mitmetimõistetavus on loomuliku keele osa. Kui väljendit kasutatakse kogu argumendi vältel samas tähenduses ja see tähendus on pooltele selge, siis ei ole tegemist loogikaveaga.
+**Selgitus:** See argument on süüdi kahes mitmetimõistetavuses. Esiteks viitab väljendi „pärinevad“ esimene kasutus *paljunemisele*, teine aga *päritolule*. Asjaolu, et me teame paljunemisest üsna palju, on päritolu üle arutledes ebaoluline. Teiseks viitab „elusolendi“ esimene kasutus empiiriliselt kontrollitavale bioloogilisele elusorganismile. Teine kasutus viitab usule immateriaalsesse jumalasse. Nagu näed, kui selline termin nagu „elusolend“ kirjeldab nii dodot kui ka universumi kõikvõimsat valitsejat, on sellel väga vähe tähendust ja see pole kindlasti piisavalt täpne, et teha loogilisi või mõistlikke järeldusi.
 
-### Nõuanne
-Kui keegi kasutab ebamääraseid termineid (nt "hea", "õiglane", "vaba", "piisav"), siis ära karda küsida täpsustust: "Mida sa täpselt selle mõiste all silmas pead?". See hoiab ära asjatud vaidlused, mis põhinevad vaid möödarääkimisel.
+**Näide 3:**
+
+> Bernice: Kas sa toetad liikumist Black Lives Matter?
+>
+> Mildred: Muidugi toetan!
+>
+> Bernice: Siis peaksid toetama ka seda, et ma selle poe rüüstan.
+>
+> Mildred: Oota... mida?
+
+**Selgitus:** „Black Lives Matter“ on poliitiline ideoloogia, mis on arenenud lihtsast deklaratsioonist. Nagu kõigil ideoloogiatel, on sellel palju harusid, mõõdukatest äärmuslikeni. Bernice'il on Black Lives Matterist ilmselgelt teistsugune arusaam kui Mildredil. Võib vaielda selle üle, kes ideoloogiat moonutab (seda oleme aastatuhandeid näinud eri kristlaste seas), kuid jääb tõsiasjaks, et see, mida „Black Lives Matteri toetamine“ tähendab, on muutunud ebaselgeks.
+
+**Näide (Eesti):**
+
+> „Ma toetan vabadust! Seega pead sa lubama mul teha mida iganes ma tahan, ilma igasuguste piiranguteta.“
+
+**Selgitus:** Mõiste „vabadus“ on poliitilises ja filosoofilises mõttes väga lai. Järeldus toetub äärmuslikule ja kitsale tõlgendusele, mis ei pruugi ühtida sellega, mida esialgse väitega silmas peeti.
+
+**Erand:** Mitmetimõistetavad väljendid on inglise keeles äärmiselt levinud ning on mitteformaalse loogika ja arutluse vajalik osa. Kuni need mitmetimõistetavad väljendid tähendavad argumendi kõigis kasutustes sama asja, seda eksitust ei tehta.
+
+**Nipp:** Ära karda täpsustust küsida, eriti kui alternatiiv on eeldada, et su vestluskaaslane on ebamõistlik või petlik.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Ambiguity Fallacy." https://www.logicallyfallacious.com/logicalfallacies/Ambiguity-Fallacy
+- Jevons, W. S. (1872). *Elementary lessons in logic: deductive and inductive : with copious questions and examples, and a vocabulary of logical terms*. Macmillan.

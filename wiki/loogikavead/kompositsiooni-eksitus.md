@@ -8,37 +8,38 @@ keel: "eesti"
 
 # Kompositsiooni eksitus
 
-(tuntud ka kui: kompositsiooni eksitus, erandlik eksitus, vigane induktsioon)
+(tuntud ka kui: liitmise eksitus, erandi eksitus, vigane induktsioon)
 
-inglise (also known as: composition fallacy, exception fallacy, faulty induction)
+*Ingliskeelsed nimetused: Fallacy of Composition, composition fallacy, exception fallacy, faulty induction*
 
 **Kirjeldus:**
-Järeldades, et miski on terviku kohta tõsi, sellest, et see kehtib terviku mõne osa kohta.  See on *[jaotuse vale](https://www.logicallyfallacious.com/logicalfallacies/Fallacy-of-Division)* vastand.
+Järeldus, et miski kehtib terviku kohta, sest see kehtib mõne terviku osa kohta. See on *[jagamise eksituse](jagamise-eksitus.md)* vastand.
 
 **Loogiline vorm:**
 
-* A on osa B-st.
-* A-l on omadus X.
-* Seetõttu on B-l omadus X.
+A on B osa.
+
+A-l on omadus X.
+
+Seega on B-l omadus X.
 
 **Näide 1:**
 
-> Iga tellis selles hoones kaalub alla naela.  Seetõttu kaalub hoone alla naela.
-> 
-> **Näide #2:**
-> 
-> Vesinik ei ole märg.  Hapnik ei ole märg.  Seetõttu ei ole vesi (H2O) märg.
-> 
-> **Näide nr 3:**
-> 
-> Teie aju koosneb molekulidest.  Molekulid ei ole teadvuse allikad.  Seetõttu ei saa teie aju olla teadvuse allikas.
+> Iga telliskivi selles hoones kaalub alla naela. Seega kaalub hoone alla naela.
 
-**Selgitus:** Lisasin kolm näidet, mis demonstreerivad seda ekslikkust väga ilmselgetest vähem ilmsetele, kuid samaväärselt vigastele.  Esimeses näites on see ilmne, kuna kaal on kumulatiivne.  Teises näites teame, et vesi on märg, kuid me kogeme niiskuse omadust ainult siis, kui molekulid on kombineeritud ja suures mahus.  See tutvustab *kerkivate omaduste* kontseptsiooni, mida ignoreerides kipub see edendama *[maagilist mõtlemist](https://www.logicallyfallacious.com/logicalfallacies/Magical-Thinking)*.  Viimane näide on levinud argument teadvuse üleloomuliku seletuse jaoks.  Pealtnäha on raske ette kujutada molekulide kogumit, mille tulemuseks on midagi teadvuse sarnast, kuna keskendume osade (molekulide) omadustele, mitte kogu süsteemile, mis hõlmab tekkimist, liikumist, energiakasutust, temperatuuri (vibratsiooni), korda ja muid *relatsiooniomadusi*.
+**Näide 2:**
 
-**Erand:** Kui tervik on osade sarnasusele väga lähedane, siis saab osadest terviku suhtes teha rohkem oletusi.  Näiteks kui avastame väikese koti kartulikrõpsudega ja avastame, et esimene on maitsev, ei ole ekslik järeldada, et kogu suupiste (kõik krõpsud, miinus kott) on sama maitsev, kuid me ei saa sama öelda ühe nende hiiglaslike peresuuruste kottide kohta, sest enamik meist hakkaks pärast umbes 10-minutilist krõpsusöömishullust loopima.
+> Vesinik ei ole märg. Hapnik ei ole märg. Seega ei ole vesi (H2O) märg.
 
-**Nipp:** Tasub paar minutit oma aega, et uurida teemat "tekkimine".
+**Näide 3:**
+
+> Sinu aju koosneb molekulidest. Molekulid ei ole teadvuse allikas. Seega ei saa sinu aju olla teadvuse allikas.
+
+**Selgitus:** Lisasin kolm näidet, mis demonstreerivad seda eksitust väga ilmsest kuni vähem ilmseni, kuid sama vigaseni. Esimeses näites on see ilmne, sest kaal on kumulatiivne. Teises näites teame, et vesi on märg, kuid märjaks olemise omadust kogeme ainult siis, kui molekulid on ühendatud ja suures mastaabis. See toob sisse *emergentsete omaduste* mõiste, mille eiramine kipub soodustama *[maagilist mõtlemist](maagiline-motlemine.md)*. Viimane näide on levinud argument teadvuse üleloomuliku seletuse kasuks. Pealtnäha on raske ette kujutada, et molekulide kogum annab tulemuseks midagi teadvuse sarnast, sest keskendume osade (molekulide) omadustele, mitte kogu süsteemile, mis hõlmab emergentsust, liikumist, energia kasutamist, temperatuuri (võnkumist), korrastatust ja muid *suhtelisi omadusi*.
+
+**Erand:** Kui tervik on oma osadega väga sarnane, võib osade põhjal teha terviku kohta rohkem oletusi. Näiteks kui avame väikese kartulikrõpsupaki ja avastame, et esimene krõps on maitsev, ei ole ekslik järeldada, et kogu suupiste (kõik krõpsud, välja arvatud pakend) on sama maitsev – kuid sama ei saa öelda nende hiiglaslike perepakkide kohta, sest enamikul meist hakkaks pärast umbes 10-minutilist krõpsusöömishoogu süda pahaks.
+
+**Nipp:** Tasub kulutada paar minutit, et uurida „emergentsuse“ teemat.
 
 **Viited:**
 - Goodman, M. F. (1993). *First Logic*. University Press of America.
-

@@ -1,0 +1,19 @@
+{
+  "file": "liigselt-keerukaks-pidamise-eksitus.md",
+  "title": "Liigselt keerukaks pidamise eksitus",
+  "aka": [],
+  "description": "Järeldamine, et kuna sa millestki aru ei saa, ei saa see olla tõene, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* spetsiifiline vorm.",
+  "logical_form": "Ma ei saa argumendist X aru.\n\nSeega ei saa argument X olla tõene / on vigane / ebatõenäoline.",
+  "examples": [
+    {
+      "example": "Silmamees Bill: Silma areng on monofüleetiline, mis tähendab, et silmad pärinevad algsilmast, mis arenes umbes 540 miljonit aastat tagasi. Paralleelselt arenesid mitmed silmatüübid ja -alatüübid. Me teame seda osaliselt sellepärast, et eri loomade silmad näitavad kohastumist nende vajadustega.\n\nToby: Ee, see kõlab väljamõelduna. Ma ei usu, et silm oleks saanud areneda.",
+      "explanation": "Jah, silma evolutsioon on segane mittebioloogidele ja neile, kes ei tunne evolutsiooniteooriat ja looduslikku valikut. Kuid selle argumendi keerukus ei ole põhjus seda tagasi lükata või pidada seda vähem usaldusväärseks kui lihtsamat väidet (nt Zeus lõi silmad savist)."
+    },
+    {
+      "example": "Kui võhik kritiseerib keerukat poliitikat, millest ta ei tea midagi või teab väga vähe, *viitab ta tõenäoliselt liigsele keerukusele*.",
+      "explanation": "Mustvalget mõtlemist leidub seal, kus inimesel puuduvad teemast teadmised. Sellised poliitikad nagu riiklik tervishoid on uskumatult keerukad, kus igal muudatusel on oma eelised ja puudused. Mitteeksperdid lükkavad sageli 1000-leheküljelise dokumendi kõrvale ja ütlevad midagi sellist nagu: „Vaata, see on lihtne. Tee seda, seda ja seda. Probleem lahendatud.“ Ei, see ei ole lihtne ja see ei lahendaks probleemi."
+    }
+  ],
+  "exceptions": "Kui argumendi esitaja ise ei saa aru, mida ta tegelikult ütleb, paneb ta toime *[segase jutu eksituse](https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish)*.",
+  "tips": "Argumenteerija ülesanne on teha argument võimalikult selgeks ning kasutada keelt ja termineid, millest kuulajaskond aru saab. See on teaduskommunikatsioonis suur probleem. *Teadmiste needus* viib sageli selleni, et keerukat teemat selgitada püüdjad eeldavad, et kuulajatel on valdkonnas sama palju teadmisi kui neil endil. Kui kuulajad sinu argumendist aru ei saa, ära süüdista kuulajaid; selgita oma argumenti teisiti."
+}

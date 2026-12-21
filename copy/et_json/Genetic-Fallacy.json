@@ -1,0 +1,21 @@
+{
+  "file": "geneetiline-eksitus.md",
+  "title": "Geneetiline eksitus",
+  "aka": [
+    "päritolu eksitus"
+  ],
+  "description": "Argumendi tõesuse väite rajamine selle väidete või eelduste päritolule.",
+  "logical_form": "Esitatakse väite päritolu.\n\nSeega on väide tõene/väär.",
+  "examples": [
+    {
+      "example": "Lisale tehti lapsena ajupesu, et ta arvaks, et inimesed on üldiselt head. Seega ei ole inimesed üldiselt head.",
+      "explanation": "Asjaolu, et Lisale võidi lapsena ajupesu teha, ei ole oluline väite suhtes, et inimesed on üldiselt head."
+    },
+    {
+      "example": "Ta sündis katoliiklastest vanemate perre ja kasvatati katoliiklasena kuni leerini 8. klassis. Seega tahab ta paratamatult mõnda katoliku traditsiooni kaitsta ja teda ei saa seetõttu tõsiselt võtta.",
+      "explanation": "Pean siin silmas iseennast. Kuigi mu kasvatus oli katoliiklik ja ma ei ole end juba ammu katoliiklaseks pidanud, ei ole see oluline ühegi minu katoliikluse kaitseks esitatud argumendi suhtes – näiteks selle fakti kohta, et paljud kohalikud kogudused keskenduvad tõepoolest kogukonna aitamisele heategevuse kaudu. Kui esitan argumendi millegi katoliikliku kaitseks, tuleks argumenti hinnata argumendi enda põhjal, mitte argumendi esitaja tausta põhjal või selle põhjal, kuidas ma jõudsin väiteid tõeseks või vääraks pidama."
+    }
+  ],
+  "exceptions": "Mõnikord on väite päritolu väite tõesuse seisukohast oluline.\n\nMa usun kapikolle, sest mu suur õde ütles mulle, et kui ma ei tee kõike, mida ta käsib, söövad kapikollid mu ära.",
+  "tips": "Pea meeles, et allika arvestamine on sageli kasulik rusikareegel, et kiiresti hinnata, kas väide on tõenäoliselt tõene või mitte, kuid väite tagasilükkamine või tõesena omaksvõtmine allika põhjal on eksitus."
+}

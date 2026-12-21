@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hoc-Rescue"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hoc-Rescue"
 loogikavea_nimi: "Eriargument"
 ingliskeelne_nimi: "Ad Hoc Rescue"
 ladinakeelne_nimi: "ad hoc"
@@ -8,39 +9,50 @@ keel: "eesti"
 
 # Eriargument
 
-(Tuntud ka kui: "midagi välja mõtlemise" eksitus, MSU-eksitus, ad hoc päästmine, erilahendus)
+*ad hoc*
+
+(tuntud ka kui: asjade väljamõtlemine, MSU-eksitus)
+
+*Ingliskeelsed nimetused: Ad Hoc Rescue, making stuff up, MSU fallacy*
 
 **Kirjeldus:**
-Sageli tahame väga, et meil oleks õigus, ja hoiame oma uskumustest kinni isegi siis, kui vastupidist tõestatakse. Selle tulemusena hakatakse uskumuse kaitseks, vaatamata vastupidistele tõenditele, välja mõtlema uusi vabandusi või põhjendusi, miks uskumus võiks ikkagi tõsi olla, kuigi selleks puuduvad tõendid.
+Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski olla tõene ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.
 
 **Loogiline vorm:**
 
-Väide X on tõsi, sest tõend Y.
-Tõend Y osutub ebapiisavaks.
-Seega peab see olema hoopis oletus Z, kuigi ka selleks pole tõendeid.
+Väide X on tõene tõendi Y tõttu.
+
+Näidatakse, et tõend Y ei ole vastuvõetav tõend.
+
+Seega peab see siis olema oletus Z, kuigi oletuse Z kohta ei ole tõendeid.
 
 **Näide 1:**
-Frieda: Ma tean, et Raymond ootab, et mulle abieluettepanek teha.
-Edna: Ta on juba kolm kuud Rose'iga koos.
-Frieda: Ta on Rose'iga ainult selleks, et mind armukadedaks teha.
-Edna: Nad on kihlatud.
-Frieda: See on lihtsalt tema viis mulle teada anda.
 
-Selgitus: Frieda keeldub aktsepteerimast tõendeid, mis viitavad tõele, mida ta ei taha tunnistada, ja loob ad hoc põhjendusi oma esialgse väite päästmiseks.
+> Frieda: Ma lihtsalt tean, et Raymond ootab ainult hetke, et mind välja kutsuda.
+>
+> Edna: Ta on juba kolm kuud Rose'iga käinud.
+>
+> Frieda: Ta käib temaga ainult selleks, et mind armukadedaks teha.
+>
+> Edna: Nad on kihlatud.
+>
+> Frieda: Noh, see on lihtsalt tema viis tagada, et ma sellest teada saaksin.
+
+**Selgitus:** Lisaks sellele, et vaene Frieda on pisut eksiteel, keeldub ta aktsepteerimast tõendeid, mis viivad tõeni, mida ta ei ole valmis aktsepteerima. Selle tulemusena loob ta *ad hoc* põhjuse, püüdes oma esialgset väidet päästa.
 
 **Näide 2:**
-Mark: USA president on kõigi aegade halvim, sest töötus pole kunagi varem nii hull olnud!
-Sam: Tegelikult oli see 1982. aastal hullem ja 1930ndatel veelgi hullem. Pealegi ei pruugi president olla majanduse eest täielikult vastutav.
-Mark: No... president lööb loomi, kui keegi ei näe.
 
-Selgitus: Mark teeb meeleheitliku väite presidendi eraelulise käitumise kohta pärast seda, kui tema algne väide on ümber lükatud.
+> Mark: USA president on kõigi aegade halvim president, sest töötus pole kunagi varem nii hull olnud!
+>
+> Sam: Tegelikult oli see 1982. aastal hullem ja 1930. aastatel palju hullem. Pealegi võib president vastutada oma ametiaja majanduse eest vaid osaliselt.
+>
+> Mark: Noh… president peksab loomi, kui keegi ei näe.
 
-**Erand:**
-Võimalike lahenduste pakkumine on täiesti aktsepteeritav, kui argument pakub ainult võimalikku lahendust, eriti hüpoteetilises olukorras.
+**Selgitus:** Meeleheitest esitab Mark väite presidendi eraviisilise loomadesse suhtumise kohta pärast seda, kui tema algne väide on ümber lükatud.
 
-**Nipp:**
-Kui kahtlustad, et keegi lihtsalt "mõtleb midagi välja" ilma tõendeid esitamata, küsi: "Millised tõendid sul selle väite toetuseks on?"
+**Erand:** Võimalike lahenduste pakkumine on täiesti vastuvõetav, kui argument pakub ainult võimaliku lahenduse – eriti hüpoteetilises olukorras. Näiteks: „Kui Jumalat ei ole, on elu mõttetu.“ Kui ei ole Jumalat, kes meie elule tähenduse dikteerib, oleme võib-olla tõeliselt vabad leidma oma tähenduse.
+
+**Nipp:** Kui kahtlustad, et inimesed lihtsalt mõtlevad asju välja, selle asemel et oma väite toetuseks tõendeid esitada, küsi neilt lihtsalt: „Millised tõendid sul selle toetuseks on?“
 
 **Viited:**
-- Carey, S. S. (2011). A Beginner’s guide to scientific method. Cengage Learning.
-[← Tagasi loogikavigade loendisse](../sisukord.md)
+- Carey, S. S. (2011). *A Beginner’s guide to scientific method*. Cengage Learning.

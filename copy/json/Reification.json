@@ -11,7 +11,18 @@
   ],
   "description": "When an abstraction (abstract belief or hypothetical construct) is treated as if it were a concrete, real event or physical entity -- when an idea is treated as if had a real existence.",
   "logical_form": "*Abstraction X is treated as if it were concrete, a real event, or a physical entity.\nBecause the abstraction is seen as if it were concrete, a real event, or a physical entity, the conclusion is true.*",
-  "examples": [],
+  "examples": [
+    {
+      "number": 1,
+      "example": "*Dr. Simmons: I am working on a way to lengthen the human lifespan to about 200 years.\nMisty: You are declaring war on Mother Nature, and Mother Nature always wins!*",
+      "explanation": "Here, “Mother Nature” is being portrayed as an autonomous being capable of going to war with humanity. If this were the case, it would seem that messing with Mother Nature is futile. In reality, we are part of nature and can and always have changed nature, sometimes for the worse, but often for the better."
+    },
+    {
+      "number": 2,
+      "example": "*If you are open to it, love will find you.*",
+      "explanation": "Love is an abstraction, not a little fat flying baby with a bow and arrow that searches for victims.  Cute sayings such as this one can serve as bad advice for people who would otherwise make an effort to find a romantic partner, but choose not to, believing that this \"love entity\" is busy searching for his or her ideal mate."
+    }
+  ],
   "exceptions": "In most cases, even in the above examples, these are used as rhetorical devices. When the reification is deliberate and harmless, and not used as evidence to support a claim or conclusion, then it is not fallacious.\n\n*It’s time to grab my future by the balls.*\n\nThe future is an abstraction. It does not have testicles. If it did, you probably wouldn’t want to grab them because your future might sue you for sexual misconduct.\n\n**Variation:** The *pathetic fallacy* is the treatment of inanimate objects as if they had human feelings, thought, or sensations.  Think of cursing at your computer when it does not give you the results you expect.\n\n**Fun Fact:** *Reification* is similar to *[anthropomorphism](https://www.logicallyfallacious.com/logicalfallacies/Anthropomorphism)**,* except that *reification* does not have to deal with human qualities.",
   "tips": "",
   "references": [

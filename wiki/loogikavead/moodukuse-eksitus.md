@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-to-Moderation"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-to-Moderation"
 loogikavea_nimi: "Mõõdukuse eksitus"
 ingliskeelne_nimi: "Argument to Moderation"
 ladinakeelne_nimi: "argumentum ad temperantiam"
@@ -8,34 +9,47 @@ keel: "eesti"
 
 # Mõõdukuse eksitus
 
-Ekslik eeldus, et kahe vastandliku seisukoha vahepealne punkt või kompromiss on alati õige või tõele lähemal kui kumbki äärmus.
+*argumentum ad temperantiam*
 
-See loogikaviga tugineb uskumusele, et "tõde asub kuskil vahepeal". Kuigi paljudes sotsiaalsetes olukordades on kompromiss mõistlik lahendus, ei kehti see reegel faktide või loogilise tõe määramisel.
+(tuntud ka kui: mõõdukusele viitamine, kesktee, väär kompromiss, halli tooni eksitus, kuldse kesktee eksitus, keskmise eksitus, vahe pooleks jagamine)
 
-Tuntud ka kui: *kesktee eksitus*, *vale kompromiss*, *argumentum ad temperantiam*, *kuldse kesktee eksitus*.
+*Ingliskeelsed nimetused: Argument to Moderation, appeal to moderation, middle ground, false compromise, gray fallacy, golden mean fallacy, fallacy of the mean, splitting the difference*
 
-### Loogiline vorm
+**Kirjeldus:**
+Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab olema õige.
 
-Isik 1 väidab A (üks äärmus).
-Isik 2 väidab Z (teine äärmus).
-Seega on vahepealne seisukoht M tõene.
+**Loogiline vorm:**
 
-### Näide #1
-"Sina ütled, et see auto on väärt 20 000 eurot. Mina ütlen, et see on väärt 1 euro. Teeme siis kompromissi ja lepime kokku, et auto hind on 10 000 eurot."
+Isik 1 ütleb A.
 
-**Selgitus:** Kui auto tegelik turuväärtus ongi 20 000 eurot, siis 1-eurone pakkumine on absurdne äärmus. Kompromiss (10 000 eurot) ei ole sel juhul "õige" ega "aus" hind, vaid lihtsalt suvaline punkt kahe väite vahel. Absurdse väite esitamine eesmärgiga nihutada "keskteed" enda kasuks on levinud läbirääkimiste taktika, kuid loogiliselt vigane.
+Isik 2 ütleb Z.
 
-### Näide #2
-"Üks pool väidab, et Maa on kumer, ja teine pool väidab, et Maa on lame. Järelikult on kõige mõistlikum eeldada, et Maa on poolkumer või kuskil seal vahepeal."
+Seega peab õige olema kusagil M-i kandis.
 
-**Selgitus:** Tõde ei sõltu sellest, kui äärmuslikud on inimeste arvamused. Maa kuju on faktiline küsimus, mitte läbirääkimiste tulemus. Kompromiss kahe täiesti erineva tõeväärtusega väite vahel on loogiliselt mõttetu.
+**Näide 1:**
 
-### Erand
-Kompromiss on asjakohane siis, kui mõlemad äärmuslikud seisukohad on tõest tegelikult võrdsel kaugusel või kui tegemist on puhtalt subjektiivse eelistuse või kokkuleppega (nt kuhu minna lõunale).
+> Nii et sa ütled, et su auto on väärt 20 000 dollarit. Mina arvan, et see on väärt 1 dollari, nii et teeme kompromissi ja ütleme, et see on väärt 10 000 dollarit. (Eeldades, et auto on väärt 20 000 dollarit.)
 
-### Nõuanne
-Ära lase end mõjutada "mõõdukuse" retoorikast olukordades, kus mängus on faktid. See, et keegi esitab äärmusliku ja vale väite, ei tähenda, et sa peaksid oma korrektset seisukohta nihutama "keskteele", et olla "mõistlik". Tõde ei ole läbirääkimiste objekt.
+**Selgitus:** Hind 20 000 dollarit oli auto mõistlik turuväärtus, samas kui hind 1 dollar oli ebamõistlik äärmus. Fakt on see, et auto on väärt umbes 20 000 dollarit – arvamine, et auto on väärt 1 dollari või 1 000 000 dollarit, seda fakti ei muuda.
+
+**Näide 2:**
+
+> Olgu, ma olen nõus möönma, et ehk ei hõlju taevas ja põrgus tegelikult ringi ingleid ja deemoneid, kuid sina pead möönma, et vähemalt üks Jumal peab olema. Kas see on aus kompromiss?
+
+**Selgitus:** Tõe osas ei ole kompromissi. Tõde on tõde. Kui on inglid, deemonid ja Jumal, siis on inglid, deemonid ja Jumal. Kui ei ole, siis ei ole. Kompromiss ja vahe pooleks jagamine toimivad mõnel juhul hästi, kuid mitte tõe kindlakstegemisel.
+
+**Näide (Eesti):**
+
+> Üks pool väidab, et Maa on kera, ja teine pool, et Maa on lame. Järelikult on kõige mõistlikum eeldada, et Maa on kuskil seal vahepeal.
+
+**Selgitus:** Maa kuju on faktiküsimus, mitte läbirääkimiste tulemus. Kompromiss kahe täiesti erineva tõeväärtusega väite vahel on loogiliselt mõttetu.
+
+**Erand:** Kui kaks äärmust on „õigest“ väärtusest võrdsel kaugusel – ja kahe pakutud väärtuse vahel tõepoolest *on* õige või õiglane väärtus.
+
+Nii et sa ütled, et su auto on väärt 40 000 dollarit. Mina arvan, et see on väärt 1 dollari, nii et teeme kompromissi ja ütleme, et see on väärt 20 000 dollarit. (Eeldades, et auto on väärt 20 000 dollarit.)
+
+**Nipp:** Kui tead, et oled astumas läbirääkimistesse, ole valmis selleks, et sulle pakutakse naeruväärselt madalat hinda, ja ära lase neil numbritel muuta oma sihtnumbrit, millega läbirääkimistele lähed.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument to Moderation." https://www.logicallyfallacious.com/logicalfallacies/Argument-to-Moderation
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.
+- [[1]](#_ftnref) Worth, in this sense, has much to do with what someone is willing to pay, but for this example, let’s just ignore that detail—otherwise I would need to come up with another example.

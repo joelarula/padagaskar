@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Broken-Window-Fallacy"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Broken-Window-Fallacy"
 loogikavea_nimi: "Katkise akna eksitus"
 ingliskeelne_nimi: "Broken Window Fallacy"
 keel: "eesti"
@@ -7,33 +8,42 @@ keel: "eesti"
 
 # Katkise akna eksitus
 
-Illusioon, et häving ja sellest taastumiseks kulutatud raha on ühiskonnale tervikuna kasulik.
+(tuntud ka kui: klaasija eksitus)
 
-Selle eksituse laiem sisu on kalduvus eirata **alternatiivkulusid** (*opportunity costs*) ehk seda, mis jääb nähtamatuks – mis oleks saanud juhtuda selle rahaga, kui seda poleks pidanud kulutama hävinu taastamiseks.
+*Ingliskeelsed nimetused: Broken Window Fallacy, glazier's fallacy*
 
-Tuntud ka kui: *klaasimeistri eksitus*.
+**Kirjeldus:**
+Illusioon, et häving ja hävingust taastumiseks kulutatud raha on ühiskonnale puhaskasu. Selle eksituse laiem rakendus on üldine kalduvus jätta tähelepanuta alternatiivkulud ehk see, mida ei nähta – olgu rahalises või muus mõttes.
 
-### Loogiline vorm
+See eksitus ulatub palju kaugemale kui lihtsalt hõbeääre otsimine, positiivne mõtlemine või halvast olukorrast parima võtmine. See on ekslik eeldus, et puhaskasu on positiivne.
 
-Toimus katastroof X, kuid see on hea asi, sest selle tulemusena juhtub (positiivne) Y.
+**Loogiline vorm:**
 
-### Näide #1
-**Poeg:** "Isa, ma tegin majandusele tegelikult teene, kui su auto puruks sõitsin. Nüüd saab autoteenindus tööd, mehaanikud teenivad palka, nad kulutavad seda raha edasi ja võib-olla ostavad nad midagi isegi sinu poest!"
+Toimus katastroof X, kuid see on hea, sest selle tulemusena tuleb Y.
 
-**Selgitus:** Auto purunemisega hävitatakse juba loodud väärtus. Ressursid, mis nüüd kuluvad auto taastamisele, ei saa enam kuluda uute väärtuste loomisele (nt uue arvuti ostmiseks või puhkuseks). Ühiskond on ühe auto võrra vaesem, kuigi klaasimeister või mehaanik sai tööd.
+**Näide 1:**
 
-### Näide #2
-"Sõda on majandusele kasulik, sest see loob töökohti relvatööstuses ja pärast tuleb kõik uuesti üles ehitada."
+> Isa, ma tegin Ameerikale tegelikult teene, kui su auto puruks sõitsin. Nüüd saab mõni autotöökoda rohkem tööd, nende töötajad teenivad rohkem raha, need töötajad kulutavad oma raha ja kes teab, võib-olla tulevad nad sinu poodi ja ostavad mõnda sinu toodet!
 
-**Selgitus:** See on klassikaline katkise akna eksitus. Sõjas hävivad elud, infrastruktuur ja vara. Ressursid, mis suunatakse hävitamisse ja hilisemasse taastamisse, on ära võetud haridusest, tervishoiust ja innovatsioonist. Puhaskasu ühiskonnale on negatiivne.
+**Selgitus:** Proovisin lapsena tegelikult selle argumendi üht varianti – see ei toiminud, kuid mitte ainult ei toiminud see, vaid see on ka ekslik arutlus, ja siin on põhjus: auto puruks sõitmisega hävitatakse toodetud kaup ja ressursid tuleb suunata selle kauba asendamisse, mitte uute kaupade loomisse.
 
-### Erand
-Võib esineda harvu olukordi, kus häving sunnib loobuma millestki väga kahjulikust ja asendama selle millegi oluliselt paremaga (nt vana ja ohtliku hoone varisemine, mille asemele ehitatakse kaasaegne haigla), kuid ka sel juhul tuleb arvestada, et vahendeid oleks saanud kasutada ka ilma esialgse hävinguta.
+**Näide 2:**
 
-### Nõuanne
-Halvas olukorras positiivse poole otsimine on inimlik, kuid ole ettevaatlik, et sa ei eiraks sealjuures kannatanute tragöödiat ega tegelikke majanduslikke kahjusid.
+> Holokaust oli kokkuvõttes hea asi. See harib tulevasi põlvkondi genotsiidi pahede osas.
+
+**Selgitus:** See on tegelik argument, ma ei tee nalja. Inimesed kipuvad üle hindama oma kasu (harimist) ja alahindama kahjusid, mida ei nähta (ohvrite ja nende perede kujuteldamatuid kannatusi).
+
+**Näide (Eesti):**
+
+> Sõda on majandusele kasulik, sest see loob töökohti relvatööstuses ja pärast tuleb kõik uuesti üles ehitada.
+
+**Selgitus:** Sõjas hävivad elud, infrastruktuur ja vara. Ressursid, mis suunatakse hävitamisse ja hilisemasse taastamisse, on ära võetud haridusest, tervishoiust ja innovatsioonist. Puhaskasu ühiskonnale on negatiivne.
+
+**Erand:** Võib juhtuda, et mingi häving võib ühiskonnale tõepoolest kasu tuua – näiteks kui välk tabab kohalikku narkourkat ja selle asemele ehitatakse supiköök.
+
+**Nipp:** Ole halvast olukorrast parimat otsides tundlik, pidades meeles kõiki, kes võisid kannatada. Oma optimismi või lootuse väljendamisel näita kindlasti üles ka kaastunnet.
+
+*Holokaust oli inimkonna ajaloos kohutav sündmus ja sellest tulenenud kahju ei unustata kunagi. Nagu enamikku tragöödiaid, saab ka seda kasutada meie harimiseks, aidates meil sarnaseid sündmusi tulevikus ära hoida.*
 
 **Viited:**
-- Bastiat, Frédéric. *That Which is Seen, and That Which is Not Seen*. 1850.
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Broken Window Fallacy." https://www.logicallyfallacious.com/logicalfallacies/Broken-Window-Fallacy
+- Russell, D. (1969). *Frederic Bastiat: ideas and influence*. Foundation for Economic Education.

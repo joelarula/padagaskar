@@ -1,0 +1,22 @@
+{
+  "file": "naeruvaaristamise-eksitus.md",
+  "title": "Naeruvääristamise eksitus",
+  "aka": [
+    "pilkele viitamine",
+    "hobusenaer"
+  ],
+  "description": "Argumendi esitamine viisil, mis muudab argumendi naeruväärseks, tavaliselt argumenti moonutades või liialdades.",
+  "logical_form": "Isik 1 väidab, et X on tõene.\n\nIsik 2 muudab X-i naeruväärseks, moonutades X-i.\n\nSeega on X väär.",
+  "examples": [
+    {
+      "example": "Jumalasse uskumiseks on vaja usku, nagu ka lihavõttejänesesse uskumiseks – aga lihavõttejänes põhineb vähemalt olendil, kes on päriselt olemas!",
+      "explanation": "Jumalausu võrdlemine lihavõttejänesesse uskumisega on naeruvääristamise katse, mitte hea argument. Tegelikult näitab selline eksitus tavaliselt selle toimepanija meeleheidet."
+    },
+    {
+      "example": "Evolutsioon on idee, et inimesed pärinevad tiigilimast.",
+      "explanation": "On naeruväärne arvata, et me pärineme tiigilimast, ja see ei ole tõsi. Täpsem on öelda, et me pärineme plahvatavatest tähtedest, sest iga aatom meie kehas oli kunagi tähes. Naeruväärse ja eksitava kujundi loomisega jäetakse argumendi tõesusväide tähelepanuta."
+    }
+  ],
+  "exceptions": "Naeruvääristamise kasutamine on õigustatud, kui seisukoht väärib naeruvääristamist. See on aga riskantne ettevõtmine, sest see, milline argument tegelikult naeruvääristamist väärib, on subjektiivne. Nagu nägime, võib valesti paigutatud naeruvääristamine paista meeleheite märgina, kuid hoolikalt paigutatud naeruvääristamine võib olla vaimukas käik, mis toimib loogiliselt ja võidab ka kuulajaskonna emotsionaalselt enda poolele.\n\nMatt: Sa kitsarinnaline loll! Nägemine ei ole uskumine, uskumine on nägemine!\n\nCindy: Kas see kehtib ka lihavõttejänese kohta või ainult sinu valitud kujuteldavate olendite kohta?",
+  "tips": "Püüa säilitada enesevalitsus, kui keegi selle eksituse sinu arvel toime paneb. Pea meeles, et arutlusvea panid toime nemad. Juhi neile sellele taktitundeliselt tähelepanu."
+}

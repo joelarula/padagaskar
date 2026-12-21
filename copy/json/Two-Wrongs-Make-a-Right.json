@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "When a person attempts to justify an action against another person because the other person did take or would take the same action against him or her.",
-  "logical_form": "",
+  "logical_form": "Person 1 did X to person 2.\n\nTherefore, person 2 is justified to do X to person 1.\n\nPerson 1 believes that person 2 would do X to person 1.\n\nTherefore, person 1 is justified to do X to person 2.",
   "examples": [
     {
       "number": 1,

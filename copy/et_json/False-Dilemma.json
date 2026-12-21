@@ -1,0 +1,32 @@
+{
+  "file": "vale-dilemma.md",
+  "title": "Vale dilemma",
+  "aka": [
+    "kõik-või-mitte-midagi eksitus",
+    "vale dihhotoomia [vorm]",
+    "kas-see-või-teine eksitus",
+    "kas-või-arutlus",
+    "vale valiku eksitus",
+    "valede alternatiivide eksitus",
+    "must-valge mõtlemine",
+    "ammendavate hüpoteeside eksitus",
+    "kaheks jagamine",
+    "välistatud kolmas",
+    "kesktee puudumine",
+    "polariseerimine"
+  ],
+  "description": "Kui esitatakse ainult kaks valikut, kuigi neid on rohkem või kahe äärmuse vahel on terve võimalike valikute spekter. Valedilemmasid iseloomustab tavaliselt „kas see või teine“ sõnastus, kuid neid võib iseloomustada ka valikute väljajätmine. Teine variant on vale trilemma, mille puhul esitatakse kolm valikut, kuigi neid on rohkem.",
+  "logical_form": "Kas X või Y on tõene.\n\nKas X, Y või Z on tõene.",
+  "examples": [
+    {
+      "example": "(kaks valikut) Sa oled kas Jumalaga või tema vastu.",
+      "explanation": "Nagu Obi-Wan Kenobi filmis *Tähesõjad: III osa* nii sõnaosavalt ütleb: „Ainult sith mõtleb absoluutides!“ On ka neid, kes lihtsalt ei usu, et on olemas Jumal, kellega või kelle vastu olla."
+    },
+    {
+      "example": "(väljajätmine) Ma arvasin, et sa oled hea inimene, aga sind ei olnud täna kirikus.",
+      "explanation": "Siin eeldatakse, et kui keegi ei käi kirikus, peab ta olema halb. Muidugi on olemas häid inimesi, kes kirikus ei käi, ja headel kirikuskäijatel võis olla väga hea põhjus kirikust puududa – näiteks pohmell eelmise õhtu svingerite koosviibimisest."
+    }
+  ],
+  "exceptions": "Võib esineda juhtumeid, kus valikute arv on tõepoolest piiratud. Näiteks kui jäätisemüüjal on alles ainult šokolaadi- ja vaniljejäätis, oleks ajaraiskamine nõuda, et tal oleks piparmündi-šokolaaditükijäätist.\n\nSamuti ei ole see eksitus, kui muid võimalusi on olemas, kuid sa ei paku neid võimalustena välja. Näiteks:\n\nEma: Billy, on aeg magama minna.\n\nBilly: Kas ma võin üles jääda ja filmi vaadata?\n\nEma: Sa võid kas magama minna või jääda veel 30 minutiks üles ja lugeda.\n\nBilly: See on vale dilemma!\n\nEma: Ei ole. Võta, loe Bo raamatut, siis saad aru, miks.\n\nBilly: See on jube, meie täpselt sama vestlus on selles raamatus näitena kirjas!",
+  "tips": "Pane tähele, kui sageli sulle esitatakse valedilemmasid ja kui sageli sa esitad valedilemmasid iseendale.\n\n**Variatsioon:** Definitsioonidele truuks jäädes erineb *vale dilemma* *valest dihhotoomiast* selle poolest, et dilemma viitab kahele võrdselt ebameeldivale valikule, samas kui dihhotoomia koosneb üldiselt kahest vastandist. See on siiski peen nüanss ja tavakasutuses seda üldiselt ei arvestata."
+}

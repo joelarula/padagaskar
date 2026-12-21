@@ -1,0 +1,26 @@
+{
+  "file": "imeline-koigeteadja.md",
+  "title": "Imeline kõigeteadja",
+  "aka": [
+    "kõiketeadmisel põhinev argument",
+    "„kuidas kurat sa saad seda teada?“"
+  ],
+  "description": "Argument sisaldab teavet, mida näib olevat võimatu hankida – nagu oleks see pärit kõiketeadvalt autorilt. Selline kirjutamis- või jutustamisviis on iseloomulik ilukirjandusele, nii et kui seda kasutatakse argumendis, peaks see tekitama kahtlust.",
+  "logical_form": "Esitatakse väide X, mida keegi ei saa kuidagi teada.",
+  "examples": [
+    {
+      "example": "President on hea mees ega oleks kunagi oma naist petnud ning ei ole kunagi varem milleski sohki teinud.",
+      "explanation": "Ilmselgelt ei saa argumenteerija seda teada, kui ta ei olnud kogu aeg presidendiga koos. Me võime eeldada, et argumenteerijal on mingid eriteadmised, ja pidada seda argumenti usaldusväärseks, kuigi peaksime seda aktsepteerima ainult arvamusena kelleltki, kes ei saa kuidagi teada seda, mida ta väidab end teadvat."
+    },
+    {
+      "example": "Jumal tahab, et me üksteist armastaksime, kuid ta ei pane pahaks, kui me üksteist tapame, kui kaitseme oma maad – me läheme ikkagi taevasse.",
+      "explanation": "Väited Jumala meele tundmise kohta on väga kahtlased. Kuigi me ei saa „jumalikku ilmutust“ välistada, peaksime seda võimalust kaaluma väära uskumuse tõenäosusega."
+    },
+    {
+      "example": "Larry on puhas kurjus.",
+      "explanation": "Larry võib olla tõbras. Ta võib olla teinud palju halbu asju. Kurat, ta võib olla isegi oma madratsilt sildi „seadusest tuleneva karistuse ähvardusel mitte eemaldada“ ära rebinud. Kuid „puhta“ kurjuse väitmiseks peaks inimene olema Larry ise. Kuigi absoluutsed väited inimese kohta, näiteks et ta on „puhas kurjus“, võivad olla lihtsalt hüperbool, nõuaks väite tõesuse teadmine – kui võtta väidet sõna-sõnalt – just sellist kõiketeadmist, mida see eksitus peegeldab."
+    }
+  ],
+  "exceptions": "„Näib võimatu“ ei ole „võimatu“. Võib olla võimalik, et kellelgi on tõepoolest need üksikasjalikud teadmised, mida ta väidab end omavat. Tõenäosuslikult mõeldes peame selle võimaluse lahti hoidma.",
+  "tips": "Lisades mittefaktilistele argumentidele ja väidetele lihtsalt sõnad „ma usun“, saad vältida paljusid eksitusi ja olla ausam, näidates samal ajal üles rohkem alandlikkust."
+}

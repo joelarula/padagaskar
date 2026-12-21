@@ -1,0 +1,19 @@
+{
+  "file": "kvantfuusika-eksitus.md",
+  "title": "Kvantfüüsika eksitus",
+  "aka": [],
+  "description": "Kvantfüüsika kasutamine oma väite toetamiseks, kuigi väide ei ole kvantfüüsikaga kuidagi seotud. Kvantfüüsika põhimõtete veidrust võib kasutada ka selleks, et seada kahtluse alla makromaailma hästi kindlaks tehtud seadusi.\n\nVõib-olla kvantfüüsika suurim mõistus Richard Feynman ütles kord: „Ma arvan, et võin julgelt öelda, et keegi ei mõista kvantmehaanikat,“ ja tal on ilmselt õigus. Inimesed tunnistavad, et see on võib-olla kõige veidram, paradoksaalsem ja mõistetamatum uurimisvaldkond, mis on samas lugupeetud teadus. Nii et kui suudad oma argumendi tõesuse kvantfüüsikaga siduda, on ebatõenäoline, et leidub palju inimesi, kes teavad kvantfüüsikast piisavalt, et väita, et sinu seos on kehtetu. Seega saab su argument usaldusväärsust teadmatuse arvelt.\n\nKvantfüüsika salapärane olemus on kasvulava ebausule, religioossetele väidetele, Jumala „tõestustele“, universaalsele teadvusele ja paljudele teistele *[falsifitseerimatutele](https://www.logicallyfallacious.com/logicalfallacies/Unfalsifiability)* väidetele.",
+  "logical_form": "Kvantfüüsika toetab ideed, et X on Y.\n\nSeega on X Y.\n\n(kuigi kvantfüüsika ei toeta midagi sellist)",
+  "examples": [
+    {
+      "example": "Depook: Kvantfüüsika annab tõendeid, et on olemas kosmiline teadvus.\n\nSam: ???",
+      "explanation": "Sam ei tea kvantfüüsikast midagi, seega ei saa ta tegelikult vastata, kuid Depook ei esitanud argumenti selle kohta, kuidas see tõendeid annab, ta lihtsalt esitas väite."
+    },
+    {
+      "example": "Depook: Kvantfüüsika on Jumala keel. On näidatud, et kvantosakesed sisaldavad infot, mis suudab infot hetkega edastada mis tahes kaugusele, ükskõik kuhu universumis või väljaspool seda.\n\nSam: ???",
+      "explanation": "Sam ei tea kvantfüüsikast midagi, seega ei saa ta tegelikult vastata. Depook laiendas siin küll oma väidet, kuid toetus *[mõttetu jutuga argumenteerimisele](https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish)*, et esitada teaduslikena kõlavaid väiteid, mis tegelikult seda ei olnud. Kõige selle järgi, mida me kvantfüüsikast teame, ei saa info liikuda valgusest kiiremini – vastasel juhul võiks see tekitada *ajarännu paradoksi*."
+    }
+  ],
+  "exceptions": "Teadusliku väite esitamine kvantfüüsika kohta teaduslikku meetodit kasutades ei ole eksitus.",
+  "tips": "Hangi mõni kvantfüüsika sissejuhatav raamat – see pole mitte ainult põnev teema, vaid sa oled ka hästi valmis esitama õigeid küsimusi ja seda eksitust paljastama, kui seda kasutatakse."
+}

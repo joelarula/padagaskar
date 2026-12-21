@@ -1,0 +1,21 @@
+{
+  "file": "pragmaatiline-eksitus.md",
+  "title": "Pragmaatiline eksitus",
+  "aka": [
+    "praktilisusele viitamine"
+  ],
+  "description": "Väide, et miski on tõene, sest väite esitaja on kogenud – või viitab kellelegi, kes on kogenud – sellesse tõesena uskumisest mingit praktilist kasu. Praktilist kasu võetakse sageli kokku sõnadega „see toimib“. Inimene ajab segi väite tõeväärtuse ja väite tõesena uskumise tulemused.",
+  "logical_form": "Ma usun, et X on tõene.\n\nX-i uskumine toob praktilist kasu Y.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Starbeam: Muidugi on astroloogia tõsi!\n\nNate: Kust sa seda tead?\n\nStarbeam: Sest päevadel, kui ma unustan oma horoskoopi vaadata, läheb alati kõik valesti.",
+      "explanation": "Astroloogia on pseudoteadus, mis väidab end saavat taevakehade liikumise ja suhtelise asendi uurimise kaudu jumalikku infot inimeste asjade ja maiste sündmuste kohta. Starbeam kogeb peaaegu kindlasti hulka kognitiivseid kallutatusi, sealhulgas *kinnituskallet*, mille puhul ta märkab asju, mis lähevad valesti, ja eirab kõike, mis läheb hästi päevadel, mil ta unustab oma horoskoopi lugeda. Tõenäoliselt on mängus ka mõningane *isetäituv ennustus*, mille puhul ta tõlgendab temaga juhtuvat negatiivses valguses, mis võimaldab tal säilitada usku horoskoopide jõusse. Starbeam teeb pragmaatilise eksituse, sest ta väidab, et astroloogia on tõene, tuginedes oma „tõendile“, et horoskoobid toimivad tema puhul."
+    },
+    {
+      "example": "Inimesed üle kogu maailma, eri religioonide esindajad, kes usuvad igasugustesse jumalatesse, väidavad, et just nende religioon on tõene, tuginedes sellele, kuidas oma religiooni uskumine paneb neid end tundma, praktilisele kasule, mida nad selle religiooni liikmeks olemisest saavad (nt kogukonna toetus, sotsiaalprogrammid jne), oma uskumusele, et neid armastatakse, ja muule.",
+      "explanation": "Kõik need põhjused, miks religioon „toimib“, võivad olla piisavad, et selgitada, miks religiooni uskumine võib hea olla, kuid need põhjused ei käsitle religiooni tõesusväiteid jumalate, inglite, hauataguse elu, hinge ja muude sarnaste olemasoluväidete kohta."
+    }
+  ],
+  "exceptions": "See ei ole eksitus, kui tõeseks väidetakse just seda, et miski „toimib“, ja toimimine on defineeritud subjektiivselt (s.t toimib selle inimese jaoks, mitte kõigi jaoks). Näiteks on õiglane öelda, et palve „toimib“, kui „toimimine“ on defineeritud kui (mõnedele) inimestele rahu- ja lohutustunde andmine.\n\nSeth: Palve toimib!\n\nTina: Mida sa mõtled „toimimise“ all ja kust sa seda tead?\n\nSeth: Ma mõtlen, et see annab mulle rahu- ja lohutustunde.\n\nTina: Kas see toimib ka minu puhul?\n\nSeth: Ma ei tea.",
+  "tips": ""
+}

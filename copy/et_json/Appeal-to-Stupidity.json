@@ -1,0 +1,19 @@
+{
+  "file": "rumalusele-rohumise-eksitus.md",
+  "title": "Rumalusele rõhumise eksitus",
+  "aka": [],
+  "description": "Püüd panna kuulajaskond alahindama mõistust ja intellektuaalset arutelu või mõistuse ja intellektuaalse arutelu alahindamine argumenteerija retoorika põhjal.",
+  "logical_form": "Isik 1 pisendab mõistuse, loogika või teaduse tähtsust.\n\nIsik 1 esitab väite, argumendi või kinnituse.\n\nKuulajaskond aktsepteerib väidet, argumenti või kinnitust tõenäolisemalt.",
+  "examples": [
+    {
+      "example": "Anthony: Kas teate, mis meil täna viga on? Me mõtleme liiga palju! Me peame tegutsema rohkem südame ja kõhutundega! Täna on ülejäänud elu esimene päev! Registreeru kohe minu 30-päevasele programmile vaid 999,99 dollari eest!\n\nPublik: (hõiskab ohjeldamatult)",
+      "explanation": "Levinud veenmisvõte on viia inimesed emotsionaalsesse seisundisse ja panna nad selles seisundis tegema emotsionaalset otsust. Just seda teeb Anthony siin, õõnestades samal ajal kriitilise mõtlemise tähtsust."
+    },
+    {
+      "example": "Poliitik: Teine kandidaat armastab meid pommitada statistika ja andmetega, mis näitavad, kui palju majandus on paranenud. Aga andmed ja statistika ei toida meie lapsi. Te tunnete seda. Majandus on läinud halvemaks! Tunded on olulisemad kui faktid.",
+      "explanation": "Siin on tugev emotsionaalne üleskutse, millega kaasneb statistika ja andmete (st faktide) alavääristamine tunnete kasuks, et vastata objektiivsele küsimusele: kas majandus on paranenud?"
+    }
+  ],
+  "exceptions": "Ära aja rumalusele rõhumist segi aratsionaalse argumendiga. Aratsionaalsed argumendid ei allu mõistusele ja põhinevad õigustatult tunnetel. Seega ei ole inimestelt „mõistuse“ kõrvalejätmise palumine ekslik.\n\n*Ema: Millist kutsikat sa tahad?*\n\n*Laps: Nad kõik on nii armsad ja armastusväärsed. Nad kõik näevad terved välja… Ma ei suuda otsustada!*\n\n*Ema: Mine kõhutunde järgi. Millise vastu on sul kõige tugevamad tunded?*",
+  "tips": "Kui valid pesakonnast kutsikat, ära vali kõige hullumeelsemat."
+}

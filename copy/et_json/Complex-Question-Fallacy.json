@@ -1,0 +1,25 @@
+{
+  "file": "keeruka-kusimuse-eksitus.md",
+  "title": "Keeruka küsimuse eksitus",
+  "aka": [
+    "paljude küsimuste eksitus",
+    "eelduse eksitus",
+    "laetud küsimus",
+    "trikiküsimus",
+    "väär küsimus"
+  ],
+  "description": "Küsimus, millesse on sisse ehitatud eeldus, mis vihjab millelegi, kuid kaitseb küsijat valeväidete süüdistuste eest. See on eksitava diskursuse vorm ja see on eksitus, kui kuulajaskond ei märka küsimuses peituvat eeldatud teavet ja aktsepteerib seda faktina.",
+  "logical_form": "Esitatakse küsimus X, mis nõuab kaudse väite Y aktsepteerimist, enne kui küsimusele X saab vastata.",
+  "examples": [
+    {
+      "example": "Mitu korda päevas sa oma naist peksad?",
+      "explanation": "Isegi kui vastus on rõhutatud „mitte kordagi!“, on kahju juba tehtud. Kui sa seda küsimust kuuled, aktsepteerid sa tõenäolisemalt võimalust, et inimene, kellelt seda küsiti, on naisepeksja, mis on sinu poolt ekslik arutlus."
+    },
+    {
+      "example": "Kui palju koolitulistamisi peaksime veel taluma, enne kui relvaseadusi muudame?",
+      "explanation": "Eeldus on, et relvaseaduste muutmine vähendab koolitulistamiste arvu. See võib nii olla, kuid see on väide, mis on lauses vihjatud ja keerukama küsimuse taha peidetud. Sellist küsimust kuuldes hakkab mõistus refleksina küsimusele vastust otsima – mis tegelikult juhib tähelepanu kõrvale esitatud kaudse väite tagasilükkamiselt. See on üsna geniaalne, kuid siiski ekslik."
+    }
+  ],
+  "exceptions": "See ei ole eksitus, kui küsimuses vihjatud teave on teadaolevalt aktsepteeritud fakt.\n\n*Kui kaua suudab inimene ilma veeta ellu jääda?*\n\nSiin eeldatakse, et me vajame ellujäämiseks vett, ja vähesed eitaksid seda fakti.",
+  "tips": "Pea meeles, et eksitavad võtted ei nõua, et neid kasutaval inimesel puuduks mõistus; pettuse õnge langemise ohus on kuulajaskond või vestluskaaslane."
+}

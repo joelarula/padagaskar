@@ -17,8 +17,19 @@
     "polarization"
   ],
   "description": "When only two choices are presented yet more exist, or a spectrum of possible choices exists between two extremes.  False dilemmas are usually characterized by “either this or that” language, but can also be characterized by omissions of choices.  Another variety is the false trilemma, which is when three choices are presented when more exist.",
-  "logical_form": "",
-  "examples": [],
+  "logical_form": "Either X or Y is true.\n\nEither X, Y, or Z is true.",
+  "examples": [
+    {
+      "number": 1,
+      "example": "You are either with God or against him.",
+      "explanation": "As Obi-Wan Kenobi so eloquently puts it in *Star Wars episode III*, “Only a Sith deals in absolutes!”  There are also those who simply don’t believe there is a God to be either with or against."
+    },
+    {
+      "number": 2,
+      "example": "I thought you were a good person, but you weren’t at church today.",
+      "explanation": "The assumption here is that if one doesn't attend chuch, one *must* be bad.  Of course, good people exist who don’t go to church, and good church-going people could have had a really good reason not to be in church -- like a hangover from the swingers' gathering the night before."
+    }
+  ],
   "exceptions": "There may be cases when the number of options really is limited.  For example, if an ice cream man just has chocolate and vanilla left, it would be a waste of time insisting he has mint chocolate chip.\n\nIt is also not a fallacy if other options exist, but you are not offering other options as a possibility.  For example:\n\nMom: Billy, it’s time for bed.\n\nBilly: Can I stay up and watch a movie?\n\nMom: You can either go to bed or stay up for another 30 minutes and read.\n\nBilly: That is a false dilemma!\n\nMom: No, it’s not.  Here, read Bo’s book and you will see why.\n\nBilly: This is freaky, our exact conversation is used as an example in this book!",
   "tips": "Be conscious of how many times you are presented with false dilemmas, and how many times you present yourself with false dilemmas.\n\n**Variation:** Staying true to the definitions, the *false dilemma* is different from the *false dichotomy* in that a dilemma implies two equally unattractive options whereas a dichotomy generally comprises two opposites. This is a fine point, however, and is generally ignored in common usage.",
   "references": [

@@ -7,7 +7,7 @@
     "appeal to victimhood [form of]"
   ],
   "description": "The attempt to distract from the truth of the conclusion by the use of pity.",
-  "logical_form": "",
+  "logical_form": "Person 1 is accused of Y, but person 1 is pathetic.\n\nTherefore, person 1 is innocent.\n\nX is true because person 1 worked really hard at making X true.",
   "examples": [
     {
       "number": 1,

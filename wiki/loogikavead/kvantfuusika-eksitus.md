@@ -8,39 +8,42 @@ keel: "eesti"
 
 # Kvantfüüsika eksitus
 
+*Ingliskeelne nimetus: Quantum Physics Fallacy*
+
 **Kirjeldus:**
-Kvantfüüsika kasutamine teie väite toetamiseks, kui teie väide ei ole kuidagi seotud kvantfüüsikaga.  Samuti võib kasutada kvantfüüsika põhimõtete veidrust, et panna kahtluse alla makromaailma väljakujunenud seaduspärasused.
+Kvantfüüsika kasutamine oma väite toetamiseks, kuigi väide ei ole kvantfüüsikaga kuidagi seotud. Kvantfüüsika põhimõtete veidrust võib kasutada ka selleks, et seada kahtluse alla makromaailma hästi kindlaks tehtud seadusi.
 
-Võib-olla kvantfüüsika suurim mõistus Richard Feynman ütles kord: "Ma arvan, et võin julgelt öelda, et keegi ei mõista kvantmehaanikat," ja tal on ilmselt õigus.  Inimesed mõistavad, et see on võib-olla kõige veidram, paradoksaalsem ja arusaamatum uurimisvaldkond, mis on ka austusväärne teadus.  Seega, kui suudate oma väite tõesuse kvantfüüsikaga siduda, on ebatõenäoline, et oleks palju inimesi, kes teavad kvantfüüsikast piisavalt, et väita, et teie ühendus on kehtetu. Seega omandab teie argument teadmatusest usaldusväärsuse.
+Võib-olla kvantfüüsika suurim mõistus Richard Feynman ütles kord: „Ma arvan, et võin julgelt öelda, et keegi ei mõista kvantmehaanikat,“ ja tal on ilmselt õigus. Inimesed tunnistavad, et see on võib-olla kõige veidram, paradoksaalsem ja mõistetamatum uurimisvaldkond, mis on samas lugupeetud teadus. Nii et kui suudad oma argumendi tõesuse kvantfüüsikaga siduda, on ebatõenäoline, et leidub palju inimesi, kes teavad kvantfüüsikast piisavalt, et väita, et sinu seos on kehtetu. Seega saab su argument usaldusväärsust teadmatuse arvelt.
 
-Kvantfüüsika salapärane olemus on kasvulava ebausule, religioossetele väidetele, Jumala "tõestustele", universaalsele teadvusele ja paljudele muudele *[falsifitseerimatule](https://www.logicallyfallacious.com/logicalfallacies/Unfalsifiability)* väidetele.
+Kvantfüüsika salapärane olemus on kasvulava ebausule, religioossetele väidetele, Jumala „tõestustele“, universaalsele teadvusele ja paljudele teistele *[falsifitseerimatutele](falsifitseerimatus.md)* väidetele.
 
 **Loogiline vorm:**
 
-* Kvantfüüsika toetab ideed, et X on Y.
-* Seetõttu on X Y.
-* (kuigi kvantfüüsika sellist asja ei toeta)
+Kvantfüüsika toetab ideed, et X on Y.
+
+Seega on X Y.
+
+(kuigi kvantfüüsika ei toeta midagi sellist)
 
 **Näide 1:**
 
-> Depook: Kvantfüüsika annab tõendeid, et kosmiline teadvus on olemas.
-> 
+> Depook: Kvantfüüsika annab tõendeid, et on olemas kosmiline teadvus.
+>
 > Sam: ???
 
-**Selgitus:** Sam ei tea kvantfüüsikast midagi, nii et tegelikult ei saa vastata, kuid Depook ei esitanud argumenti selle kohta, kuidas see tõendeid annab, vaid ta lihtsalt väitis.
+**Selgitus:** Sam ei tea kvantfüüsikast midagi, seega ei saa ta tegelikult vastata, kuid Depook ei esitanud argumenti selle kohta, kuidas see tõendeid annab, ta lihtsalt esitas väite.
 
 **Näide 2:**
 
-> Depook: Kvantfüüsika on Jumala keel.  On näidatud, et kvantosakesed sisaldavad teavet, mis suudab koheselt edastada teavet mis tahes vahemaa tagant, ükskõik kus universumis või väljaspool seda.
-> 
+> Depook: Kvantfüüsika on Jumala keel. On näidatud, et kvantosakesed sisaldavad infot, mis suudab infot hetkega edastada mis tahes kaugusele, ükskõik kuhu universumis või väljaspool seda.
+>
 > Sam: ???
 
-**Selgitus:** Sam ei tea kvantfüüsikast midagi, seega ei oska vastata.  Depook laiendas siin oma väidet, tuginedes *[julmerdamise argumendile](https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish)*, et esitada teaduslikke väiteid, mis tegelikult seda polnud.  Vastavalt kõigele, mida me kvantfüüsikast teame, ei saa teave liikuda valgusest kiiremini – vastasel juhul võib see luua *ajas rändamise paradoksi*.
+**Selgitus:** Sam ei tea kvantfüüsikast midagi, seega ei saa ta tegelikult vastata. Depook laiendas siin küll oma väidet, kuid toetus *[mõttetu jutuga argumenteerimisele](segase-jutu-eksitus.md)*, et esitada teaduslikena kõlavaid väiteid, mis tegelikult seda ei olnud. Kõige selle järgi, mida me kvantfüüsikast teame, ei saa info liikuda valgusest kiiremini – vastasel juhul võiks see tekitada *ajarännu paradoksi*.
 
-**Erand:** Teadusliku väite esitamine kvantfüüsika kohta, kasutades teaduslikku meetodit, ei ole ekslik.
+**Erand:** Teadusliku väite esitamine kvantfüüsika kohta teaduslikku meetodit kasutades ei ole eksitus.
 
-**Nipp:** Võtke kätte sissejuhatav raamat kvantfüüsika kohta, see pole mitte ainult põnev teema, vaid olete ka hästi ette valmistatud õigete küsimuste esitamiseks ja selle eksliku paljastamiseks.
+**Nipp:** Hangi mõni kvantfüüsika sissejuhatav raamat – see pole mitte ainult põnev teema, vaid sa oled ka hästi valmis esitama õigeid küsimusi ja seda eksitust paljastama, kui seda kasutatakse.
 
 **Viited:**
 - This is an original logical fallacy named by the author.
-

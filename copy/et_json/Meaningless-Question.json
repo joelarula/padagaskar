@@ -1,0 +1,23 @@
+{
+  "file": "mottetu-kusimus.md",
+  "title": "Mõttetu küsimus",
+  "aka": [],
+  "description": "Küsimuse esitamine, millele ei saa anda mingit ratsionaalset tähendust omavat vastust. See on nulliga jagamise tekstiline vaste.",
+  "logical_form": "Esitatakse küsimus.\n\nKüsimus on mõttetu.",
+  "examples": [
+    {
+      "example": "Mis on põhjanabast põhja pool?",
+      "explanation": "Põhjanaba on selle ruumi kõige põhjapoolsem punkt, milles me mõõdame suunda põhja, lõuna, ida ja lääne koordinaatide abil. Põhjanabast „põhja pool“ on mõttetu."
+    },
+    {
+      "example": "Mis juhtus enne aega?",
+      "explanation": "„Enne“ on mõiste, mis on seotud kohaga ajas. Ilma ajata on see mõiste mõttetu."
+    },
+    {
+      "example": "Mitu inglit mahub nõelapeale?",
+      "explanation": "Ingleid peetakse vaimolenditeks selles mõttes, et nad ei võta ruumi. „Mahtuma“ on sõna, mis viitab ruumile. Küsimus on mõttetu.\n\n**Lõbus fakt:** Meie kolme mõttetu küsimuse vastused on 1) põhjasus, 2) ruum ja energia seksisid ning 3) vastus sõltub sellest, kas taevas on Krispy Kreme'i sõõrikupoode või mitte."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

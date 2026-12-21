@@ -1,51 +1,56 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Anger"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Anger"
 loogikavea_nimi: "Viha peale mängimine"
 ingliskeelne_nimi: "Appeal to Anger"
 ladinakeelne_nimi: "argumentum ad iram"
 keel: "eesti"
-alternatiivsed_nimed:
-  - "vihale rõhumine"
-  - "pahameelele rõhumine"
-  - "raevule rõhumine"
 ---
 
 # Viha peale mängimine
 
-Loogikaviga, mis seisneb selles, et argumendis asendatakse loogilised põhjendused või asitõendid viha, vihkamise või raevu tekitamisega. Selle asemel, et tõestada väite tõesust, üritatakse kuulajat viia emotsionaalsesse seisundisse, kus tema otsustusvõime on häiritud ja ta nõustub väitega emotsionaalse impulsi ajel.
+*argumentum ad iram*
 
-Viha on võimas emotsioon, mis võib panna inimesi tegutsema, kuid see ei muuda esitatud väiteid loogiliselt korrektseks.
+(tuntud ka kui: vihkamisele viitamine, jälestus, pahameelele viitamine)
 
-Tuntud ka kui: *argumentum ad iram*, *vihale rõhumine*, *pahameelele rõhumine*.
+*Ingliskeelsed nimetused: Appeal to Anger, appeal to hatred, loathing, appeal to outrage, etc.*
 
-### Loogilised vormid
+**Kirjeldus:**
+Kui argumendis asendatakse tõendid viha, vihkamise või raevu emotsioonidega.
 
-**Vorm A:**
+**Loogiline vorm:**
+
 Isik 1 väidab, et X on tõene.
-Isik 1 väljendab suurt raevu või viha.
-Seetõttu on X tõene.
 
-**Vorm B:**
+Isik 1 on raevus.
+
+Seega on X tõene.
+
 Esitatakse väide A.
-Sinu sees tekitatakse väite A suhtes suurt pahameelt.
-Seetõttu peetakse väidet A tõeseks või vääraks (vastavalt soovitud tulemusele).
 
-### Näide #1
-"Poliitik: Kas te olete väsinud sellest, et valitsus teid ignoreerib? Kas on õige, et 1% rikkaid omab nii palju, kui ülejäänud meil on nii vähe? Ma kutsun teid üles hääletama täna minu poolt!"
+Väide A ajab sind raevu.
 
-**Selgitus:** See on tavaline taktika, kus mängitakse inimeste õigustatud pahameelele. Samas ei esitata ühtegi tõendit ega loogilist seost selle kohta, kuidas hääletamine just selle poliitiku poolt need probleemid lahendaks. Poliitik loodab, et viha juhib valija otsust, mitte ratsionaalne programmianalüüs.
+Seega on väide A tõene/väär.
 
-### Näide #2
-"Kuidas sa saad üldse arvata, et inimesed arenesid ahvidest! Kas mu vanaema näeb sinu meelest välja nagu mingi neetud pärdik?"
+**Näide 1:**
 
-**Selgitus:** Asjaolu, et rääkija on solvunud või vihane evolutsiooniteooria üle, ei ole argument selle teadusliku paikapidavuse vastu. Emotsionaalne reaktsioon on siin asendanud sisulise arutelu bioloogia üle.
+> Kas olete väsinud sellest, et valitsus teid ignoreerib? Kas on õige, et rikkaimal 1%-l on nii palju, kui ülejäänutel meist on nii vähe? Kutsun teid täna minu poolt hääletama!
 
-### Erand
-Emotsioonide kasutamine ei ole loogikaviga, kui need *täiendavad* juba loogiliselt tõestatud järeldust. Kui poliitik esitab konkreetse plaani varanduse ümberjaotamiseks ja kasutab seejärel viha ebaõigluse vastu inimeste motiveerimiseks, on see retooriline võte, mitte tingimata loogikaviga.
+**Selgitus:** See on levinud taktika, kuidas teiste emotsioonidele mängida, et panna neid tegema seda, mida sa tahad. Tõsiasi on, et ei esitatud ühtegi tõendit ega väidet, mis seoks sinu häält probleemide kadumisega. Poliitik loodab, et sa teed selle seose ise, samas kui tema saab hiljem süütust väita, kui inimesed püüavad poliitikut vastutusele võtta lubaduse eest, mida ta tegelikult kunagi ei andnud.
 
-### Nõuanne
-Viha võib olla märk ebaõiglusest ja motiveerida suurteks tegudeks (nagu Martin Luther King Jr puhul), kuid arutelus peab säilitama selge pea. Kui tunned, et vestluskaaslane üritab sind raevu ajada, küsi endalt: "Millised on faktid ja kas need toetavad tema järeldust ka siis, kui ma ei oleks vihane?"
+**Näide 2:**
+
+> Kuidas sa üldse saad arvata, et inimesed arenesid ahvidest! Kas mu vanaema näeb sinu meelest välja nagu neetud ahv?
+
+**Selgitus:** Isegi kui jätta kõrvale tõsiasi, et me ei arenenud ahvidest (meil on tänapäeva Aafrika inimahvidega ühine eellane), on asjaolu, et argumenteerija on ilmselgelt solvunud, faktide seisukohalt ebaoluline.
+
+**Erand:** Nagu kõik emotsioonidele viitamised, töötavad need väga hästi, kui neid kasutatakse lisaks toetatud järeldusele, mitte selle asemel.
+
+*Kas olete väsinud sellest, et valitsus teid ignoreerib? Kas on õige, et rikkaimal 1%-l on nii palju, kui ülejäänutel meist on nii vähe? Kutsun teid täna minu poolt hääletama ja ma pühendan oma karjääri sellele, et Ameerika oleks koht, kus jõukus on ühtlasemalt jaotunud!*
+
+**Lõbus fakt:** Suur Yoda ütles kord: „Hirm viib vihani, viha viib vihkamiseni, vihkamine viib kannatuseni.“ Kogu austuse juures selle armsa väikese rohelise tüübi vastu võib viha olla väga võimas ja tõhus ning viia ka suurte asjadeni. Mõtle Martin Luther King juuniorile.
+
+Muide, Yoda ütlus teeb tegelikult *[libeda tee](libe-nolv.md)* eksituse.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Anger." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Anger
+- Whately, R. (1854). *Rhetoric*. Griffin.

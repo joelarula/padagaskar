@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Selective-Reading"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Selective-Reading"
 loogikavea_nimi: "Valikuline lugemine"
 ingliskeelne_nimi: "Argument by Selective Reading"
 keel: "eesti"
@@ -7,36 +8,38 @@ keel: "eesti"
 
 # Valikuline lugemine
 
-Loogikaviga, mis tekib siis, kui vastaspool valib esitatud argumentide seast välja kõige nõrgema ning ründab seda nii, nagu see oleks olnud peamine või ainus esitatud argument. Sellega püütakse jätta muljet, et kogu vastase positsioon on väär, eirates samal ajal tema tugevamaid tõendeid ja põhjendusi.
+*Ingliskeelne nimetus: Argument by Selective Reading*
 
-See on üks [kirsside noppimise](valikuline-tode.md) (cherry picking) vorme, kus informatsiooni ei valita mitte tõe leidmiseks, vaid vastase naeruvääristamiseks läbi tema nõrgima lüli.
+**Kirjeldus:**
+Kui esitatakse rida argumente või väiteid ja vastane käitub nii, nagu oleks nõrgim argument olnud parim esitatud argument. See on *[kirsside noppimise](kirsinoppimine.md)* vorm ja väga sarnane *[valikulise tähelepanu](valikuline-tahelepanu.md)* eksitusega.
 
-Tuntud ka kui: *valikuline tähelepanu*, *nõrgima lüli ründamine*.
-
-### Loogiline vorm
+**Loogiline vorm:**
 
 Isik 1 esitab argumendid X, Y ja Z.
-Argument Z on neist kõige nõrgem või kergemini ümberlükatav.
-Isik 2 vastab nii, nagu argument Z oleks Isik 1 parim või ainus argument.
 
-### Näide #1
-"Kevin: Ma usun, et Jumala olemasolu poolt räägivad universumi peenhäälestuse argument, teleoloogiline argument ja võib-olla ka see, et üle kahe miljardi inimese maailmas usub seda.
-Sydney: On täiesti absurdne uskuda Jumalasse ainult sellepärast, et paljud teised inimesed seda teevad!"
+Argument Z on nõrgim.
 
-**Selgitus:** Kevin esitas kolm põhjust, millest kaks on tõsised filosoofilised argumendid ja üks (populaarsus) on loogiliselt nõrk. Sydney keskendus ainult sellele nõrgale kohale, jättes mulje, nagu oleks populaarsus Kevini ainus argument.
+Isik 2 vastab nii, nagu oleks argument Z isiku 1 parim argument.
 
-### Näide #2
-"Jona: Jah, inimesed käisid Kuul. Selle kohta on tohutult tõendeid, mis ei pärine ainult NASA-lt või USA valitsuselt. Pealegi ma tunnen isiklikult ühte astronauti, kes kinnitab, et see toimus.
-Biff: Su sõbrale lihtsalt makstakse selle vale ülevalhoidmise eest."
+**Näide 1:**
 
-**Selgitus:** Biff eiras kõiki sõltumatuid tõendeid ja keskendus ainult Jona isiklikule tutvusele, mida on kõige lihtsam rünnata vandenõuteooria abil.
+> Kevin: Ma arvan, et Jumala olemasolu kohta on häid tõendeid peenhäälestuse argumendi, teleoloogilise argumendi ja võib-olla ka selle tõttu, et üle 2 miljardi inimese usub seda.
+>
+> Sydney: On naeruväärne uskuda Jumalasse ainult sellepärast, et paljud teised inimesed ka usuvad!
 
-### Erand
-Nõrgimate argumentide esimesena ümberlükkamine ei ole loogikaviga, tingimusel et pärast seda tegeletakse ka tugevamate argumentidega. See võib olla strateegiline viis "prahi" eemaldamiseks enne sisulist arutelu.
+**Selgitus:** Kevin esitas oma usu kohta Jumalasse kolm põhjust: kaks on arutelu väärt ja üks mitte. Sydney keskendus sellele, mis ei ole, ja vastas nii, nagu oleks see ainus, mille Kevin esitas.
 
-### Nõuanne
-Kui su vestluskaaslane hakkab esitama pikka rida argumente, palu tal viisakalt alustada oma kõige tugevamast põhjendusest. Nii väldid olukorda, kus arutelu takerdub teisejärgulistesse detailidesse ja sa saad tegeleda teema tuumaga.
+**Näide 2:**
+
+> Jona: Jah, inimene käis tõesti Kuul. On olemas [ülekaalukad tõendid, mis ei pärine NASA-lt ega Ameerika Ühendriikide valitsuselt](https://en.wikipedia.org/wiki/Third-party_evidence_for_Apollo_Moon_landings). Pealegi tunnen ma isiklikult üht astronauti, kes osales ühel Apollo missioonil, ja ta kinnitab, et nad tõesti saatsid inimesed Kuule.
+>
+> Biff: Su sõbrale lihtsalt makstakse selle vale põlistamise eest.
+
+**Selgitus:** Biff keskendus kahest argumendist nõrgemale ja eiras teist.
+
+**Erand:** Võib alustada nõrgimate argumentide tagasilükkamisest, kuni jõutakse ka kõige tugevamani.
+
+**Nipp:** Kui su vestluskaaslane hakkab mitut argumenti järjest vuristama, katkesta teda viisakalt ja palu tal alustada oma kõige tugevamast argumendist ning lasta sul sellele vastata, enne kui liigutakse järgmise argumendi juurde.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument by Selective Reading." https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Selective-Reading
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

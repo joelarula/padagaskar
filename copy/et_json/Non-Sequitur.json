@@ -1,0 +1,29 @@
+{
+  "file": "non-sequitur.md",
+  "replaces": "mitte-sequitur.md",
+  "title": "Non sequitur",
+  "aka": [
+    "rööbastelt maha minek",
+    "„see ei järeldu“",
+    "asjakohatu põhjus",
+    "kehtetu järeldus",
+    "toetuse puudumine",
+    "stsenaariumiga argumenteerimine [vorm]",
+    "väär eeldus [vorm]",
+    "küsitav eeldus [vorm]"
+  ],
+  "description": "Kui järeldus ei tulene eeldustest. Mitteformaalsemas arutluses võib see tähendada, et tõendina või põhjusena esitatu on järelduse suhtes ebaoluline või toetab seda väga vähe.",
+  "logical_form": "Esitatakse väide A.\n\nVäite A kohta esitatakse tõendeid.\n\nSeega on väide C tõene.",
+  "examples": [
+    {
+      "example": "Inimestele meeldib üldiselt rannal jalutada. Randades on liiv. Seega oleks liivapõrandate tegemine kodudesse suurepärane mõte!",
+      "explanation": "Kui lahedalt idee liivapõrandatest ka ei kõlaks, ei tulene järeldus eeldustest. Asjaolu, et inimestele meeldib üldiselt liival kõndida, ei tähenda, et nad tahaksid liiva oma koju – täpselt nagu sellest, et inimestele meeldib üldiselt ujuda, ei tulene, et nad peaksid oma maja vee alla laskma."
+    },
+    {
+      "example": "Buddy Burgeris on linna parim toit. Kohalik ajaleht valis Buddy Burgeri esikohale. Seega peaks Buddy Burgeri omanik Phil kandideerima Ameerika Ühendriikide presidendiks.",
+      "explanation": "Vean kihla, et Phil teeb kuradima hea burgeri, kuid sellest ei järeldu, et ta peaks olema president."
+    }
+  ],
+  "exceptions": "Sellel reeglil tõesti erandeid ei ole. Igal heal argumendil peab olema järeldus, mis eeldustest tuleneb.",
+  "tips": "Üks parimaid viise non sequitur'ite paljastamiseks on konstrueerida kehtiv analoogia, mis paljastab argumendi absurdsuse.\n\n**Variatsioonid:** Non sequitur'eid on mitut liiki, sealhulgas *stsenaariumiga argumenteerimine*, kus järelduse toetamiseks esitatakse asjakohatu stsenaarium. Teised vormid kasutavad erinevaid retoorilisi võtteid, mis on järelduse suhtes ebaolulised.\n\n*Väärasid* või *küsitavaid eeldusi* võib pidada faktivigadeks, kuid need võivad samuti viia selleni, et järeldus ei tulene eeldustest, nii et pea ka seda meeles."
+}

@@ -1,45 +1,54 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Heaven"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Heaven"
 loogikavea_nimi: "Taevaga õigustamise eksitus"
 ingliskeelne_nimi: "Appeal to Heaven"
+ladinakeelne_nimi: "deus vult"
 keel: "eesti"
 ---
 
 # Taevaga õigustamise eksitus
 
-Väide, et järeldus tuleb vastu võtta, kuna see on "Jumala tahe" või "jumalate tahe".
+*deus vult*
 
-Tuntud ka kui: *deus vult*, *gott mit uns*, *manifest destiny* (saatuslik ettemääratus), *special covenant* (eriline leping).
+(tuntud ka kui: gott mit uns, ettemääratud saatus (manifest destiny), eriline leping)
 
-Selle eksituse tegija (ja selle aktsepteerija) meelest on Jumala tahe mitte ainult teatav, vaid väitja teab seda ning muid põhjendusi pole vaja.
+*Ingliskeelsed nimetused: Appeal to Heaven, gott mit uns, manifest destiny, special covenant*
 
-### Loogiline vorm
+**Kirjeldus:**
+Väide, et järeldus tuleb vastu võtta, kuna see on „Jumala tahe“ või „jumalate tahe“. Eksituse tegija ja nende jaoks, kes lasevad sellel kehtiva põhjusena läbi minna, ei ole Jumala tahe mitte ainult teadaolev, vaid argumendi esitaja teab seda, ja muud põhjust pole vaja.
 
-Jumal tahab, et me teeksime X.
-Seega me peaksime tegema X.
+**Loogiline vorm:**
 
-### Näide #1
-**Kohtunik:** Miks sa need inimesed tükkideks hakkisid ja blenderisse panid?
-**Hull Larry:** Sest Jumal käskis mul seda teha.
-**Kohtunik:** Minu jaoks piisab. Järgmine kohtuasi!
+Jumal tahab, et me teeksime X-i.
 
-**Selgitus:** Me kõik peaksime olema tänulikud, et meie õigussüsteem nii ei toimi, kuid inimlik mõtlemine küll. Iga päev teevad inimesed asju (või jätavad tegemata) vastavalt sellele, mida nad usuvad olevat oma jumala tahe. Õnneks enamasti ei hõlma see blenderit.
+Seega peaksime tegema X-i.
 
-### Näide #2
-**Ian:** Miks peetakse lugu Aabrahamist ja Iisakist nii "ilusaks" kristlikuks looks? Mees kavatses oma poja elusalt põletada ohvriannina!
-**Wallace:** Sest see oli Jumala tahe, mida Aabraham järgis, hoolimata sellest, kui raske see talle oli. Kas see pole mitte ilus?
-**Ian:** Ma arvan, et seni kuni see on Jumala tahe, on laste elusalt põletamise palve ilus asi.
+**Näide 1:**
 
-**Selgitus:** Tuleb küsida: kuidas sa tead, et see on Jumala tahe? Saatanat peetakse suureks eksitajaks – ta oleks suur vaid siis, kui eksitatavad ei suudaks vahet teha Jumala ja Saatana vahel. Reaalsuses on taevale või Jumalale viitamine loogikast ja mõistusest loobumine ning nagu nägime, potentsiaalselt äärmiselt ohtlik.
+> Kohtunik: Miks te siis need inimesed väikesteks tükkideks raiusite ja tükid mikserisse panite?
+>
+> Hull Larry: Sest Jumal käskis mul seda teha.
+>
+> Kohtunik: Minu jaoks piisav. Järgmine kohtuasi!
 
-### Erand
-Kui oletatav "Jumala tahe" on kooskõlas sellega, mida keegi juba niikuinii teeks või usuks mõistuse põhjal, siis eksitust ei tehta.
+**Selgitus:** Me kõik peaksime tänulikud olema, et meie õigussüsteem nii ei toimi – inimmõtlemine aga toimib. Iga päev teevad või jätavad inimesed asju tegemata selle järgi, mida nad peavad oma jumala tahteks. Õnneks ei hõlma see enamasti mikserit.
 
-*Näide: Ma otsustan teisi inimesi mitte tappa, sest ma ei taha, et nad mind tapaksid, pluss ma usun, et Jumalale see ei meeldiks.*
+**Näide 2:**
 
-### Huvitav fakt
-Mõnikord on ainus vahe usklikkuse ja hullumeelsuse vahel seaduse järgimine.
+> Ian: Miks peetakse lugu Aabrahamist ja Iisakist nii „ilusaks“ kristlikuks looks? See mees oli valmis oma poja inimohvrina elusalt põletama!
+>
+> Wallace: Sest Aabraham järgis Jumala tahet, ükskõik kui raske see talle ka polnud. Kas see pole ilus?
+>
+> Ian: Küllap on siis laste elusalt põletamise palve ilus asi, kui see vaid on Jumala tahe.
+
+**Selgitus:** Tuleb küsida: kust sa tead, et see on Jumala tahe? Saatanat peetakse suureks petjaks – ta oleks suur vaid siis, kui petetavad ei suudaks Jumalal ja Saatanal vahet teha. Tegelikult on Taevale ehk Jumalale viitamine loogikast ja mõistusest loobumine ning, nagu nägime, potentsiaalselt äärmiselt ohtlik.
+
+**Erand:** Kui väidetav „Jumala tahe“ on kooskõlas sellega, mida keegi teeks või usuks niikuinii mõistuse põhjal, eksitust ei tehta.
+
+*Ma otsustan teisi inimesi mitte tappa, sest ma ei tahaks, et nemad otsustaksid mind tappa; lisaks usun, et Jumalale see ei meeldiks.*
+
+**Lõbus fakt:** Mõnikord on ainus erinevus usklikkuse ja hullumeelsuse vahel seaduse järgimine.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Heaven." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Heaven
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -8,45 +8,53 @@ keel: "eesti"
 
 # Laiendatud analoogia
 
+*Ingliskeelne nimetus: Extended Analogy*
+
+**Kirjeldus:**
+Väide, et kuna kaks asja on mingil moel sarnased ja üks neist sarnaneb millegi muuga, peavad mõlemad asjad sarnanema sellele „millelegi muule“.
+
+Sisuliselt on *[reductio ad Hitlerum](reductio-ad-hitlerum.md)* laiendatud analoogia, sest see püüab seostada kedagi Hitleri psühhootilise käitumisega tavaliselt palju süütuma seose kaudu.
+
 **Loogiline vorm:**
 
-* A on mõnes mõttes nagu B.
-* C on nagu B teistmoodi.
-* Seetõttu on A nagu C.
+A sarnaneb mingil moel B-ga.
+
+C sarnaneb B-ga teistmoodi.
+
+Seega sarnaneb A C-ga.
 
 **Näide 1:**
 
-> Jennie: Kõigil, kellel pole probleeme loomade toiduks tapmisega, ei tohiks põhimõtteliselt tekkida probleeme arenenud tulnukate rassiga, kes meid toiduks tapab.
-> 
-> Carl: Puuviljatarid, hullud, kes ei söö midagi peale puu otsast langenud puuviljade, on samuti loomade toiduks tapmise vastu.  Kas sa oled hull nagu nemad?
+> Jennie: Igaühel, kellel pole probleemi loomade toiduks tapmisega, ei tohiks põhimõtteliselt olla probleemi ka sellega, et mõni kõrgelt arenenud tulnukate rass tapab meid toiduks.
+>
+> Carl: Fruktaarlased, need hullud, kes ei söö muud kui puu otsast maha kukkunud puuvilju, on samuti loomade toiduks tapmise vastu. Kas sa oled sama hull nagu nemad?
 
-**Selgitus:** Kuigi ma arvan, et ma ei suuda kunagi maitsvast kanalihast loobuda, teeb Jennie ühe kehtiva analoogia kaudu hea punkti.  Ignoreerides Carli katset* [kaevu mürgitada](https://www.logicallyfallacious.com/logicalfallacies/Poisoning-the-Well)*, kasutades *[argument by emmotive language](https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Emotive-Language) [* ta is,ded by* analoogia](https://www.logicallyfallacious.com/logicalfallacies/Extended-Analogy)*, väites, et puuviljatoitlased on hullumeelsed, peab ka tema jagama, kuna nad mõlemad on sarnased, kuna neil on ühine seisukoht loomade toiduks kasutamisest.
+**Selgitus:** Kuigi ma ei usu, et suudaksin kunagi maitsvast kanast loobuda, teeb Jennie kehtiva analoogia abil hea punkti. Kui jätta kõrvale Carli katse *[kaevu mürgitada](kaevu-murgitamine.md)* *[emotsionaalse keelega](emotsionaalse-keelega-argumenteerimine.md)*, väidab ta *laiendatud analoogia* kaudu, et Jennie jagab ka fruktaarlaste „hullust“, sest nad on sarnased selles, et neil on loomade toiduks kasutamise suhtes ühine seisukoht.
 
 **Näide 2:**
 
-> Teadus ajab sageli asju valesti.  Alles 20. sajandi alguses, kui tuli osakeste füüsika, mõistsid teadlased, et aatom ei ole väikseim eksisteeriv osake.  Nii et võib-olla mõistab teadus varsti, et see on vale universumi vanuse, ülemaailmse üleujutuse, evolutsiooni ja kõigi muude teaduslike faktide kohta, mis sõna-sõnalt lugedes Piibliga vastuolus on.
+> Teadus eksib sageli. Alles 20. sajandi alguses, kui tekkis osakestefüüsika, mõistsid teadlased, et aatom ei ole väikseim olemasolev osake. Nii et võib-olla mõistab teadus peagi, et ta eksib universumi vanuse, ülemaailmse veeuputuse puudumise, evolutsiooni ja kõigi teiste teadusfaktide osas, mis on vastuolus sõna-sõnalt loetud Piibliga.
 
-**Selgitus:** Selle eksituse nägemiseks paneme selle loogilisse vormi, kasutades ainult evolutsiooni väidet:
+**Selgitus:** Selle eksituse nägemiseks paneme selle loogilisse vormi, kasutades ainult evolutsiooniväidet:
 
-P1. Arvata, et aatom on väikseim osake, oli teaduse viga.
+E1. Arvamus, et aatom on väikseim osake, oli teaduse viga.
 
-P2. Evolutsioon on ka teaduse viga.
+E2. Ka evolutsioon on teaduse viga.
 
-C. Seetõttu on teadus, mis arvab, et aatom on väikseim osake, nagu teadus, mis arvab, et evolutsioon on tõsi.
+J. Seega on teaduse arvamus, et aatom on väikseim osake, sarnane teaduse arvamusega, et evolutsioon on tõene.
 
-Eeldus kaks (P2) peaks välja hüppama kui julge oletus, kuigi mitte ekslik.  Pidage meeles, et eeldused ei pea olema tõesed, et argument oleks kehtiv, kuid kui mõlemad eeldused olid tõesed, kas järgneb järeldus (C)?  Ei, *laiendatud eksituse* tõttu.  Põhjus on selles, et kui evolutsioon oleks vale, ei oleks see samal põhjusel, miks teadus arvas, et aatom on väikseim osake.  Teadus "eksis" sel juhul, kuna sellel ei olnud tol ajal veel tegemata avastuste tõttu juurdepääsu kogu tõele.  Kui evolutsioon oleks vale, oleksid kõik tehtud avastused, kindlaks tehtud faktid, paljude teaduste alused, mis on viinud lugematute edusammudeni meditsiinis, kõik surnud valed.  See oleks kujuteldamatute mõõtmete ja tagajärgedega viga, mis teeks lahti teadusliku mõistmise ja uurimise tuuma.
+Teine eeldus (E2) peaks silma hüppama kui julge oletus, kuigi see pole iseenesest eksitus. Pea meeles, et argumendi kehtivuseks ei pea eeldused olema tõesed – aga kui mõlemad eeldused oleksid tõesed, kas järeldus (J) järelduks? Ei, *laiendatud analoogia* tõttu. Põhjus on selles, et kui evolutsioon oleks väär, ei oleks see samal põhjusel, miks teadus arvas aatomi olevat väikseim osake. Teadus „eksis“ toona, sest tal polnud ligipääsu kogu tõele – avastused olid veel tegemata. Kui evolutsioon oleks vale, oleksid kõik tehtud avastused, kindlaks tehtud faktid ja paljude teadusharude alused, mis on viinud lugematute edusammudeni meditsiinis, täiesti valed. See oleks kujuteldamatu ulatuse ja tagajärgedega viga, mis harutaks lahti teadusliku mõistmise ja uurimise tuuma.
 
-**Erand:** Kui suudetakse näidata, et seos kõigi subjektide vahel on sama, pole see ekslik.
+**Erand:** Kui on võimalik näidata tõendeid, et seos kõigi subjektide vahel on sama, ei ole see eksitus.
 
-Hull on mõelda, et porgandil on tunded.
+On hullumeelne arvata, et porganditel on tunded.
 
-Hull on mõelda, et lehmadel on tunded.
+On hullumeelne arvata, et lehmadel on tunded.
 
-Seetõttu on taimetoitlased sama hullud kui puuviljatoitlased.[[1]](#_ftn1)
+Seega on taimetoitlased sama hullud kui fruktaarlased.
 
-**Nipp:** Ärge kutsuge inimesi hulluks – jätke selline psühholoogiline hinnang litsentseeritud spetsialistidele.  Võite neid kutsuda "pähklitööks".
+**Nipp:** Ära nimeta inimesi hulludeks – jäta selline psühholoogiline hinnang litsentseeritud spetsialistidele. Võid neid nimetada „peast segasteks“.
 
 **Viited:**
 - This a logical fallacy frequently used on the Internet. No academic sources could be found.
 - [[1]](#_ftnref) For the record, I certainly do not think vegetarians are crazy, and I don’t even think fruitarians are crazy.  I certainly believe animals have feelings.  Carrots? Not so much.
-

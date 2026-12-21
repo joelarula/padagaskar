@@ -1,0 +1,36 @@
+{
+  "file": "vale-autoriteedile-viitamise-eksitus.md",
+  "title": "Vale autoriteedile viitamise eksitus",
+  "aka": [
+    "kahtlasele autoriteedile viitamine",
+    "küsitavale autoriteedile viitamine",
+    "sobimatule autoriteedile viitamine",
+    "ebakohasele autoriteedile viitamine",
+    "asjakohatule autoriteedile viitamine",
+    "valesse kohta paigutatud autoriteedile viitamine",
+    "ebapädevale autoriteedile viitamine",
+    "vale autoriteedi argument"
+  ],
+  "description": "Väidetava autoriteedi kasutamine oma argumendi tõendina, kuigi see autoriteet ei ole tegelikult autoriteet argumendi seisukohalt oluliste faktide osas. Publikuna asjakohatule autoriteedile lubamine, et see lisaks esitatavale väitele usaldusväärsust. Vaata ka **[autoriteedile viitamise eksitust](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Authority)**.",
+  "logical_form": "Isiku 1 sõnul (kellel on Y tõesuse osas vähe või üldse mitte asjatundlikkust) on Y tõene.\n\nSeega on Y tõene.\n\nIsiku 1 sõnul (kellel on Y tõesuse osas vähe või üldse mitte asjatundlikkust) on Y tõene.\n\nSeega on Y tõenäolisemalt tõene.\n\nEkspert A avaldab oma seisukoha küsimuses B.\n\nEksperdi A asjatundlikkuse valdkonnal on küsimusega B vähe või üldse mitte midagi pistmist.\n\nEksperdi A arvamus mõjutab seda, mida inimesed küsimusest B arvavad.",
+  "examples": [
+    {
+      "example": "Minu 5. klassi õpetaja ütles mulle kord, et tüdrukud lähevad poistest hulluks, kui need õpivad tantsima. Seega, kui tahad, et daamid sinust hulluks läheksid, õpi tantsima.",
+      "explanation": "Isegi kui 5. klassi õpetaja oleks suhete ekspert, on tema arvamus selle kohta, mis paneb tüdrukud poistest „hulluks minema“, parimal juhul spekulatiivne või ehk kaudne. Teisisõnu on õpetaja asjatundlikkus tantsus, mitte külgetõmbe psühholoogias."
+    },
+    {
+      "example": "Paavst ütles mulle, et preestrid suudavad muuta leiva ja veini Jeesuse ihuks ja vereks. Paavst ei ole valetaja. Seega suudavad preestrid seda tõesti teha.",
+      "explanation": "Paavst võib uskuda seda, mida ta ütleb, ja võib-olla paavst ei ole valetaja, kuid paavst ei ole autoriteet *fakti* osas, et leib ja vein tegelikult muutuvad Jeesuse ihuks ja vereks. Lõppude lõpuks, kui palju liha ja verd sel Jeesusel tegelikult anda on?"
+    },
+    {
+      "example": "Dr Dean, teleri kuumim uus psühholoog, ütleb, et kohviklistiirid on „nooruse allikas“. Too mulle see kohviklistiir!",
+      "explanation": "Isegi kui eeldada, et dr Dean on tõepoolest litsentseeritud psühholoog, ei anna see talle pädevust anda nõu psühholoogiaga mitteseotud küsimustes, nagu kohviklistiirid. Nagu jämesool, on ka dr Dean suure tõenäosusega täis... obligatoorseid anaeroobe. Tema asjatundlikkuse laiendamine psühholoogialt jämesoole küsimustele on eksitus."
+    },
+    {
+      "example": "Minu raamatupidaja ütleb, et järgmise 90 päeva jooksul pannakse president ametist tagandamise menetluse alla! Seega peaksime seda väidet tõsiselt võtma!",
+      "explanation": "Kui raamatupidajal pole presidendiameti kohta mingit siseinfot, on tema raamatupidamisalasel asjatundlikkusel vähe pistmist praeguse administratsiooni, poliitika ja konstitutsioonilise õigusega."
+    }
+  ],
+  "exceptions": "Ära suru inimesi kindlate asjatundlikkuse valdkondade lahtritesse. Arst võib olla ka õmblemise ekspert. Lendõngitseja võib olla ka õigusekspert. Ja patendiametnik võib olla ka kvantmehaanika ekspert.",
+  "tips": "Hoidu oma *kinnituskalde* eest. Võib-olla tahad, et keegi oleks teemas autoriteet, ja see soov paneb sind otsima kinnitavat teavet ning eirama vastuolulist teavet."
+}

@@ -11,7 +11,7 @@
     "traditional wisdom"
   ],
   "description": "Using historical preferences of the people (tradition), either in general or as specific as the historical preferences of a single individual, as evidence that the historical preference is correct.  Traditions are often passed from generation to generation with no other explanation besides, “this is the way it has always been done”—which is not a reason, *it is an absence of a reason*.",
-  "logical_form": "",
+  "logical_form": "We have been doing X for generations.\n\nTherefore, we should keep doing X.\n\nOur ancestors thought X was right.\n\nTherefore, X is right.",
   "examples": [
     {
       "number": 1,

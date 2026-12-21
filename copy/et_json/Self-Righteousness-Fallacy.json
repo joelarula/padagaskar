@@ -1,0 +1,20 @@
+{
+  "file": "enesekindla-oigemeelsuse-eksitus.md",
+  "replaces": "eneseoiguse-eksitus.md",
+  "title": "Enesekindla õigemeelsuse eksitus",
+  "aka": [],
+  "description": "Eeldamine, et kuna sinu kavatsused on head, on tõde või faktid sinu poolel. Vaata ka *[õigemeelsuse eksitust](https://www.logicallyfallacious.com/logicalfallacies/Righteousness-Fallacy)*.",
+  "logical_form": "Sa esitad väite X.\n\nSul on head kavatsused.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Ricki: Kas sa arvad, et abordiga eemaldatud lootel on tunded?\n\nJenni: Iga auväärne ja lahke inimene peaks ütlema, et neil on tunded. Nii et jah.",
+      "explanation": "Jenni võib olla au kuninganna, kelle kutsikasilmadest nõrgub lahkust, kuid need omadused ei sõltu inimese võimest fakte teada või olemasolevate andmete põhjal täpse järelduseni jõuda."
+    },
+    {
+      "example": "Jenni: Kas loode on inimene?\n\nRicki: Ei, sest ma ei ole koletis ega väidaks kunagi, et soovimatu inimese tapmine on okei.",
+      "explanation": "Ricki esitab väite loote kohta ja kasutab väite toetamiseks fakti, et ta „ei ole koletis“, mis on tema kavatsustest sõltumatu."
+    }
+  ],
+  "exceptions": "See puudutab fakte, mitte subjektiivset tõde. Õigemeelsuse ideed saame kasutada järeldamaks, mida me millestki või kellestki arvame. Näiteks\n\n*Jenni: Kas sa pead loodet sama väärtuslikuks kui inimest?*\n\n*Ricki: Ei, sest ma ei ole koletis ega väidaks kunagi, et soovimatu inimese tapmine on okei.*\n\n**Lõbus fakt:** *Enesekindel õigemeelsus* (ingl *self-righteous*) on defineeritud kui kindlus – eriti põhjendamatu kindlus –, et ollakse täiesti õigus või moraalselt üleolev. *Enesekindla õigemeelsuse eksitus* järgib üldisemat määratlust, mille järgi ollakse õigus „heade kavatsuste“ tõttu.",
+  "tips": ""
+}

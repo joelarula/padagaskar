@@ -1,0 +1,20 @@
+{
+  "file": "iga-ja-koigi-eksitus.md",
+  "replaces": "koigi-ja-koigi-eksitus.md",
+  "title": "Iga ja kõigi eksitus",
+  "aka": [],
+  "description": "Kui argument sisaldab nii üldisus- kui ka olemasolukvantoreid (kõik, mõni, mitte ükski, iga) erinevates tähendustes ja kvantorite järjekord pööratakse ümber. See on *[mitmetähenduslikkuse eksituse](lf:Equivocation)* eriline vorm.",
+  "logical_form": "Kvantor X, seejärel kvantor Y.\n\nSeega kvantor Y, seejärel kvantor X.",
+  "examples": [
+    {
+      "example": "Igaüks peaks tegema kellelegi midagi head. Mina olen keegi, nii et igaüks peaks tegema mulle midagi head!",
+      "explanation": "Meil on kvantorite ümberpööramine.\n\n*Igaüks (kvantor X) peaks tegema kellelegi (kvantor Y) midagi head. Mina olen keegi (kvantor Y), nii et igaüks (kvantor X) peaks tegema mulle midagi head!*\n\nEeldades, et inimene nõustub eeldusega „igaüks peaks tegema kellelegi midagi head“, tähendab sõna „keegi“ selles lauses „üks või teine inimene“, teises lauses aga „konkreetne inimene“. Sõna „keegi“ tähendusi segamini ajades näib, et esitame tugeva argumendi, kuigi tegelikult ei esita."
+    },
+    {
+      "example": "Igaüks armastab kedagi.\n\nMina olen keegi.\n\nSeega armastavad kõik mind!",
+      "explanation": "„Keegi“ (kvantor X) viitas esimeses eelduses „suvalisele inimesele“. Teises eelduses viitab „keegi“ konkreetselt minule. Järelduses on kvantorite järjekord eeldustes esitatuga võrreldes ümber pööratud."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.",
+  "tips": "Kellelegi midagi head teha on tõesti hea mõte."
+}

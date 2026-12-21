@@ -6,7 +6,7 @@
     "improper transposition"
   ],
   "description": "A formal fallacy where in the valid transpositional form of an argument, we fail to switch the antecedent and consequent.  The valid form of this argument is as follows:\n\nIf P then Q.\n\nTherefore, if not-Q then not-P.\n\nNotice we switch (transpose) the P and the Q, then negate them both.  We commit the fallacy when we fail to transpose (switch) them.",
-  "logical_form": "",
+  "logical_form": "If P then Q.\n\nTherefore, if not-P then not-Q.\n\nIf not-P then not-Q.\n\nTherefore, if P then Q.",
   "examples": [
     {
       "number": 1,

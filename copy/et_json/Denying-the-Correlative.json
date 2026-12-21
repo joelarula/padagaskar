@@ -1,0 +1,21 @@
+{
+  "file": "korrelatiivi-eitamine.md",
+  "title": "Korrelatiivi eitamine",
+  "aka": [
+    "korrelatiivse sidesõna eitamine"
+  ],
+  "description": "Alternatiivide sissetoomine olukorras, kus neid tegelikult ei ole. See võib juhtuda, kui valikutena esitatakse kaks teineteist välistavat väidet (*korrelatiivne sidesõna*) ning ühe või teise valimise asemel tuuakse sisse kolmas – tavaliselt selleks, et kõrvale hiilida kahe esitatud alternatiivi vahel valimisest.",
+  "logical_form": "Kas X või mitte X.\n\nSeega Y.",
+  "examples": [
+    {
+      "example": "Rocco: Kas sul on need viis tonni, mis sa mulle võlgned, või ei ole?\n\nPaulie: Ma saan need hankida.\n\nRocco: See tähendab, et sul ei ole?\n\nPaulie: Ma tean kedagi, kellel on.\n\nRocco: Kuula hoolega: kas sul on mu raha või ei ole?\n\nPaulie: Ei ole.\n\n(pesapallikurika poolt purustatavate põlvekedrade heli)",
+      "explanation": "Rocco esitas lihtsa küsimuse ja Paulie tegi enda turvalisuse huvides *korrelatiivi eitamise* eksituse, pakkudes valikule, millel oli ainult kaks võimalust, veel ühe variandi. Kui Paulie oleks olnud nutikam, oleks ta võinud eksitust vältida ja oma põlvekedrad päästa aususe ja pisut läbirääkimistega:\n\nRocco: Kas sul on need viis tonni, mis sa mulle võlgned, või ei ole?\n\nPaulie: Ei ole. Ma saan aru, et ma ei pidanud oma osa kokkuleppest, seega hüvitan selle sulle.\n\nRocco: Mida sa sellega öelda tahad?\n\nPaulie: Ma saan sinu 5000 dollarit homseks selleks ajaks, pluss 500 dollarit lisaks selle eest, et pidid ühe päeva kauem ootama.\n\nRocco: Kokku lepitud. Tulen homme samal ajal tagasi.\n\n(kurgust tagasi oma kohale vajuva südame heli)"
+    },
+    {
+      "example": "Kohtunik: Niisiis, kas te tapsite oma üürileandja või mitte?\n\nKirk: Ma kaklesin temaga.",
+      "explanation": "See on klassikaline juhtum, kus oodatakse vastust „jah“ või „ei“ ning see on ainus vastuvõetav vastus sellisele küsimusele, kuid Kirk põikleb küsimusest kõrvale, pakkudes kolmanda vastusevariandi, mis jätab algse küsimuse vastuseta."
+    }
+  ],
+  "exceptions": "Kui teineteist mittevälistavaid valikuid esitatakse teineteist välistavatena, lasub eksitus valikute esitajal (*[vale dilemma](lf:False-Dilemma)*).",
+  "tips": "Ära laena raha kelleltki, kelle nimi on „Rocco“."
+}

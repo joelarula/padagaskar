@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Stupidity"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Stupidity"
 loogikavea_nimi: "Rumalusele rõhumise eksitus"
 ingliskeelne_nimi: "Appeal to Stupidity"
 keel: "eesti"
@@ -7,34 +8,42 @@ keel: "eesti"
 
 # Rumalusele rõhumise eksitus
 
-Loogikaviga, mis seisneb mõistuspärase arutelu, loogika, teaduse või intellektuaalsuse teadlikus alavääristamises. Selle asemel, et käsitleda argumente sisuliselt, kutsutakse kuulajaid üles usaldama pigem "kõhutunnet", emotsioone või "lihtsat talupojatarkust", maalides haridusest ja kriitilisest mõtlemisest negatiivse või elukauge pildi.
+*Ingliskeelne nimetus: Appeal to Stupidity*
 
-Seda tehnikat kasutatakse sageli selleks, et vältida ebamugavaid fakte või keerulisi selgitusi, muutes teadmatuse justkui vooruseks või autentseks elutunnetuseks.
+**Kirjeldus:**
+Püüd panna kuulajaskond alahindama mõistust ja intellektuaalset arutelu või mõistuse ja intellektuaalse arutelu alahindamine argumenteerija retoorika põhjal.
 
-Tuntud ka kui: *anti-intellektuaalsus*, *mõistuse alavääristamine*.
+**Loogiline vorm:**
 
-### Loogiline vorm
+Isik 1 pisendab mõistuse, loogika või teaduse tähtsust.
 
-Isik 1 pisendab mõistuse, loogika või teaduslike andmete tähtsust.
-Isik 1 esitab emotsionaalse väite või üleskutse.
-Kuulajaskond, olles "mõtlemisest" loobunud, aktsepteerib väidet kergemini.
+Isik 1 esitab väite, argumendi või kinnituse.
 
-### Näide #1
-"Teate, mis on tänapäeva ühiskonna suurim probleem? Me analüüsime kõike surnuks! Meil on vaja vähem mõelda ja rohkem südamega tunda! Unustage need keerulised graafikud ja liituge minu eneseabikursusega kohe täna!"
+Kuulajaskond aktsepteerib väidet, argumenti või kinnitust tõenäolisemalt.
 
-**Selgitus:** See on tüüpiline manipulatsioonivõte, kus kriitiline mõtlemine kuulutatakse takistuseks õnne ja edu teel. Inimesi viiakse emotsionaalsesse seisundisse, kus nad teevad impulsiivseid otsuseid, eirates ratsionaalset analüüsi (nt kursuse sisu või hinna mõistlikkust).
+**Näide 1:**
 
-### Näide #2
-"Minu vastaskandidaat armastab teid loopida statistika ja andmetega selle kohta, kuidas tööhõive on paranenud. Aga statistika ei pane teie lauale leiba! Teie tunnete oma rahakotis, et elu on läinud halvemaks. Tunded on tõelisemad kui mingid numbrid paberil."
+> Anthony: Kas teate, mis meil täna viga on? Me mõtleme liiga palju! Me peame tegutsema rohkem südame ja kõhutundega! Täna on ülejäänud elu esimene päev! Registreeru kohe minu 30-päevasele programmile vaid 999,99 dollari eest!
+>
+> Publik: (hõiskab ohjeldamatult)
 
-**Selgitus:** Siin asendatakse objektiivsed andmed subjektiivsete tunnetega. Kuigi tunded on reaalsed, on majanduslik olukord objektiivne nähtus, mida andmed peegeldavad täpsemalt kui hetkeemotsioon. Statistika alavääristamine aitab poliitikul vältida faktipõhist vaidlust.
+**Selgitus:** Levinud veenmisvõte on viia inimesed emotsionaalsesse seisundisse ja panna nad selles seisundis tegema emotsionaalset otsust. Just seda teeb Anthony siin, õõnestades samal ajal kriitilise mõtlemise tähtsust.
 
-### Erand
-Seda eksitust ei tohi ajada segamini olukordadega, kus otsus ongi loomuomaselt subjektiivne või emotsionaalne (nt "milline kutsikas sulle kõige rohkem meeldib?" või "millist värvi seina sa eelistad?"). Sellistel puhkudel on tunded asjakohased ja loogika ei pruugi olla esmatähtis.
+**Näide 2:**
 
-### Nõuanne
-Ole ettevaatlik, kui keegi kutsub sind üles "mitte mõtlema" või "loogikat unustama". Tavaliselt on see märk sellest, et tema argument ei kannataks kriitilist pilku välja. Pea meeles, et tunded on olulised, kuid need ei asenda fakte ega loogilist arutelu.
+> Poliitik: Teine kandidaat armastab meid pommitada statistika ja andmetega, mis näitavad, kui palju majandus on paranenud. Aga andmed ja statistika ei toida meie lapsi. Te tunnete seda. Majandus on läinud halvemaks! Tunded on olulisemad kui faktid.
+
+**Selgitus:** Siin on tugev emotsionaalne üleskutse, millega kaasneb statistika ja andmete (st faktide) alavääristamine tunnete kasuks, et vastata objektiivsele küsimusele: kas majandus on paranenud?
+
+**Erand:** Ära aja rumalusele rõhumist segi aratsionaalse argumendiga. Aratsionaalsed argumendid ei allu mõistusele ja põhinevad õigustatult tunnetel. Seega ei ole inimestelt „mõistuse“ kõrvalejätmise palumine ekslik.
+
+*Ema: Millist kutsikat sa tahad?*
+
+*Laps: Nad kõik on nii armsad ja armastusväärsed. Nad kõik näevad terved välja… Ma ei suuda otsustada!*
+
+*Ema: Mine kõhutunde järgi. Millise vastu on sul kõige tugevamad tunded?*
+
+**Nipp:** Kui valid pesakonnast kutsikat, ära vali kõige hullumeelsemat.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Stupidity." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Stupidity
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

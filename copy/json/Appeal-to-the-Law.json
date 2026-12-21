@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "When following the law is assumed to be the morally correct thing to do, without justification, or when breaking the law is assumed to be the morally wrong thing to do, without justification.",
-  "logical_form": "",
+  "logical_form": "X is illegal. Therefore, it is immoral.\n\nY is legal. Therefore, it is moral.",
   "examples": [
     {
       "number": 1,
@@ -18,7 +18,7 @@
     }
   ],
   "exceptions": "Sometimes what is illegal is clearly immoral, and no justification is required. For example, if someone were to say, \"How could you kick that old lady while laughing? That is a horrible thing to do, and you can go to jail!\"",
-  "tips": "",
+  "tips": "Laws become archaic when they do not keep up with social norms and cultural changes. What was once deemed \"immoral\" could easily change to \"moral\" within a few years and vice versa. Never simply assume that laws are good and right; demand justification.",
   "references": [
     "This is an original logical fallacy named by the author."
   ],

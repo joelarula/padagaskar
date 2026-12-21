@@ -1,0 +1,23 @@
+{
+  "file": "jaotamata-keskmise-termini-eksitus.md",
+  "replaces": "jaotamata-keskpaiga-eksitus.md",
+  "title": "Jaotamata keskmise termini eksitus",
+  "aka": [
+    "valesti jaotatud keskmine termin",
+    "jaotamata keskterm"
+  ],
+  "description": "Formaalne eksitus kategoorilises süllogismis, kus *keskmine termin* ehk termin, mis järelduses ei esine, ei ole jaotatud kahele ülejäänud terminile.",
+  "logical_form": "Kõik A-d on C-d.\n\nKõik B-d on C-d.\n\nSeega kõik A-d on B-d.",
+  "examples": [
+    {
+      "example": "Kõik lõvid on loomad.\n\nKõik kassid on loomad.\n\nSeega kõik lõvid on kassid.",
+      "explanation": "Meid petetakse, sest järeldus tundub mõistlik, ja laiskusest võtame argumendi omaks – kuid argument on kehtetu ning uusi termineid sisse pannes, nagu järgmises näites, näeme, miks."
+    },
+    {
+      "example": "Kõik kummitused on väljamõeldud.\n\nKõik ükssarvikud on väljamõeldud.\n\nSeega kõik kummitused on ükssarvikud.",
+      "explanation": "Kuigi võib olla kummitusi, kes on ükssarvikud, ei järeldu see eeldustest: ainus, mida eeldused meile kummituste ja ükssarvikute kohta ütlevad, on see, et mõlemad on väljamõeldud – meil pole mingit infot selle kohta, kuidas nad omavahel seotud on.\n\n**Lõbus fakt:** Mul on usaldusväärsest allikast teada, et ükssarvikud tõepoolest kakavad vikerkaari."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

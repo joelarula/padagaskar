@@ -1,0 +1,22 @@
+{
+  "file": "mangumudeli-eksitus.md",
+  "replaces": "ludic-fallacy.md",
+  "title": "Mängumudeli eksitus",
+  "aka": [
+    "luudiline eksitus"
+  ],
+  "description": "Eeldus, et laitmatud statistilised mudelid kehtivad olukordades, kus need tegelikult ei kehti. Selle tulemuseks võib olla liigne usaldus tõenäosusteooria vastu või lihtsalt teadmatus, kus täpselt see kehtib, erinevalt kaootilistest olukordadest või olukordadest, kus välismõjud on ennustamiseks liiga peened või arvukad.",
+  "logical_form": "Esitatakse väide.\n\nViidatakse statistikale, mõistust eiratakse.\n\nSeega kasutatakse statistilist vastust väite toetamiseks või tagasilükkamiseks.",
+  "examples": [
+    {
+      "example": "Selle eksituse parima näite esitab mõiste looja Nassim Nicholas Taleb oma 2007. aasta raamatus *Must luik*. On kaks inimest:\n\n*Dr John, keda peetakse teaduse ja loogilise mõtlemise meheks.*\n\n*Paks Tony, keda peetakse meheks, kes elab oma nutikuse najal.*\n\n*Kolmas osapool küsib neilt: „Oletame, et ausat münti visatakse 99 korda ja iga kord tuleb kull. Milline on tõenäosus, et ka 100. viskel tuleb kull?“ Dr John ütleb, et varasemad tulemused tõenäosust ei mõjuta, seega peab tõenäosus olema endiselt 50/50. Paks Tony ütleb, et tõenäosus, et münt annab 99 korda järjest kulli, on nii väike (vähem kui 1 : 6,33 × 10^29), et algne eeldus, et mündil on 50/50 võimalus kulli anda, on suure tõenäosusega vale.*",
+      "explanation": "Kujuta ette, et vaatad mündiviset. Teades kõike *[mänguri eksituse](https://www.logicallyfallacious.com/logicalfallacies/Gamblers-Fallacy)* kohta, peaksid sa palju kauem vastu kui keegi Paksu Tony sarnane, enne kui jõuad punkti, kus ütled: „Olgu, selle mündiga on midagi lahti.“ Mis hetkel muutub ekslikuks arutluseks jätkuvalt väita, et oled lihtsalt tunnistajaks „tõenäosuse paratamatule tulemusele“? Kindlat vastust ei ole – oma otsust tuleb argumenteerida ja toetada kindlate põhjustega."
+    },
+    {
+      "example": "Lolita: Kuna umbes pooled maailma inimestest on naised, on tõenäosus, et järgmine sellest uksest välja astuv inimene on naine, umbes 50/50.\n\nCelina: Kas sa saad aru, et see on dr Vulvasteini, günekoloogi, uks?",
+      "explanation": "Lolita keskendub puhtalt statistikale ja eirab tegelikku mõistust."
+    }
+  ],
+  "exceptions": "Vt näite 1 selgitust.\n\n**Lõbus fakt:** Kaoseteooria mängib meie universumis tohutut rolli ja jääb kaugelt väljapoole selle raamatu ulatust. Mis puutub sellesse eksitusse, siis paljud asjad, mis näivad juhuslikud, on tegelikult kaootilised süsteemid ehk ettearvamatud deterministlikud süsteemid. Juhusliku tõenäosuse reeglite rakendamine sellistel juhtudel toob kaasa igasuguseid vigu.",
+  "tips": ""
+}

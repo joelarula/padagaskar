@@ -8,50 +8,50 @@ keel: "eesti"
 
 # Poliitilise korrektsuse eksitus
 
-(tuntud ka kui: Arvuti eksitus)
+(tuntud ka kui: PK-eksitus)
 
-inglise (also known as: PC fallacy)
+*Ingliskeelsed nimetused: Political Correctness Fallacy, PC fallacy*
 
 **Kirjeldus:**
-See on lähiajaloos tavaline.  See on oletus või möönmine, et kaks või enam rühma, indiviidi või rühmade või indiviidide ideed on võrdsed, võrdse väärtusega või mõlemad tõesed, mis põhineb hiljutisel poliitilise korrektsuse fenomenil, mida defineeritakse kui *terminit, mis tähistab keelt, ideid, poliitikat ja käitumist, mille eesmärk on minimeerida sotsiaalseid ja institutsionaalseid kuritegusid teatud ametialase, soolise, seksuaalse sättumuse, usutunnistuse, ideoloogiad, puue ja vanusega seotud kontekstid ning, nagu seda terminit väidetakse, tehes seda liiga palju.*
+See on viimasel ajal levinud eksitus. See on eeldus või tunnistus, et kaks või enam rühma, isikut või rühmade või isikute ideed on võrdsed, võrdse väärtusega või mõlemad tõesed, tuginedes hiljutisele poliitilise korrektsuse nähtusele, mida defineeritakse kui *mõistet, mis tähistab keelt, ideid, poliitikaid ja käitumist, mida nähakse püüdlusena minimeerida sotsiaalset ja institutsionaalset solvamist seoses elukutse, soo, rassi, kultuuri, seksuaalse sättumuse, teatud teiste religioonide, uskumuste või ideoloogiate, puude ja vanusega, ning mis, nagu mõiste väidab, teeb seda liigsel määral.*
 
-Seda võib vaadelda kui * [stereotüüpimine (eksitus).](https://www.logicallyfallacious.com/logicalfallacies/Stereotyping-the-fallacy)* üleparandus.
+Seda võib vaadelda kui *[stereotüpiseerimise (eksituse)](stereotupiseerimine-eksitus.md)* ülekorrigeerimist.
 
 **Loogiline vorm:**
 
-* Väide A on poliitiliselt ebakorrektne.
-* Seetõttu on väide A vale.
+Väide A on poliitiliselt ebakorrektne.
+
+Seega on väide A väär.
 
 **Näide 1:**
 
-> Rassiline/kultuuriline profiilide koostamine lennujaamades on vale.  Täiskasvanud Lähis-Ida mees on sama suure tõenäosusega terrorist kui nelja-aastane Ameerika tüdruk.
+> Rassiline/kultuuriline profileerimine lennujaamades on vale. Täiskasvanud Lähis-Ida päritolu mees on terrorist sama tõenäoliselt kui neljaaastane Ameerika tüdruk.
 
-**Selgitus:** Kuigi paljud asjad on võimalikud, sealhulgas nelja-aastane Ameerika tüdruk on terrorist, töötab profiilide koostamine tõenäosuste põhjal. Poliitkorrektsuse lisamine on vastuolus mõistusega, väites, et iga inimene on sama suure tõenäosusega terrorist.
+**Selgitus:** Kuigi paljud asjad on võimalikud, sealhulgas see, et neljaaastane Ameerika tüdruk on terrorist, töötab profileerimine tõenäosustega. Poliitilise korrektsuse sissetoomine läheb siin mõistusega vastuollu, väites, et iga inimene on terrorist sama tõenäoliselt.
 
 **Näide 2:**
 
-> Kuriteo toime pannud maskis isik oli umbes 6’2" ja võttis käega maha neli meessoost turvameest. Sama tõenäoline on, et kurjategija oli naine.
+> Kuriteo toime pannud maskis isik oli umbes 6 jalga ja 2 tolli pikk ning võttis paljaste kätega maha neli meessoost turvatöötajat. Sama tõenäoliselt oli kurjategija naine.
 
-**Selgitus:** Kuigi on kindlasti võimalik, et kurjategijaks on 6’2-tolline naisvõitluskunstide meister, on see väga ebatõenäoline ja oleks ressursi raiskamine, kui küsitleda paarisarvu mehi ja naisi, lähtudes soovist mitte diskrimineerida.
+**Selgitus:** Kuigi on kindlasti võimalik, et kurjategija on 6 jala ja 2 tolli pikkune naissoost võitluskunstide meister, on see väga ebatõenäoline ja oleks ressursside raiskamine küsitleda võrdset arvu mehi ja naisi lihtsalt soovist mitte diskrimineerida.
 
 **Näide 3:**
 
-> Igaühel on õigus oma usulistele tõekspidamistele.  Nii et kui alasti tänaval tantsimine on osa nende rituaalist, peame neile seda õigust laiendama.
+> Igaühel on õigus oma usulistele veendumustele. Nii et kui alasti tänavatel tantsimine on osa nende rituaalist, peame neile selle õiguse andma.
 
-**Selgitus:** Kas kõik usupõhised käitumisviisid on vastuvõetavad?  Kas me peame lubama igasugusel religiooni väljendamisel?  Kuhu me tõmbame piiri ja miks?
+**Selgitus:** Kas kõik usul põhinevad käitumisviisid on vastuvõetavad? Kas peame lubama igasugust usu väljendamist? Kuhu tõmbame piiri ja miks?
 
 **Näide 4:**
 
-> Neitside ohverdamine on osa selle hõimu kultuurist ja pärandist.  Seetõttu on see sama aktsepteeritav kui meie kultuuri traditsioon süüa pesapallimängul hot dogi.
+> Neitsite ohverdamine on osa selle hõimu kultuurist ja pärandist. Seega on see sama vastuvõetav kui meie kultuuri traditsioon süüa pesapallimängul hot-dogi.
 
-**Selgitus:** Siin me siseneme moraali valdkonda ja otsustame kaitsta "kultuurilist veendumust" noore tüdruku elu päästmise asemel.
+**Selgitus:** Siin siseneme moraali valdkonda ja valime „kultuurilise uskumuse“ kaitsmise noore tüdruku elu päästmise asemel.
 
-Need näited – ja see eksitus – on väga vastuolulised.  Nagu kõik eksitused, tuleb esitada argumente.  Ma väidan, et arvuti võib paljudel juhtudel olla ekslik.  Võite nõustuda, võite mitte nõustuda.  Mõlemal juhul olge valmis oma seisukoha poolt mõjuvatel põhjustel argumenteerima.
+Need näited – ja see eksitus – on väga vastuolulised. Nagu kõigi eksituste puhul, tuleb esitada argumente. Mina esitan argumendi, et poliitiline korrektsus võib paljudel juhtudel olla eksitus. Võid nõustuda, võid mitte nõustuda. Igal juhul ole valmis oma seisukohta kehtivate põhjustega kaitsma.
 
-**Erand:** Vaata ülalt.
+**Erand:** Vt eespool.
 
-**Nipp:** Arvutiks olemise tuumaks on usk, et sotsiaalse ja institutsionaalse solvamise minimeerimine on lahke ja kaastundlik tegevus. Ärge ajage seda segamini väite tõesuse kindlakstegemisega selle tajutava poliitilise korrektsuse põhjal. Reaalsus ei hooli sotsiaalsest ja institutsionaalsest solvamisest.
+**Nipp:** Oma olemuselt on „poliitiliselt korrektne“ olemine uskumus, et sotsiaalse ja institutsionaalse solvamise minimeerimine on lahke ja kaastundlik tegu. Ära aja seda segi eksitusega, kus väite tõesus määratakse selle tajutava poliitilise korrektsuse põhjal. Reaalsus ei hooli sotsiaalsest ega institutsionaalsest solvamisest.
 
 **Viited:**
 - This is an original logical fallacy named by the author.
-

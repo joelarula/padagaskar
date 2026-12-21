@@ -1,38 +1,43 @@
 ---
 allikad:
- - "https://www.logicallyfallacious.com/logicalfallacies/Anonymous-Authority"
-loogikavea_nimi: "Anonyümse autoriteedi eksitus"
+  - "https://www.logicallyfallacious.com/logicalfallacies/Anonymous-Authority"
+loogikavea_nimi: "Anonüümse autoriteedi eksitus"
 ingliskeelne_nimi: "Anonymous Authority"
 keel: "eesti"
 ---
 
-# Anonyümse autoriteedi eksitus
+# Anonüümse autoriteedi eksitus
 
-(tuntud ka kui: viide anonüümsele autoriteedile)
+(tuntud ka kui: anonüümsele autoriteedile viitamine)
+
+*Ingliskeelsed nimetused: Anonymous Authority, appeal to anonymous authority*
 
 **Kirjeldus:**
-See loogikaviga seisneb selles, et väite tõestuseks viidatakse määratlemata või täpsustamata allikale. Sageli kasutatakse väljendeid nagu "öeldakse, et...", "on räägitud...", "ma kuulsin, et...", "uuringud näitavad..." või viidatakse üldistatud gruppidele nagu "teadlased ütlevad...". Kui allikat pole võimalik tuvastada, ei saa ka selle usaldusväärsust kontrollida. Anonüümsetele allikatele viitamine on sageli viis fakte välja mõelda, liialdada või moonutada, et panna teisi oma väidet uskuma. Mõnikord tehakse seda ka alateadlikult.
+Kui väite tõendina kasutatakse täpsustamata allikat. Sellele viitavad tavaliselt sellised väljendid nagu „Öeldakse, et…“, „On öeldud…“, „Ma kuulsin, et…“, „Uuringud näitavad…“ või üldistatud rühmad, näiteks „teadlased ütlevad…“. Kui me jätame autoriteedi allika täpsustamata, ei saa me allikat ega seega ka argumendi usaldusväärsust kontrollida. Anonüümsetele allikatele viitamine on enamasti viis fakte välja mõelda, liialdada või moonutada, et petta teisi sinu väidet aktsepteerima. Mõnikord toimub see pettus alateadlikult – see ei pruugi alati olla tahtlik.
 
 **Loogiline vorm:**
 
-* Isik 1 on kuulnud, et X on tõene.
-* Järelikult on X tõene.
+Isik 1 kuulis kunagi, et X on tõene.
+
+Seega on X tõene.
 
 **Näide 1:**
 
-> "Tead ju küll, öeldakse, et kui sa neelad nätsu alla, siis kulub selle seedimiseks seitse aastat. Nii et ära iial neela nätsu!"
+> Tead, öeldakse, et kui neelad nätsu alla, kulub selle seedimiseks seitse aastat. Nii et mida iganes sa teed, ära neela nätsu alla!
 
-**Selgitus:** "Nemad" eksivad, nagu sageli juhtub. Näts läbib seedesüsteemi muutumatult ega jää seitsmeks aastaks kehasse.
+**Selgitus:** „Nemad“ eksivad, nagu „nemad“ tavaliselt eksivad. Näts läbib seedesüsteemi suhteliselt muutumatul kujul, kuid ei logele seal 7 aastat nagu tudeng, kes kardab tööle minna. „Nemad“ on *anonüümsele autoriteedile* viitamise levinud vorm.
 
 **Näide 2:**
 
-> "Universum on 13,7 miljardit aastat vana? See on vandenõu! Lugesin kunagi artiklit, kus tuntud teadlased leidsid tõendeid, et universum loodi 6000 aastat tagasi, aga nad pidid töökoha kaotamise hirmus vaikima!"
+> 13,7 miljardi aasta vanune universum on suur vandenõu. Lugesin kunagi artiklit, kus need tuntud teadlased leidsid tugevaid tõendeid, et universum loodi 6000 aastat tagasi, kuid töökoha kaotamise tõttu olid nad sunnitud vaikima!
 
-**Selgitus:** Kui me ei tea, kes need teadlased on või kui usaldusväärne on allikas, ei saa me väidet kontrollida ega tõsiselt võtta.
+**Selgitus:** Teadmata, kes need teadlased on või kui usaldusväärne on artikli allikas, ei saa me tõendeid kontrollida; seega ei peaks me tõendeid aktsepteerima.
 
-**Erand:** Mõnikord kasutatakse samu väljendeid ka üldtunnustatud faktide puhul. Kui anonüümne autoriteet viitab tegelikult üldtunnustatud faktile, võib seda aktsepteerida.
+**Erand:** Mõnikord kasutatakse üldtunnustatud fakti puhul samu viitavaid väljendeid nagu eksituse puhul; seega, kui anonüümne autoriteet on tegelikult lihtsalt üldtunnustatud fakti väljendus, tuleks seda tõendina aktsepteerida.
 
-**Nipp:** Ole väga ettevaatlik väljendite "nemad ütlevad" suhtes.
+Kliimamuutus toimub – ja on alati toimunud. Teadlased ütlevad, et Maa on kindlasti soojenemisfaasis, kuid täpsete põhjuste üle käib mõningane arutelu ja kindlasti veel rohkem arutelu selle üle, mida sellega poliitiliselt ette võtta.
+
+**Nipp:** Ole „nende“ suhtes väga ettevaatlik.
 
 **Viited:**
-- Greenwell, W. S., Knight, J. C., Holloway, C. M., & Pease, J. J. (2006). A Taxonomy of fallacies in system safety arguments. https://ntrs.nasa.gov/search.jsp?R=20060027794
+- Greenwell, W. S., Knight, J. C., Holloway, C. M., & Pease, J. J. (2006). *A Taxonomy of fallacies in system safety arguments*. Retrieved from https://ntrs.nasa.gov/search.jsp?R=20060027794

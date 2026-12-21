@@ -1,0 +1,21 @@
+{
+  "file": "subjektivistlik-eksitus.md",
+  "title": "Subjektivistlik eksitus",
+  "aka": [
+    "relativistlik eksitus"
+  ],
+  "description": "Väitmine, et miski on tõene ühe inimese jaoks, kuid mitte kellegi teise jaoks, kui see on tegelikult tõene kõigi jaoks (objektiivne), nagu näitavad empiirilised tõendid.",
+  "logical_form": "Isik 1 väidab, et Y on tõene.\n\nIsik 2 väidab, et Y on tõene mõne inimese jaoks, kuid mitte kõigi jaoks (kuigi empiirilised tõendid näitavad muud).",
+  "examples": [
+    {
+      "example": "Jane: Tead, suitsetamine ei pruugi olla kõige tervislikum harjumus, millega alustada.\n\nTerry: Suitsetamine on enamiku inimeste jaoks ebatervislik, aga mitte minu jaoks.",
+      "explanation": "Vabandust, Terry, suitsetamine on ebatervislik kõigi jaoks – sa ei ole erand."
+    },
+    {
+      "example": "Jack: Vabandust, aga sinu argument on vastuolusid täis.\n\nTed: Vastuolud kehtivad ainult lihalikule meelele, mitte vaimsele.",
+      "explanation": "Lisaks sellele, et see on *subjektivistliku eksituse* juhtum, liigub Ted ka mõistuse ja loogika valdkonnast välja."
+    }
+  ],
+  "exceptions": "Paljud asjad on tegelikult tõesed või väärad sõltuvalt inimesest, kelle suhtes reegel võib kehtida või mitte.\n\nKuigi sinu jaoks võivad Twinkie'd olla kohutavad, leian mina, et need on maitsvad – küpsetatud, käsnjas päikesepaiste valge, kreemja, pilvetaolise südamikuga, millel on vägi panna iga probleem kaduma – kasvõi lühikeseks maagiliseks hetkeks.",
+  "tips": "Hoia Twinkie'dest eemale."
+}

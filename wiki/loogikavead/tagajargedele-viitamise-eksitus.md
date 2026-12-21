@@ -1,46 +1,54 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Consequences"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Consequences"
 loogikavea_nimi: "Tagajärgedele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Consequences"
+ladinakeelne_nimi: "argumentum ad consequentiam"
 keel: "eesti"
 ---
 
 # Tagajärgedele viitamise eksitus
 
-Järeldamine, et idee või väide on tõene või vale, kuna selle tõesuse või vääruse tagajärjed on soovitavad või ebasoovitavad.
+*argumentum ad consequentiam*
 
-Eksitus seisneb selles, et tagajärgede soovitavus ei ole seotud väite tegeliku tõeväärtusega. See esineb kahes vormis: positiivne ja negatiivne.
+(tuntud ka kui: uskumuse tagajärgedele viitamine, argument tagajärgedele, argument tagajärgedest, mugavusele viitamine [vorm], kasulikkusele viitamine)
 
-Tuntud ka kui: *argumentum ad consequentiam*, uskumuse tagajärgedele viitamine, mugavusele viitamine, kasulikkusele viitamine.
+*Ingliskeelsed nimetused: Appeal to Consequences, appeal to consequences of a belief, argument to the consequences, argument from [the] consequences, appeal to convenience [form of], appeal to utility*
 
-### Loogilised vormid
+**Kirjeldus:**
+Järeldamine, et idee või väide on tõene või väär, kuna selle tõesuse või vääruse tagajärjed on soovitavad või ebasoovitavad. Eksitus seisneb selles, et soovitavus ei ole seotud idee või väite tõeväärtusega. Sellel on kaks vormi: positiivne ja negatiivne.
 
-- X on tõene, sest kui inimesed ei aktsepteeriks X-i tõesena, kaasneksid sellega negatiivsed tagajärjed.
-- X on vale, sest kui inimesed ei aktsepteeriks X-i valena, kaasneksid sellega negatiivsed tagajärjed.
-- X on tõene, sest X-i tõesuse aktsepteerimisel on positiivsed tagajärjed.
-- X on vale, sest X-i vääruse aktsepteerimisel on positiivsed tagajärjed.
+**Loogiline vorm:**
 
-### Näide #1 (positiivne)
-"Kui eksisteerib objektiivne moraal, siis premeeritakse head moraalset käitumist pärast surma. Ma tahan saada premeeritud; seega peab moraal olema objektiivne."
+*X on tõene, sest kui inimesed ei peaks X-i tõeseks, oleksid sellel negatiivsed tagajärjed.*
 
-### Näide #2 (negatiivne)
-"Kui objektiivset moraali ei eksisteeri, siis kõiki halbu inimesi ei karistata pärast surma nende halva käitumise eest. Mulle see ei meeldi; seega peab moraal olema objektiivne."
+*X on väär, sest kui inimesed ei peaks X-i vääraks, oleksid sellel negatiivsed tagajärjed.*
 
-**Selgitus:** Fakt, et keegi soovib saada premeeritud või soovib teiste inimeste kannatusi, ei ütle midagi objektiivse moraali tõepärasuse kohta. Need näited eeldavad ka vastuseta küsimust, kas elu pärast surma üldse eksisteerib.
+*X on tõene, sest X-i tõeseks pidamisel on positiivsed tagajärjed.*
 
-### Näide #3
-"Kui vaba tahet ei eksisteeri, siis me ei kontrolli lõplikult oma tegevusi. Kui see on tõsi, oleks kogu meie õigussüsteem tõsiselt vigane. See oleks väga halb; seega peab vaba tahe eksisteerima."
+*X on väär, sest X-i vääraks pidamisel on positiivsed tagajärjed.*
 
-**Selgitus:** "Vaba tahte" argument on olnud üleval tuhandeid aastaid. Paljud filosoofid tunnistavad seda probleemi ja vaba tahtesse mitteuskumise tagajärgi. Seetõttu soovitavad mõned lihtsalt aktsepteerida vaba tahet tõesena. Kuigi vaba tahte olemasolu teesklemine võib viia parema tulemuseni, on vaba tahte tõesusesse uskumine pelgalt tagajärgede tõttu ratsionaalse terviklikkuse kompromiss.
+**Näide 1:**
 
-### Erand
-Kui tagajärjed viitavad tehtud või tegemata jäetud tegudele, on see pigem hoiatus kui argument ja seega mitte ekslik.
+> (positiivne) Kui objektiivne moraal on olemas, siis hea moraalne käitumine saab pärast surma tasu. Ma tahan tasu saada; seega peab moraal olema objektiivne.
 
-*Näide: "Kui sa jätkad oma kellaga päikese peegeldamist mulle silma, siis ma võtan su kella ja lükkan selle kohta, kuhu päike ei paista. Seega sa peaksid päriselt lõpetama."*
+**Näide 2:**
 
-### Nõuanne
-Mõista, et sa suudad reaalsusega toime tulla, ükskõik milliseks see reaalsus ka ei osutuks. Sa ei pea selle eest peituma – vaata sellele otsa ja aktsepteeri seda.
+> (negatiivne) Kui objektiivset moraali pole, siis kõiki halbu inimesi ei karistata pärast surma nende halva käitumise eest. Mulle see ei meeldi; seega peab moraal olema objektiivne.
+
+**Näide 3:**
+
+> Kui vaba tahet pole, siis me ei kontrolli lõppkokkuvõttes oma tegusid. Kui see on tõsi, oleks kogu meie õigussüsteem tõsiselt vigane. See oleks väga halb; seega peab vaba tahe olemas olema.
+
+**Selgitus:** Vaba tahte argument on olnud olemas tuhandeid aastaid ja me ei pruugi kunagi teada saada, kui vabad me otsuste tegemisel tegelikult oleme. Paljud filosoofid tunnistavad seda probleemi, aga ka vaba tahtesse mitteuskumise tagajärgi. Seetõttu soovitavad mõned, et peaksime vaba tahet lihtsalt tõeseks pidama. Kuigi käitumine nii, nagu meil oleks vaba tahe, võib viia parema tulemuseni, on vaba tahte tõeseks pidamine tagajärgede pärast oma ratsionaalse aususe kompromiteerimine.
+
+**Erand:** Kui tagajärjed viitavad tehtud või tegemata jäetud tegudele, on see pigem hoiatus kui argument ega ole seega eksitus.
+
+*Kui sa jätkad oma kellaga mulle päikese silma peegeldamist, võtan su kella ja toppin selle kohta, kuhu päike ei paista. Seega peaksid sa sellega tõesti lõpetama.*
+
+**Variatsioon:** *Mugavusele viitamine* tähendab argumendi omaksvõtmist seetõttu, et selle järeldus on mugav, mitte tingimata tõene. See on väga sarnane *tagajärgedele viitamisega*, välja arvatud see, et tagajärjed on ainult positiivsed ja neid võib mõistlikult nimetada „mugavateks“.
+
+**Nipp:** Mõista, et sa suudad tegelikkusega toime tulla, ükskõik milliseks see tegelikkus ka ei osutuks. Sul pole vaja selle eest peituda – vaata sellele näkku ja võta see omaks.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Consequences." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Consequences
+- Walton, D. (1999). Historical Origins of Argumentum ad Consequentiam. *Argumentation*, *13*(3), 251–264. https://doi.org/10.1023/A:1007779527544

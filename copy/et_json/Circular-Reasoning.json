@@ -1,0 +1,25 @@
+{
+  "file": "ringtoestus.md",
+  "title": "Ringtõestus",
+  "aka": [
+    "paradoksaalne mõtlemine",
+    "ringargument",
+    "ringikujuline põhjus ja tagajärg",
+    "ringis arutlemine",
+    "nõiaring"
+  ],
+  "description": "Arutlusviis, kus väidet toetavad eeldused, mida omakorda toetab see väide, tekitades arutluses ringi, kus ei jagata mingit kasulikku teavet. See eksitus on sageli üsna humoorikas.",
+  "logical_form": "X on tõene Y tõttu.\n\nY on tõene X tõttu.",
+  "examples": [
+    {
+      "example": "Reamees Joe Bowers: Mis need elektrolüüdid on? Kas sa üldse tead?\n\nRiigisekretär: Need on… see, millest nad Brawndot teevad!\n\nReamees Joe Bowers: Aga miks nad neid Brawndo tegemiseks kasutavad?\n\nKaitseminister: [tõstab pärast pausi käe] Sest Brawndos on elektrolüüdid.",
+      "explanation": "[See näide](https://youtu.be/GFD2ggNxR1g?t=133) pärineb ühest minu lemmikfilmist, *„Idiokraatia“* (*Idiocracy*), kus reamees Joe Bowers (keda kehastab Luke Wilson) tegeleb hulga mitte eriti nutikate tüüpidega tulevikust. Joe ei saa elektrolüütide kohta mingit kasulikku teavet, ükskõik kui kõvasti ta ka ei püüaks."
+    },
+    {
+      "example": "Piibel on Jumala Sõna, sest Jumal ütleb meile nii… Piiblis.",
+      "explanation": "See on väga tõsine ringargument, millele paljud inimesed rajavad kogu oma elu. Ringikujulisus peitub väljaöeldud või vihjatud väites, et põhjus, miks nad Piiblit usaldavad, on see, et see on Jumala Sõna. See on nagu e-kiri Nigeeria printsilt, kes pakub sulle oma miljardi dollari suurust varandust – aga alles pärast seda, kui oled talle kandnud üle 50 000 dollari suuruse „hea tahte“ makse. Muidugi oled sa skeptiline, kuni loed e-kirja viimast rida: *„Mina, prints Nubadola, kinnitan teile, et see on minu sõnum ja see on ehtne. Võite usaldada seda e-kirja ja kõiki teisi, mis minult tulevad.“* Nüüd sa tead, et see on ehtne… sest nii on e-kirjas kirjas."
+    }
+  ],
+  "exceptions": "Mõned filosoofiad väidavad, et me ei saa kunagi ringarutlusest pääseda, sest argumendid jõuavad alati tagasi aksioomide või algpõhimõteteni, kuid neil juhtudel on ringid väga suured ja neil õnnestub väite tõesuse kindlakstegemisel jagada kasulikku teavet.",
+  "tips": "Tee oma parima, et vältida ringargumente, sest see aitab sul paremini arutleda, sest parem arutlus on sageli ringargumentide vältimise tulemus."
+}

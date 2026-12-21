@@ -1,0 +1,24 @@
+{
+  "file": "vale-pooramine.md",
+  "replaces": "vale-teisendus.md",
+  "title": "Vale pööramine",
+  "aka": [
+    "lubamatu pööramine",
+    "lubamatu konversioon",
+    "[lubamatu] induktiivne pööramine"
+  ],
+  "description": "Formaalne eksitus, kus väite subjekt- ja predikaattermin vahetatakse järelduses omavahel (*pööramine* ehk konversioon) väites, mis kasutab eelduses sõna „kõik“ (A-tüüpi vormid) või „mõned … ei ole“ (O-tüüpi vormid).",
+  "logical_form": "Kõik P on Q.\n\nSeega kõik Q on P.\n\nMõned P ei ole Q.\n\nSeega mõned Q ei ole P.",
+  "examples": [
+    {
+      "example": "Kõik telemängu *Hollywood Squares* võistlejad on halvad näitlejad.\n\nSeega kõik halvad näitlejad on *Hollywood Squares*'i võistlejad.",
+      "explanation": ""
+    },
+    {
+      "example": "Mõned filmitööstuses töötavad inimesed ei võida Oscareid.\n\nSeega mõned Oscari võitjad ei ole filmitööstuses töötavad inimesed.",
+      "explanation": "Sellest, et kõik *Hollywood Squares*'i võistlejad on halvad näitlejad, ei järeldu loogiliselt, et kõik halvad näitlejad jõuavad tegelikult *Hollywood Squares*'i. Teises näites on sama vormiprobleem – ainult et kasutasime sõnu „mõned“ ja „ei ole“."
+    }
+  ],
+  "exceptions": "Erandeid ei ole, kuid pea meeles, et E-tüüpi ja I-tüüpi vorme saab pöörata nii, et need jäävad kehtivaks.\n\nÜkski õpetaja ei ole psühhopaat.\n\nSeega ükski psühhopaat ei ole õpetaja.",
+  "tips": "Pea meeles, et formaalsed eksitused on sageli peidetud struktureerimata tiraadide sisse. Sellistest tiraadidest formaalse argumendi koostamine on nii kunst kui ka teadus."
+}

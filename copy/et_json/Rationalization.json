@@ -1,0 +1,21 @@
+{
+  "file": "ratsionaliseerimine.md",
+  "title": "Ratsionaliseerimine",
+  "aka": [
+    "vabanduste otsimine"
+  ],
+  "description": "Oma väitele valede või ebaehtsate vabanduste esitamine, sest teame, et tegelikud põhjused on palju vähem veenvad, piinlikumad jagada või karmimad kui esitatud väljamõeldud põhjused.",
+  "logical_form": "Väitele B antakse põhjus A, kuigi põhjus A ei ole tegelik põhjus.",
+  "examples": [
+    {
+      "example": "Ma ei saa sinuga sinna ooperisse tulla, sest mul on tööl tähtaeg tulemas ja pealegi pean ma sel õhtul juukseid pesema.",
+      "explanation": "Tegelik põhjus on „ma ei taha minna“, kuid see võib kedagi solvata, seega antakse ehtsa ja ausa põhjuse asemel väljamõeldud põhjused (vabandused)."
+    },
+    {
+      "example": "Ma usun tiivulistesse hobustesse, sest Koraan on ajalooliselt täpne ega eksiks kunagi nii olulise fakti osas.",
+      "explanation": "Inimene usub tiivulistesse hobustesse tegelikult *usu* tõttu, kuid mõistab, et see ei ole veenev argument – eriti islamisse mitteuskuva inimese jaoks. Soovist oma usust kinni hoida võtab ta üle levinud kaitse (ajalooline täpsus) ja esitab selle põhjusena."
+    }
+  ],
+  "exceptions": "Kas on vastuvõetav ratsionaliseerida, et kaitsta kellegi tundeid? Jätan selle sinu otsustada, pidades meeles, et kõik olukorrad on ainulaadsed.",
+  "tips": "Kui vähegi võimalik, anna ausaid põhjusi diplomaatiliselt sõnastatuna."
+}

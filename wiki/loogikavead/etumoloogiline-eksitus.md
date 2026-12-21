@@ -8,37 +8,40 @@ keel: "eesti"
 
 # Etümoloogiline eksitus
 
+*Ingliskeelne nimetus: Etymological Fallacy*
+
 **Kirjeldus:**
-Eeldus, et sõna tänane tähendus peaks/on sarnane ajaloolise tähendusega.  See eksitus ignoreerib keele arengut ja keeleteaduse südant.  See eksitus tehakse tavaliselt siis, kui keegi leiab, et sõna ajalooline tähendus on meeldivam või tema argumendile soodsam. See on *[apellatsioon definitsioonile](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Definition)* täpsem vorm.
+Eeldus, et sõna tänapäevane tähendus peaks olema või on sarnane selle ajaloolise tähendusega. See eksitus eirab keele arengut ja keeleteaduse olemust. Tavaliselt tehakse seda eksitust siis, kui sõna ajalooline tähendus on kellelegi meelepärasem või tema argumendile soodsam. See on *[definitsioonile viitamise eksituse](definitsioonile-viitamise-eksitus.md)* kitsam vorm.
 
 **Loogiline vorm:**
 
-* X on defineeritud kui Y.
-* X oli varem määratletud kui Z.
-* Seetõttu tähendab X Z.
+X-i definitsioon on Y.
+
+Varem oli X-i definitsioon Z.
+
+Seega tähendab X Z-i.
 
 **Näide 1:**
 
-> Elba: Ma ei suuda uskuda, et kunstikriitik ütles, et mu kunstiteos on kohutav!
-> 
-> Rowena: Ta pidi seda mõtlema selle sõna vanas tähenduses – et teie kunstiteos inspireeris aukartust!
-> 
-> Elba: Jah!  See on nüüd mõistlik!
+> Elba: Ma ei suuda uskuda, et kunstikriitik nimetas mu kunstiteost sõnaga *awful* (kohutav)!
+>
+> Rowena: Ta pidi silmas pidama sõna vana tähendust – et su kunstiteos tekitab aukartust (*awe*)!
+>
+> Elba: Jah! Nüüd on see mõistetav!
 
-**Selgitus:** Sõna "kohutav" tähendas kunagi "aukarttust äratada", kuid väga vähe on inimesi, kes jätkavad selle termini kasutamist sellisel viisil, kui üldse.  Lihtsalt sellepärast, et see paneb teda end paremini tundma, ei saa seda eeldada.
+**Selgitus:** Ingliskeelne sõna *awful* tähendas kunagi tõesti „aukartust tekitav“, kuid seda tähendust ei kasuta enam peaaegu keegi, kui üldse. Ainult seetõttu, et see teeb Elbale meele paremaks, ei saa seda eeldada.
 
 **Näide 2:**
 
-> Steve: Minu meelest on fantastiline, et sina ja Sylvia abiellute!
-> 
-> Chuck: Ma ei suuda uskuda, et arvate, et minu abiellumine eksisteerib ainult minu kujutluses!  See on ju see, mida fantastiline tähendab.
+> Steve: Ma arvan, et see on fantastiline, et sina ja Sylvia abiellute!
+>
+> Chuck: Ma ei suuda uskuda, et sa arvad, nagu eksisteeriks mu abiellumine ainult mu kujutlusvõimes! Seda ju „fantastiline“ lõppude lõpuks tähendab.
 
-**Selgitus:** Jah, on tõsi, et sõna "fantastiline" kasutati kunagi kõige sagedamini ainult kujutluses eksisteerivana, kuid selle sõna tavalisel kasutamisel on väga erinev määratlus.
+**Selgitus:** Jah, on tõsi, et „fantastilist“ kasutati kunagi kõige sagedamini tähenduses „ainult kujutlusvõimes eksisteeriv“, kuid selle sõna tavapärasel kasutusel on hoopis teine tähendus.
 
-**Erand:** Kui võlts, "kaasaegne" määratlus on koostatud küsitavast allikast, ei muuda see kõiki teisi allikaid "ajalooliseks".
+**Erand:** Kui küsitav allikas mõtleb välja võlts-„tänapäevase“ definitsiooni, ei muuda see kõiki teisi allikaid „ajaloolisteks“.
 
-**Nipp:** : Ärge nimetage koduperenaist "hussiks", kuigi sõna "huss" pärineb sõnast "koduperenaine" ja viitas perenaisele, mitte halva mainega naisele, kellele see tänapäeval viitab. See neile ei meeldi.
+**Nipp:** Ära nimeta koduperenaist sõnaga *hussy* (lits), kuigi ingliskeelne *hussy* tuleneb sõnast *housewife* (koduperenaine) ja tähistas kunagi majapidamise perenaist, mitte halva mainega naist, nagu tänapäeval. Neile see ei meeldi.
 
 **Viited:**
 - Wilson, K. G. (1993). *The Columbia Guide to Standard American English*. Columbia University Press.
-

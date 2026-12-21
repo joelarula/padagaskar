@@ -1,0 +1,19 @@
+{
+  "file": "vale-omistamine.md",
+  "title": "Vale omistamine",
+  "aka": [],
+  "description": "Argumendi toetuseks ebaolulisele, ebapädevale, tundmatule, kallutatud või väljamõeldud allikale viitamine (tänapäevane kasutus). Ajalooliselt kasutati seda eksitust „religioossete“ või „vaimsete“ kogemuste omistamisel välistele „kõrgematele“ allikatele, mitte sisemistele psühholoogilistele protsessidele (vt *[fantaasia projitseerimine](lf:Fantasy-Projection)*).",
+  "logical_form": "Esitatakse väide X.\n\nVäite X kinnitamiseks kasutatakse allikat Y, mis on võlts või kontrollimatu.\n\nSeega on väide X tõene.",
+  "examples": [
+    {
+      "example": "Aga professor, ma sain kõik need faktid ühest saatest, mida ma kord telekast nägin… ainult et ma ei mäleta selle nime.",
+      "explanation": "Ilma usaldusväärse ja kontrollitava allikata on esitatav argument või väide väga nõrk."
+    },
+    {
+      "example": "Mul oli üks raamat, mis tõestas, et leprechaunid on päriselt olemas ja teadlased on seda empiiriliselt kinnitanud, aga ma kaotasin selle ära. Ma unustasin ka selle pealkirja – ja selle, kes oli autor.",
+      "explanation": "Jutt „sellest raamatust“ ei saa kuidagi olla tõend nii potentsiaalselt olulise sündmuse kohta nagu teadlaste poolt empiiriliselt kinnitatud leprechaunide avastamine. Kuigi võib olla, et lugu rääkiv inimene tõesti mäletab, et luges veenvat argumenti, võib väga hästi olla ka nii, et ta mõtleb selle raamatu välja – nii see igatahes kõlab. Igal juhul on ekslik võtta selle argumendi põhjal omaks väide, et leprechaunid on päriselt olemas ja teadlased on seda empiiriliselt kinnitanud."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.",
+  "tips": "Ära võltsi fakte. Kui jääd valetamiselt vahele, kaotad vaidluse peaaegu kindlasti, isegi kui sul on õigus."
+}

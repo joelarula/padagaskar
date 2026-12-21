@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Law"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Law"
 loogikavea_nimi: "Seadusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to the Law"
 keel: "eesti"
@@ -7,38 +8,38 @@ keel: "eesti"
 
 # Seadusele viitamise eksitus
 
-Loogikaviga, mis eeldab, et seadusandlus on moraali ülim mõõdupuu. See tekib siis, kui väidetakse, et miski on moraalselt õige pelgalt seetõttu, et see on seaduslik, või moraalselt väär seetõttu, et see on ebaseaduslik, esitamata muid sisulisi põhjendusi.
+*Ingliskeelne nimetus: Appeal to the Law*
 
-Kuigi seadused ja moraal sageli kattuvad, ei ole need identsed. Seadusi võidakse luua poliitilistel, majanduslikel või pragmaatilistel põhjustel, mis ei pruugi peegeldada eetilist õiglust.
+**Kirjeldus:**
+Kui eeldatakse ilma põhjenduseta, et seaduse järgimine on moraalselt õige, või ilma põhjenduseta, et seaduse rikkumine on moraalselt väär.
 
-Tuntud ka kui: *legalism*, *moraali ja seaduse samastamine*.
+**Loogiline vorm:**
 
-### Loogilised vormid
+X on ebaseaduslik. Seega on see ebamoraalne.
 
-**Vorm A:**
-X on ebaseaduslik.
-Seetõttu on X ebamoraalne.
+Y on seaduslik. Seega on see moraalne.
 
-**Vorm B:**
-Y on seaduslik.
-Seetõttu on Y moraalne.
+**Näide 1:**
 
-### Näide #1
-"Sa ei tohi end selle buldooseri külge aheldada, et päästa seda vana parki lammutamisest. See on ebaseaduslik ja politsei arreteerib su. Ära ole halb ja ebamoraalne inimene!"
+> Tom: Ma kavatsen end buldooseri külge aheldada, et nad ei saaks eakate keskust maha lammutada.
+>
+> Judy: See on lihtsalt vale. Sind arreteeritakse. Ära ole halb inimene!
 
-**Selgitus:** Kodanikuallumatus on klassikaline näide olukorrast, kus tegevus võib olla ebaseaduslik, kuid paljude eetikakoodeksite järgi moraalselt õigustatud (nt looduse või kogukonna väärtuste kaitsmine). Seaduse rikkumine ei muuda inimest automaatselt "halvaks" moraalsetes kategooriates.
+**Selgitus:** Kodanikuallumatus on vaid üks näide millestki, mis on ebaseaduslik, kuid ei pea olema ebamoraalne. Seadusi luuakse paljudel põhjustel ja ainult mõned neist luuakse „moraalsetel“ põhjustel (kellegi moraalikoodeksi järgi).
 
-### Näide #2
-"Miks sa pahandad, et ma oma abikaasat petsin? See ei ole ju seadusega keelatud. Järelikult pole ma midagi valesti teinud."
+**Näide 2:**
 
-**Selgitus:** Paljud tegevused (valetamine, truudusetus, lubaduste murdmine) on enamikus riikides seaduslikud, kuid neid peetakse üldiselt ebamoraalseteks. Seaduslikkus ei taga teo moraalset puhtust.
+> Lucy: Ma petsin teisel õhtul oma meest.
+>
+> Rob: Miks sa seda tegid!?
+>
+> Lucy: Rahune maha! Petmine ei ole ju mingi ebaseaduslik asi.
 
-### Erand
-Mõnikord on tegevus ebaseaduslik just seetõttu, et see on universaalselt ebamoraalne (nt vägivald või vargus). Sellisel juhul on seadusele viitamine kooskõlas moraalse hinnanguga, kuid argument peaks siiski tuginema teo sisule, mitte ainult selle juriidilisele staatusele.
+**Selgitus:** Jällegi ei ole seadus ja inimese moraalikoodeks sama asi. Kuigi need kipuvad kattuma, on ekslik eeldada, et ebaseaduslik on ebamoraalne või seaduslik on moraalne, ilma ratsionaalse argumendita, mis neid kahte mõistet seob.
 
-### Nõuanne
-Seadused vananevad ja muutuvad koos ühiskonnaga. Mis oli kunagi seaduslik (nt orjapidamine), võib hiljem muutuda ebaseaduslikuks ja vastupidi. Ära kunagi eelda, et seadus on automaatselt "hea ja õige"; nõua alati sisulist põhjendust.
+**Erand:** Mõnikord on see, mis on ebaseaduslik, selgelt ebamoraalne ja põhjendust ei ole vaja. Näiteks kui keegi ütleks: „Kuidas sa võisid seda vanaprouat naerdes jalaga lüüa? See on kohutav tegu ja sa võid vangi minna!“
+
+**Nipp:** Seadused muutuvad iganenuks, kui need ei pea sammu sotsiaalsete normide ja kultuuriliste muutustega. See, mida kunagi peeti „ebamoraalseks“, võib mõne aasta jooksul kergesti muutuda „moraalseks“ ja vastupidi. Ära kunagi lihtsalt eelda, et seadused on head ja õiged; nõua põhjendust.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to the Law." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Law
+- This is an original logical fallacy named by the author.

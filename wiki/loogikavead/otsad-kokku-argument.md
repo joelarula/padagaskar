@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Closure"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Closure"
 loogikavea_nimi: "Otsad kokku argument"
 ingliskeelne_nimi: "Appeal to Closure"
 keel: "eesti"
@@ -7,34 +8,44 @@ keel: "eesti"
 
 # Otsad kokku argument
 
-Loogikaviga, mis seisneb puudulike tõendite või väärade järelduste aktsepteerimises pelgalt soovist jõuda aruteluga lõpule (saada "otsad kokku"). See tuleneb psühholoogilisest ebamugavustundest, mida tekitab teadmatus, ebakindlus või lahendamata küsimus.
+(tuntud ka kui: õiglusele viitamine [vorm])
 
-Erinevalt ratsionaalsest uurimisest, kus eesmärk on tõde, on siin eesmärk protsessi lõpetamine mis tahes hinnaga. Seda kasutatakse sageli olukordades, kus emotsionaalne pinge on suur ja vajatakse kiiret süüdlast või selgitust, isegi kui see on loogiliselt põhjendamatu.
+*Ingliskeelsed nimetused: Appeal to Closure, appeal to justice [form of]*
 
-Tuntud ka kui: *lõpetatuse vajaduse eksitus*, *õiglusele rõhumine* (teatud vormis).
+**Kirjeldus:**
+Tõendite aktsepteerimine soovist saavutada lõpetatus – teemaga ühele poole saada. Kuigi lõpetatuse soov on reaalne psühholoogiline nähtus, mis mõjutab inimeste heaolu, on „lõpetatuse“ kasutamine põhjusena aktsepteerida tõendeid, mida muidu ei aktsepteeritaks, ekslik. See sarnaneb *[teadmatusel põhineva argumendiga](teadmatusel-pohinev-argument.md)*, kus inimene esitab teabe puudumise põhjal väite, sest mitteteadmine on psühholoogiliselt liiga ebamugav. *Otsad kokku argument* keskendub aga tõendite aktsepteerimisele ja seda lõpetatuse põhjusel.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Esitatakse tõend X, mis on tegelikult ebapiisav.
-Tuntakse psühholoogilist vajadust jõuda selguse või lõpplahenduseni.
-Seetõttu aktsepteeritakse X kui tõde, et teemaga ühele poole saada.
+Esitatakse tõend X ja leitakse, et see on ebapiisav (või hinnatakse seda lõpetatuse soovi tõttu tugevalt kallutatult).
 
-### Näide #1
-"Pärast linnas toimunud rüüstamist oli rahvas raevus ja nõudis kiiret õiglust. Politsei arreteeris esimese ettejuhtuva kahtlase isiku, kellel puudus alibi. Kuigi otseseid tõendeid polnud, mõisteti ta süüdi, sest ühiskond vajas teadmist, et kurjategija on tabatud ja lugu on lõpetatud."
+Soovitakse lõpetatust.
 
-**Selgitus:** Siin ei juhinduta tõest, vaid soovist emotsionaalsele pingele punkt panna. See, et keegi on arreteeritud, tekitab näilise "lõpetatuse" tunde, kuid see ei muuda arreteeritut tegelikuks süüdlaseks.
+Seega aktsepteeritakse tõend X.
 
-### Näide #2
-"Ma ei suuda uskuda, et me tülli läksime ja ta mind maha jättis. Ma lihtsalt otsustan enda jaoks, et ta oli tegelikult kogu aeg hull ja pahatahtlik. Nii on mul lihtsam edasi minna ja mitte selle peale rohkem mõelda."
+**Näide 1:**
 
-**Selgitus:** Inimene loob endale mugava selgituse (meelevaldse sildi), et vältida ebamugavat ebakindlust ja analüüsi. See on "otsad kokku" tõmbamine emotsionaalse hingerahu nimel, eirates tegelikke põhjuseid.
+> Pärast linnale tehtud terrorirünnakut olid kodanikud raevus ja tahtsid õiglust. Seega arreteerisid nad alibita moslemimehe, kes nägi kahtlane välja, ja esitasid talle kuriteos süüdistuse.
 
-### Erand
-See eksitus ei kehti väljendi "jääme eri meelele" kohta. Kui pooled lepivad kokku, et nad ei jõua ühisele seisukohale ja lõpetavad vaidluse ilma teise poole argumente omaks võtmata, on see ratsionaalne otsus aja ja energia säästmiseks. Samuti on kompromiss läbirääkimistel lubatud, kui see ei tähenda väärate faktide tõeseks kuulutamist.
+**Näide 2:**
 
-### Nõuanne
-Õpi taluma ebakindlust. Tõde on sageli keerulisem ja aeganõudvam kui mugav, kuid vale "kiirlahendus". Ära lase soovil "teemaga ühele poole saada" varjutada oma kriitilist meelt.
+> Art: Miks teil Marciga välja ei tulnud?
+>
+> Steve: Selgus, et ta oli lesbi.
+>
+> Art: Kas sa teadsid, et tema ja Jack just abiellusid?
+>
+> Steve: [tema ego saab kõva hoobi]
+
+**Selgitus:** Ma kuulsin Suzilt, kes rääkis Tanyale, kes rääkis Jenniferile, et Marci pidas Steve'i lihtsalt tõbraks, kuid söötis talle klassikalise lahkumislause: „Asi ei ole sinus, asi on minus.“ Steve, olles see alfaisane, kes ta on, ei suutnud toime tulla psühholoogilise traumaga, et tal pole kindlat vastust, miks Marci ei tahtnud temaga olla, nii et tuginedes asjaolule, et Marci kommenteeris kord, et ühel supermodellil on „ilusad silmad“, lõpetas Steve teema, kirjutades Marci lesbiks. Steve avastas, et Marci lesbiks nimetamine oli tegelikult lihtsalt tema enda homoseksuaalsete ihade projitseerimine Marcile. Täna elab Steve õnnelikult koos oma partneri Raúli ja nende valge pärsia kassi härra Muffinsiga.
+
+Kahjuks on lahendamata kuriteod võimulolijatele poliitiliselt halvad ning valearreteerimiste arvu ja osakaalu põhjal on selge, et lõpetatusele viitamisel on paljude süütute inimeste jaoks tõsised tagajärjed.
+
+**Erand:** Mujal on väidetud, et „jääme eri meelele“ kuulub *otsad kokku argumendi* alla. See ei ole nii, sest eri meelele jäämine ei tähenda, et kumbki pool aktsepteerib teise tõendeid – tegelikult vastupidi. Inimesed võivad kokku leppida „edasi liikuda“ või „teema kõrvale panna“ paljudel loogilistel põhjustel. See sarnaneb läbirääkimiste ja kompromissiga. Kui inimesed teevad kompromissi, ei nõustu nad tavaliselt aktsepteerima tõendeid, mida nad muidu ei aktsepteeriks. Näiteks kui ateist ja teist vaidlevad Piibli Jumala olemasolu üle, ei ütleks nad: „Olgu, ma nõustun, et mingisugune loojajumal on olemas, kui sina nõustud, et see jumal ei sekku praegu universumisse.“
+
+**Variatsioon:** *Õiglusele viitamine* puudutab samuti lõpetatust, kuid „õiglast“ lõpetatust. Fookuses on õigluse mõiste, faktid ja arutlus on teisejärgulised. „Kas sa tahad elada maailmas, kus inimesed saavad panku röövida ja karistuseta pääseda? Siis, kui on aeg otsust langetada, hääleta pahapoiss Billy süüdi!“
+
+**Nipp:** Pea meeles, et õiglus on subjektiivne mõiste. Kui inimesed nõuavad „õiglust“, on nad sageli loonud narratiivi väga selgete kangelaste ja kurikaeltega, kuigi tõde on palju sagedamini ebaselge.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Closure." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Closure
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

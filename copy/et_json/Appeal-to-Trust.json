@@ -1,0 +1,22 @@
+{
+  "file": "usaldusele-viitamise-eksitus.md",
+  "title": "Usaldusele viitamise eksitus",
+  "aka": [
+    "umbusaldusele viitamine [vastand]",
+    "usaldusväärsusele viitamine"
+  ],
+  "description": "Veendumus, et kui allikat peetakse usaldusväärseks või ebausaldusväärseks, siis peab igasugune sellest allikast pärinev teave olema vastavalt tõene või väär. See on problemaatiline, sest iga argumenti, väidet või seisukohta tuleks hinnata selle enda väärtuste põhjal.\n\nSiia ei kuulu kellegi või millegi **peale** lootmine. Näiteks kui me usaldame oma lapsi, et nad teevad teatud olukorras õigeid otsuseid, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie turvavööd töötavad, kui neid vaja on, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie kutsikas jätab meile vaibale kingituse, kui me teda kella 7.00-ks hommikul välja ei lase, ei kasuta me eksitavat arutlust. Kui me väljendame kellegi vastu usaldust, väljendame sisuliselt teatud kindlusastet, **mitte ei esita absoluutset väidet millegi tõesuse või vääruse kohta**.",
+  "logical_form": "Allikas X on usaldusväärne teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y olema tõene.\n\nAllikas X on umbusaldatud teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y olema väär.",
+  "examples": [
+    {
+      "example": "Ma lugesin ajalehest Wall Street Journal, et seakõhud on hea investeering. Kas ma võiksin siis miljon dollarit laenata, et investeerida?",
+      "explanation": "*Wall Street Journalit* võiks mõistlikult pidada usaldusväärseks allikaks (pole oluline, kas sina nõustud, peaasi et argumenteerija nii arvab). Antud juhul näib teave olevat pigem arvamus kui fakt – ja investeerimisprognoos, mis on oma olemuselt riskantne ning mille tõeväärtus on seetõttu küsitav."
+    },
+    {
+      "example": "Cindy: Ma lugesin Global Enquirerist, et Bingo Kelly, kuulus filmitäht, on võõrutusravil.\n\nJack: See on jama! Global Enquirerit ei saa usaldada rohkem kui väikelast naelapüstoliga.",
+      "explanation": "*Global Enquirer* ei pruugi olla tuntud kvaliteetse ajakirjanduse ja tõetruu kajastuse poolest. Kuid isegi kõige ebausaldusväärsemad allikad jagavad mõnikord tõest teavet. Kuigi võib olla hea heuristika (rusikareegel) suhtuda sellise ebausaldusväärse allika väidetesse väga skeptiliselt, ei saa selliseid väiteid ilma hea põhjuseta nii enesekindlalt kõrvale heita."
+    }
+  ],
+  "exceptions": "Kuni keegi väidab teatud kindlusastet, selle asemel et eeldada tõesust või väärust, eksitust ei ole. Usaldusväärsus mõjutab seda, kui kindel peaks olema, kuid mitte täielikku kindlust.",
+  "tips": "Püüa hoida oma kindlusaste proportsionaalne oma usalduse tasemega."
+}

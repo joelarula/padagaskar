@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "A formal fallacy where switching the subject and predicate terms of a categorical proposition, then negating each, results in an invalid argument form.  The examples below make this more clear.  This is a fallacy only for type “E” and type “I” forms, or forms using the words “no” and “some”, respectively.",
-  "logical_form": "",
+  "logical_form": "No S are P.\n\nTherefore, no non-P are non-S.\n\nSome S are P.\n\nTherefore, some non-P are non-S.",
   "examples": [
     {
       "number": 1,

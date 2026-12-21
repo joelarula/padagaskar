@@ -1,0 +1,23 @@
+{
+  "file": "suhteline-puudus.md",
+  "replaces": "suhteline-privaatsus.md",
+  "title": "Suhteline puudus",
+  "aka": [
+    "võiks olla hullemgi",
+    "võiks olla parem"
+  ],
+  "description": "Püüd panna olukord paistma paremana või halvemana, võrreldes seda parima või halvima võimaliku stsenaariumiga.",
+  "logical_form": "Esitatakse stsenaarium S.\n\nStsenaarium B esitatakse parima võimalikuna.\n\nSeega ei ole stsenaarium S kuigi hea.\n\nEsitatakse stsenaarium S.\n\nStsenaarium B esitatakse halvima võimalikuna.\n\nSeega on stsenaarium S väga hea.",
+  "examples": [
+    {
+      "example": "Ole rahul oma 1972. aasta Chevy Novaga, millega sõidad. Selles riigis on palju inimesi, kellel pole isegi autot.",
+      "explanation": "Sellel inimesel on mis tahes mõistliku mõõdupuu järgi tõesti väga kehv auto. Ainult tema olukorda autota inimestega võrreldes paistab tema Chevy Nova nagu Rolls-Royce. Nende äärmuslike juhtumite põhjal mõistliku hinnangu andmine on ekslik."
+    },
+    {
+      "example": "Poeg: Ma olen nii elevil! Ma sain füüsikaeksamil „A“!\n\nIsa: Miks mitte „A+“? See tähendab, et vastasid millelegi valesti. See ei ole vastuvõetav!",
+      "explanation": "Vaene laps vaatab oma edu normidest lähtuvast väga mõistlikust vaatenurgast. Isa aga kasutab võrdluseks parimat võimalikku stsenaariumi ehk väga ebamõistlikku vaatenurka. Järeldus „see ei ole vastuvõetav“ on ebamõistlik ja seega ekslik."
+    }
+  ],
+  "exceptions": "Kui seda kasutatakse teadlikult emotsioonidega manipuleerimiseks (eriti heade kavatsustega), mitte mõistusel põhineva argumendi esitamiseks, võib see olla vastuvõetav.\n\nMa tean, et sa kaotasid just töö, kuid sul on vähemalt suurepärane haridus ja palju kogemusi, mis aitavad sul uue töö leida.\n\n**Lõbus fakt:** Minu esimene auto oli kehv 1972. aasta Chevy Nova, mille ostsin keskkooli teisel aastal 50 dollari eest. Siis õppisin esimest korda tundma korrelatsiooni. Minu selle autoga sõitmine oli tugevas korrelatsioonis naiskaaslaste puudumisega.",
+  "tips": ""
+}

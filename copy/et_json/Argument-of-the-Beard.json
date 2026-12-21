@@ -1,0 +1,27 @@
+{
+  "file": "habeme-argument.md",
+  "title": "Habeme argument",
+  "aka": [
+    "habeme eksitus",
+    "hunniku eksitus",
+    "hunniku paradoksi eksitus",
+    "kiilaspea eksitus",
+    "kontinuumi eksitus",
+    "piiritõmbamise eksitus",
+    "soriitide eksitus"
+  ],
+  "description": "Kui väidetakse, et kahe äärmuse vahel ei saa teha kasulikku vahet lihtsalt sellepärast, et skaalal ei ole määratletavat hetke ega punkti, kus need kaks äärmust kohtuvad. Nimi tuleneb filosoofia hunniku paradoksist, kus näitena kasutatakse mehe habet. Millisest hetkest muutub siledaks raseeritud mees habemega meheks?",
+  "logical_form": "X on üks äärmus ja Y on teine äärmus.\n\nEi ole määratletavat punkti, kus X muutub Y-iks.\n\nSeega ei ole X-i ja Y vahel vahet.",
+  "examples": [
+    {
+      "example": "Miks ütleb seadus, et joomiseks pead olema 21-aastane? Kas sel on tõesti mingit vahet, kui oled 20 aastat ja 364 päeva vana? See on absurdne. Seega, kui üks päev ei tee vahet, siis ei tee vahet ka 1095 üksikust päevast koosnev kogum. Seega ei tee joomisvanuse muutmine 18-le mingit vahet.",
+      "explanation": "Kuigi see paistab olevat tüüpiline 18-aastase mõtlemine (vabandust, 18-aastased), on see üsna levinud eksitus. Ainult sellepärast, et ükski üksik samm ei tee *näilist* vahet, on siiski vahe, mis muutub sammude arvu kasvades üha märgatavamaks."
+    },
+    {
+      "example": "Willard: Ma sain just aru, et ma ei jää ilmselt kunagi kiilaks!\n\nFanny: Miks nii?\n\nWillard: Noh, kui ma kaotan ainult ühe juuksekarva, ei ole ma kiilas, eks?\n\nFanny: Muidugi.\n\nWillard: Kui ma kaotan kaks karva?\n\nFanny: Ei.\n\nWillard: Iga kord, kui ma kaotan karva, ei tee selle ühe karva kaotus mind kiilaks; seega ei jää ma kunagi kiilaks.\n\nFanny: Palju õnne, sa leidsid kiilaspäisuse ravi – rumaluse!",
+      "explanation": "Willard ei võtnud arvesse, et „kiilaspäisus“ on mõiste, millega määratletakse seisundit kontinuumil, ja kuigi kiilaspäisuse ja mittekiilaspäisuse vahel ei ole selget punkti, on mõlemad äärmused selgelt äratuntavad ja saavutatavad."
+    }
+  ],
+  "exceptions": "Mida suurem on vahemik, seda ekslikum on argument; mida väiksem vahemik, seda vähem ekslik.\n\n**Lõbus fakt:** Ühelgi eluvaldkonnal ei saa me kategooriate vahele tõmmata kuigi palju selgeid piire. Kategooriad on inimeste loodud konstruktsioonid, mis aitavad meil asju mõista, kuid sageli tekitavad need lõpuks veelgi rohkem segadust, pannes meid uskuma, et abstraktsed mõisted on tegelikult olemas.",
+  "tips": ""
+}

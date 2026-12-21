@@ -1,0 +1,23 @@
+{
+  "file": "vigane-vordlus.md",
+  "title": "Vigane võrdlus",
+  "aka": [
+    "halb võrdlus",
+    "vale võrdlus",
+    "ebajärjekindel võrdlus [vorm]"
+  ],
+  "description": "Ühe asja võrdlemine teisega, mis ei ole sellega tegelikult seotud, et üks asi näiks soovitavam või vähem soovitav, kui see tegelikult on.",
+  "logical_form": "X erineb Y-st viisil Z.\n\nOn põhjendamatu võrrelda X-i Y-ga viisil Z.\n\nSeega peetakse X-i soodsamaks/ebasoodsamaks.",
+  "examples": [
+    {
+      "example": "Brokolis on oluliselt vähem rasva kui populaarseimas šokolaadibatoonis!",
+      "explanation": "Kuigi nii brokolit kui ka šokolaadibatoone võib pidada vahepaladeks, viib nende võrdlemine rasvasisalduse alusel ja olulise maitseerinevuse eiramine vigase võrdluseni."
+    },
+    {
+      "example": "Religioon võis mõnes asjas eksida, aga teadus on eksinud palju rohkemates asjades!",
+      "explanation": "Me võrdleme *teadmise meetodit* (teadust) *uskumuste süsteemiga* (usuga), mis ei ole tuntud selle poolest, et ta uute tõendite põhjal ennast parandaks. Isegi kui see juhtub, aetakse „vead“ inimtõlgenduse süüks. Teaduse mõte seisneb ideede parandamises, et tõele lähemale jõuda, ja mõnel juhul valeks osutunud teooriate täielikus kõrvaleheitmises. Lisaks on religiooni väited praktiliselt kõik *[falsifitseerimatud](lf:Unfalsifiability)* ega ole seega ümberlükatavad. Seetõttu on religiooni ja teaduse võrdlemine falsifitseeritavuse alusel vigane võrdlus."
+    }
+  ],
+  "exceptions": "Võib vaielda selle üle, mis täpselt on „tegelikult mitte seotud“.\n\n**Variatsioon:** *Ebajärjekindel võrdlus* on see, kui midagi võrreldakse mitme asjaga eri viisidel, jättes mulje, et võrreldav on palju parem või halvem, kui see tegelikult on. Näiteks:\n\n*Sarimõrvar Ted Bundy polnudki nii halb. Ta ei tapnud lapsi nagu Luis Garavito, ta ei tapnud peaaegu nii palju inimesi kui Hitler ja ta on palju lahkem kui Saatan.*",
+  "tips": "Igasugused võrdlused on peaaegu alati vigased. Mõtle hoolikalt, enne kui võtad mis tahes võrdluse tõendina vastu."
+}

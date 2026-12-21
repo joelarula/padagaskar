@@ -1,0 +1,33 @@
+{
+  "file": "kiirustav-uldistus.md",
+  "replaces": "kiire-uldistus.md",
+  "title": "Kiirustav üldistus",
+  "aka": [
+    "väikeste arvude argument",
+    "väikeste arvude statistika",
+    "ebapiisav statistika",
+    "üldistamisega argumenteerimine",
+    "vigane üldistus",
+    "kiirustav induktsioon",
+    "induktiivne üldistus",
+    "ebapiisav valim",
+    "üksiku fakti eksitus",
+    "liigne üldistus",
+    "ülemäärane üldistamine",
+    "mitteesinduslik valim"
+  ],
+  "description": "Järelduse tegemine väikese valimi põhjal, selle asemel et vaadata statistikat, mis vastab palju paremini tüüpilisele või keskmisele olukorrale.",
+  "logical_form": "Populatsioonist P võetakse valim S.\n\nValim S on populatsioonist P väga väike osa.\n\nValimi S põhjal tehakse järeldus C ja seda rakendatakse populatsioonile P.",
+  "examples": [
+    {
+      "example": "Mu isa suitsetas alates neljateistkümnendast eluaastast neli pakki sigarette päevas ja elas kuuekümne üheksa aastaseks. Seega ei saa suitsetamine tegelikult nii kahjulik olla.",
+      "explanation": "On äärmiselt põhjendamatu (ja ohtlik) teha suitsetamise terviseriskide kohta universaalne järeldus ühe mehe juhtumi põhjal."
+    },
+    {
+      "example": "Neli viiest hambaarstist soovitab hambapastat Happy Glossy Smiley. Seega peab see olema suurepärane.",
+      "explanation": "Selgub, et tegelikult küsiti ainult viielt hambaarstilt. Kui küsitleti juhuslikult valitud 1000 hambaarsti, soovitas seda kaubamärki tegelikult ainult 20%. Tulemus „neli viiest“ ei olnud tingimata *[kallutatud valim](lf:Biased-Sample-Fallacy)* ega ebaaus küsitlus; see oli lihtsalt väikestele valimitele omane statistiline anomaalia."
+    }
+  ],
+  "exceptions": "Kui suurema populatsiooni statistika ei ole kättesaadav ning otsus tuleb teha või arvamus kujundada, on väike valim parem kui mitte midagi, kui see on kõik, mis sul on. Näiteks kui jalutad sõbraga kõrbes ja ta läheb armsat madu silitama, saab hammustada ja sureb silmapilkselt, ei oleks ekslik eeldada, et madu on mürgine.",
+  "tips": "Ära tee otsuseid väikeste valimite põhjal, kui on olemas palju usaldusväärsemaid andmeid."
+}

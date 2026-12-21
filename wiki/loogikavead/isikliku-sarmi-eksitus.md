@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Personal-Charm"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Personal-Charm"
 loogikavea_nimi: "Isikliku sarmi eksitus"
 ingliskeelne_nimi: "Argument by Personal Charm"
 keel: "eesti"
@@ -7,32 +8,36 @@ keel: "eesti"
 
 # Isikliku sarmi eksitus
 
-Kui argumendi tugevust püütakse suurendada väitleja isiklike omaduste, sageli "sarmiks" nimetatava karisma abil.
+(tuntud ka kui: seksuaalne külgetõmme, uhkeldav esinemine, kõneosavus)
 
-Tuntud ka kui: *seksuaalne külgetõmme*, *ekstravagantsus* (*flamboyance*), *elokventsus* (*kaunid sõnad*).
+*Ingliskeelsed nimetused: Argument by Personal Charm, sex appeal, flamboyance, eloquence*
 
-### Loogiline vorm
+**Kirjeldus:**
+Kui argumenti muudavad tugevamaks argumendi esitaja isikuomadused, mida sageli nimetatakse „sarmiks“.
+
+**Loogiline vorm:**
 
 Isik 1 ütleb, et Y on tõene.
+
 Isik 1 on väga sarmikas.
+
 Seega on Y tõene.
 
-### Näide #1
-"Tere, daamid (silmapigistus – hambad sätendavad). Ma tahan öelda, et teil kõigil on õigus teha oma kehaga, mida soovite, sealhulgas õigus aborti teha."
+**Näide 1:**
 
-**Selgitus:** Väitleja sarm on abordi teema puhul täiesti ebaoluline tegur.
+> Tere, daamid (silmapilgutus – hambad säravad). Ma tahan lihtsalt öelda, et teil kõigil on õigus teha oma kehaga, mida tahate, sealhulgas õigus abordile.
 
-### Näide #2
-"Lubage mul alustada sellega, et tänan selle linna imelisi inimesi selle suurepärase ürituse võõrustamise eest. Mul oleks au kutsuda teid kõiki oma sõpradeks. Sõpradena tahan teile öelda, et tänaval alasti jooksmine peaks olema seadustatud."
+**Selgitus:** Argumenteerija sarm on abordiküsimuse suhtes ebaoluline.
 
-**Selgitus:** Publiku "moosimine" on tehnika, mida sageli soovitatakse, kuna see on efektiivne. Kui sa tead, et su argument on nõrk ja kompenseerid seda sarmiga, oled sa süüdi loogikaveas. Samuti teeb vea kuulaja, kes laseb sarmil oma otsust mõjutada.
+**Näide 2:**
 
-### Erand
-Kui argument on otseselt seotud väitleja sarmiga – näiteks väites, et ta oleks parem saatejuht meelelahutussaatesse, kus sarm on oluline eeldus –, siis ei ole tegemist loogikaveaga.
+> Lubage mul alustada sellega, et tänan selle linna imelisi inimesi selle suurepärase ürituse korraldamise eest. Mul oleks au nimetada teid kõiki oma sõpradeks. Sõpradena tahan teile öelda, et alasti ringijooksmine tuleks seadustada.
 
-### Nõuanne
-Kui sa oled loomupäraselt sarmikas, siis kasuta seda julgelt, kuid veendu, et su jutt põhineks siiski tugevatel tõenditel ja loogikal, mitte ainult sinu isikul.
+**Selgitus:** Publikule meelitamine on tegelikult võte, mida soovitatakse – sest see on tõhus. Kui tead, et su argument on nõrk, ja kompenseerid seda sarmiga, oled süüdi selles eksitavas taktikas. Kui lased sarmil oma otsust mõjutada, paned samuti eksituse toime.
+
+**Erand:** Kui esitatav argument on otseselt seotud argumenteerija sarmiga, näiteks argumenteerides, et tema oleks parem saatejuht uuele saatele, kus sarm on oluline, siis eksitust toime ei panda.
+
+**Nipp:** Kui oled loomulik võluja, ära karda seda kasutada – lihtsalt mitte kehtivate väidete ja tugevate tõendite arvelt.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument by Personal Charm." https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Personal-Charm
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

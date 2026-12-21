@@ -1,0 +1,20 @@
+{
+  "file": "hupnootiline-soot-ja-vahetus.md",
+  "replaces": "hupnootiline-soot-ja-luliti.md",
+  "title": "Hüpnootiline sööt ja vahetus",
+  "aka": [],
+  "description": "Mitme vaieldamatult tõese väite järjestikune esitamine, millele järgneb väide, mida vaidleja tahab, et kuulajad tõeseks peaksid. See on propagandavõte, kuid ka eksitus, kui kuulajad peavad viimast väidet usaldusväärsemaks, sest sellele eelnesid tõesed väited. Samamoodi võib kasutada ka eitust.\n\nSee on klassikaline müügivõte, mida nimetatakse sageli „kliendi harjutamiseks „jah“ ütlema“.",
+  "logical_form": "Esitatakse rida vaieldamatult tõeseid väiteid.\n\nSeega on (vaieldav) väide X tõene.\n\nEsitatakse rida vaieldamatult vääraid väiteid.\n\nSeega on (vaieldav) väide X väär.",
+  "examples": [
+    {
+      "example": "Kas sa armastad oma riiki?\n\nKas sa armastad oma perekonda?\n\nKas sa hoolid nende heaolust?\n\nSiis sa armastad Eatme jäätist!",
+      "explanation": ""
+    },
+    {
+      "example": "Kas on õige, et nii väike protsent ameeriklasi kontrollib valdavat osa rikkusest?\n\nKas on õige, et pead ületunde tegema, et ots otsaga kokku tulla?\n\nKas on õige, et sul pole isegi raha, et puhkuseks osariigist välja sõita?\n\nKas sa tõesti tahad Reggie Lipshitzi poolt hääletada?",
+      "explanation": "Näiteid läbi lugedes näed, kust tuleb sõna „hüpnootiline“. Alateadvus hakkab võimust võtma ja tundub peaaegu refleksina, et hakkad kordama „jah“ või „ei“ (nagu teises näites), mõtlemata tegelikult, millega sa nõustud või ei nõustu. Sellised võtted toimivad kõige paremini rahvakogunemistel, kus nende korraldajad loodavad, et tegutsed emotsioonide ajel mõistuse arvelt."
+    }
+  ],
+  "exceptions": "See on mõjus veenmisvõte, nii et kui püüad oma lapsi narkootikumidest eemale hoida, siis manipuleeri julgelt. Kui aga püüad kellelegi tolmuimejat müüa, siis võta oma *hüpnootiline sööt ja vahetus* ja topi see oma korduvkasutatavasse hüpoallergeensesse tolmukotti.",
+  "tips": "Hakka inimlikuks eksituste detektoriks. Otsi selliseid võtteid kõikjal, kuhu lähed. Selle tulemusel harjub su mõistlik mina vastu panema sellele, et emotsionaalne propaganda ta tagaistmele surub."
+}

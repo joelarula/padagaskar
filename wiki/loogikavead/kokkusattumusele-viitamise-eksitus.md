@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Coincidence"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Coincidence"
 loogikavea_nimi: "Kokkusattumusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Coincidence"
 keel: "eesti"
@@ -7,35 +8,42 @@ keel: "eesti"
 
 # Kokkusattumusele viitamise eksitus
 
-Järeldamine, et sündmus on tingitud pelgalt juhusest või kokkusattumusest, kuigi tõendid viitavad tugevalt muule seletusele (tavaliselt isiku enda süüle või seaduspärale).
+(tuntud ka kui: õnnele viitamine, halvale õnnele viitamine, heale õnnele viitamine)
 
-Tuntud ka kui: *õnnele viitamine*, *halva õnne eksitus*.
+*Ingliskeelsed nimetused: Appeal to Coincidence, appeal to luck, appeal to bad luck, appeal to good luck*
 
-### Loogiline vorm
+**Kirjeldus:**
+Järeldamine, et tulemus on tingitud juhusest, kuigi tõendid viitavad tugevalt muule. Variatsioon *õnnele viitamine* kasutab kokkusattumuse või juhuse asemel õnne.
 
-Tõendid viitavad sellele, et sündmus X on põhjustatud tegurist Y.
-Isik väidab sellegipoolest, et sündmus X on pelk juhus või kokkusattumus.
+**Loogiline vorm:**
 
-### Näide #1
-**Sõber:** "Kuule, sa oled ikka kohutav autojuht!"
-**Steve:** "Miks sa nii arvavad?"
-**Sõber:** "See on su neljateistkümnes avarii sel aastal!"
-**Steve:** "See on lihtsalt ebaõnn, mul on halb aasta olnud."
+Tõendid viitavad sellele, et X on Y tulemus.
 
-**Selgitus:** Statistiliselt on äärmiselt ebatõenäoline, et 14 avariid aastas on pelk juhus. Ilmselgelt on probleem Steve'i juhtimisoskustes või ettevaatamatuses. Selle eiramine ja "ebaõnnele" viitamine on loogikaviga.
+Siiski nõuab inimene, et X on juhuse tulemus.
 
-### Näide #2
-**Ema:** "See on juba kaheksas kord sel aastal, kui sa direktori juurde saadetakse. Sa oled seal sagedamini kui ükski teine õpilane. Miks?"
-**Poeg:** "Ma lihtsalt jään alati õpetajale vahele, kui ma midagi teen. See on puhas halb ajastus, teised teevad samasuguseid asju, aga neil on rohkem õnne."
+**Näide 1:**
 
-**Selgitus:** Poeg üritab jätta muljet, et tema käitumine on tavapärane ja sagedased vahelejäämised on vaid halb kokkusattumus. Tegelikkuses viitab korduv muster sellele, et tema käitumine ongi probleemne.
+> Bill: Steve, kahjuks pean ütlema, et sa oled kohutav autojuht!
+>
+> Steve: Miks sa nii ütled?
+>
+> Bill: See on sinu sel aastal neljateistkümnes avarii.
+>
+> Steve: Mul on lihtsalt olnud ebaõnnelik aasta.
 
-### Erand
-Päriselus juhtubki kokkusattumusi. Kui puudub korduv muster ja tõendid viitavad tõepoolest juhusele, siis võib see olla korrektne seletus.
+**Selgitus:** Statistiliste normide põhjal on väga selge, et kellelgi, kes satub ühe aasta jooksul neljateistkümnesse avariisse, on autojuhina ohutusprobleem. Selle ilmse fakti eiramist ja selle „halva õnne“ arvele kirjutamist nähakse *kokkusattumusele viitamisena*.
 
-### Nõuanne
-Arvestades, kui palju sündmusi meie elus iga päev toimub, on loogiline, et aeg-ajalt juhtuvad ka väga ebatõenäolised asjad (nt "üks miljonist" juhtumid). See aga ei tähenda, et korduvaid ja selgeid mustreid peaks alati juhuse arvele kirjutama.
+**Näide 2:**
+
+> Ema: See on juba kaheksas kord sel aastal, kui sind direktori kabinetti saadetakse. Direktor ütleb mulle, et ta on näinud sind oma kabinetis rohkem kordi kui ühtegi teist õpilast. Miks nii?
+>
+> Dwight: Juhtub lihtsalt nii, et õpetaja hiilib minu juurde alati siis, kui ma teen midagi reeglite vastast, mida ma teen mitte sagedamini kui ükski teine õpilane.
+
+**Selgitus:** Dwight on pahandusetegija – see on üsna selge. Selle asemel et fakte tunnistada, *viitab ta kokkusattumusele*, vihjates, et jääb lihtsalt halva ajastuse tõttu sagedamini vahele.
+
+**Erand:** Kokkusattumusi juhtub. Kui tõendid osutavad kokkusattumuse suunas, võib kokkusattumus olla parim valik.
+
+**Nipp:** Mäletad seda üks-miljonist asja, mis sinuga juhtus? See oli tõenäoliselt kokkusattumus. Arvestades, kui palju asju meiega iga päev juhtub, peaksime me kõik oma elu jooksul kogema palju üks-miljonist sündmusi.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Coincidence." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Coincidence
+- Shermer, M. (2002). *Why People Believe Weird Things: Pseudoscience, Superstition, and Other Confusions of Our Time*. Henry Holt and Company.

@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "The type-token fallacy is committed when a word can refer to either a type (representing an abstract descriptive concept) or a token (representing an object that instantiates a concept) and is used in a way that makes it unclear which it refers to. This is a more specific form of the *[ambiguity fallacy](https://www.logicallyfallacious.com/logicalfallacies/Ambiguity-Fallacy)*.",
-  "logical_form": "",
+  "logical_form": "*Reference to type is made.*\n*Response refers to token.*\n\n*Reference to token is made.*\n*Response refers to type.*",
   "examples": [
     {
       "number": 1,

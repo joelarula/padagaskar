@@ -12,7 +12,7 @@
     "fallacy of the disjunctive syllogism"
   ],
   "description": "Making the false assumption that when presented with an either/or possibility, that if one of the options is true that the other one must be false.  This is when the “or” is not explicitly defined as being *exclusive*.\n\nThis fallacy is similar to the *[unwarranted contrast](https://www.logicallyfallacious.com/logicalfallacies/Unwarranted-Contrast)* fallacy.",
-  "logical_form": "",
+  "logical_form": "P or Q.\n\nP.\n\nTherefore, not Q.\n\nP or Q.\n\nQ.\n\nTherefore, not P.",
   "examples": [
     {
       "number": 1,

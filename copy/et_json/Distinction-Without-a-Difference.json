@@ -1,0 +1,22 @@
+{
+  "file": "erinevuseta-eristamine.md",
+  "replaces": "erinevus-ilma-erinevuseta.md",
+  "title": "Erinevuseta eristamine",
+  "aka": [
+    "erinevus ilma erinevuseta"
+  ],
+  "description": "Väide, et üks seisukoht erineb teisest sõnastuse põhjal, kuigi tegelikult on mõlemad seisukohad samad – vähemalt praktikas või praktilises mõttes.",
+  "logical_form": "Esitatakse väide X, mille tõesus eeldab selget erinevust A ja B vahel.\n\nA ja B vahel ei ole selget erinevust.\n\nSeega on väide X tõene.",
+  "examples": [
+    {
+      "example": "Sergio: Ma ei kaaluks mitte mingil juhul tantsutundide võtmist.\n\nKitty: Mis siis, kui ma palun oma töökaaslasel sind õpetada?\n\nSergio: Kui sa tead kedagi, kes on nõus mulle tantsimist õpetama, siis olen ma nõus õppima, muidugi.",
+      "explanation": "Võib-olla paneb Sergio seda seisukohta võtma „tantsutundide“ häbimärk, kuid fakt on see, et keegi, kes õpetab talle tantsimist, on täpselt sama asi. Keel on Sergio ninapidi vedanud."
+    },
+    {
+      "example": "Me peame seda küsimust hindama selle järgi, mida Piibel ütleb, mitte selle järgi, mida me arvame, et see ütleb, ega selle järgi, mida mõni õpetlane või teoloog arvab, et see ütleb.",
+      "explanation": "Enne kui ütled „aamen!“, mõista, et see on selge *erinevuseta eristamise* juhtum. Siin ei ole mingit erinevust, sest ainus võimalik viis Piiblit lugeda on tõlgendamise kaudu ehk teisisõnu selle kaudu, mida me arvame, et see ütleb. Vihjatakse sellele, et inimese enda tõlgendus (mida tema arvab Piibli ütlevat) on see, mida Piibel tegelikult ütleb, ning kõik teised, kelle tõlgendus on erinev, ei loe Piiblit tegelikult selle järgi, mida see ütleb."
+    }
+  ],
+  "exceptions": "On võimalik, et mõni erinevus on väga tühine, eksisteerib ainult põhimõtteliselt või tehakse rõhutamiseks – sellisel juhul võib eksituse olemasolu olla vaieldav.\n\n*Treener: Ma ei taha, et sa prooviksid palli saada; ma tahan, et sa SAAKSID palli!*\n\nPraktikas tähendab see sama asja, kuid mõju võib olla motiveeriv, eriti mitte-vaidluslikus kontekstis.",
+  "tips": "Asenda oma sõnavaras väljend „Ma proovin“ väljendiga „Ma annan endast parima“. Kuigi praktikas on mõte sama, tähendab see tajutavalt palju rohkem."
+}

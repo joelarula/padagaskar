@@ -1,0 +1,26 @@
+{
+  "file": "kindluse-teesklus.md",
+  "title": "Kindluse teesklus",
+  "aka": [
+    "järelduse eeldamine"
+  ],
+  "description": "Järelduse väitmine ilma tõendite või eeldusteta, kasutades väidet, mis jätab mulje, et järeldus on kindel, kuigi tegelikult see seda ei ole.",
+  "logical_form": "Kõik teavad, et X on tõene.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Inimesed kõikjal tunnistavad vajadust aidata maailma nälgivaid lapsi.",
+      "explanation": "Tegelikult ei tunnista inimesed kõikjal seda. See võib tunduda terve mõistusena neile, kes väite esitavad, ja paljudele, kes väidet kuulevad, kuid sellel maal on palju inimesi, kes seda vaadet ei jaga ja keda tuleb kõigepealt veenda."
+    },
+    {
+      "example": "Kõik teavad, et ilma meie kultuuri religioonita oleksime kõik nagu eksinud lambad.",
+      "explanation": "Kõik ei tea seda. Mõnikord, kui sa oma sotsiaalsest või kultuurilisest ruumist välja ei astu, võib tunduda, et see, mida sa universaalsete tõdedena aktsepteerid, on lihtsalt tõed sinu enda sotsiaalses või kultuurilises ruumis. Ära eelda universaalseid tõdesid."
+    },
+    {
+      "example": "Pole mingit küsimust, et meie president on suur idioot.",
+      "explanation": "Ükskõik kui ahvatlev võib sellise väite tõesena aktsepteerimine mõne jaoks olla, tuleb seda tunnistada eksitusena, mis see on. Lihtsalt öelda „meie president on suur idioot“ ja seejärel seda väidet tõenditega toetada on väga erinev tõendite asendamisest kindlust väljendava väitega (st „pole mingit küsimust, et…“)."
+    }
+  ],
+  "exceptions": "Fakte, mille eeldamata jätmine tunduks rumal, võib eeldada – kuid inimene peaks olema valmis eeldust toetama, ükskõik kui kindel ta ka poleks.\n\nMe kõik teame, et ilma veeta ei jää me ellu.",
+  "tips": "Asenda oma elus sõna „kindel“ väljenditega „väga tõenäoline“ või „väga veendunud“.",
+  "local_notes": "Tüüpilised väljendid:\n\n- „Kõik ju teavad, et…“\n- „On ilmselge, et…“\n- „Pole mingit kahtlust, et…“\n- „Keegi ei vaidle vastu sellele, et…“\n- „See on üldteada tõde, et…“"
+}

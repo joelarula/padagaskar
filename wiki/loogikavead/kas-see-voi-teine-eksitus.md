@@ -1,47 +1,62 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Affirming-a-Disjunct"
-loogikavea_nimi: "Kas see või teine" eksitus
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Affirming-a-Disjunct"
+loogikavea_nimi: "„Kas see või teine“ eksitus"
 ingliskeelne_nimi: "Affirming a Disjunct"
 keel: "eesti"
 ---
 
-# "Kas see või teine" eksitus
+# „Kas see või teine“ eksitus
 
-Valeldas eeldamine, et kui esitatakse "kas/või" valik, siis ühe variandi tõesus tähendab tingimata, et teine variant peab olema väär. See esineb olukordades, kus esitatud "või" ei ole rangelt välistav (ehk mõlemad variandid võivad korraga tõesed olla).
+(tuntud ka kui: alternatiivse disjunkti eksitus, väär välistav disjunkt, ühe disjunkti jaatamine, alternatiivse süllogismi eksitus, alternatiivi kinnitamine, ebakorrektne disjunktiivne süllogism, disjunktiivse süllogismi eksitus)
 
-Tuntud ka kui: *alternatiivse disjunktsiooni eksitus*, *väär välistav disjunktsioon*, *ühe liikme jaatamine*, *alternatiivse süllogismi eksitus*.
+*Ingliskeelsed nimetused: Affirming a Disjunct, the fallacy of the alternative disjunct, false exclusionary disjunct, affirming one disjunct, the fallacy of the alternative syllogism, asserting an alternative, improper disjunctive syllogism, fallacy of the disjunctive syllogism*
 
-### Mõisted
+**Kirjeldus:**
+Väär eeldus, et kui esitatakse „kas/või“ võimalus ja üks valikutest on tõene, peab teine olema väär. See juhtub siis, kui „või“ ei ole selgesõnaliselt määratletud kui *välistav*.
 
-- **Disjunktsioon:** "Kas/või" vormis väide, mis on tõene, kui üks või mõlemad selle osadest on tõesed.
-- **Liige:** Üks disjunktsiooni osadest.
+See eksitus sarnaneb *[põhjendamatu kontrasti](pohjendamatu-kontrast.md)* eksitusega.
 
-### Loogilised vormid
+**Loogiline vorm:**
 
-1. P või Q on tõesed.
-2. P on tõene.
-3. Seega Q ei ole tõene.
+P või Q.
 
-(Või vastupidi, jaatades Q-d ja järeldades mitte-P).
+P.
 
-### Näide #1
-"Ma ei suuda nende šokolaadide söömist lõpetada. Ma kas armastan väga šokolaadi või mul puudub tõsiselt tahtejõud. Ma tean, et ma armastan väga šokolaadi; seega ei saa mul tahtejõud puududa."
+Seega mitte Q.
 
-**Selgitus:** Asjaolu, et keegi armastab šokolaadi, ei välista automaatselt teist võimalust – tal võib samal ajal ka tahtejõud puududa. Need kaks asja ei välista üksteist.
+P või Q.
 
-### Näide #2
-"Ma lähen voodisse või vaatan telerit. Ma olen kurnatud, nii et lähen voodisse; seega ma ei saa telerit vaadata."
+Q.
 
-**Selgitus:** On loogiliselt ja füüsiliselt täiesti võimalik minna voodisse ja samal ajal telerit vaadata. Sõna "või" ei välista siin teist tegevust, isegi kui esimene valiti.
+Seega mitte P.
 
-### Erand
-Kui valikud on olemuslikult üksteist välistavad (nt on võimatu, et mõlemad kehtiksid korraga), siis on selline järeldamine loogiliselt korrektne.
+**Näide 1:**
 
-*Näide: "Täna on kas esmaspäev või pühapäev. Täna on esmaspäev. Seega täna ei ole pühapäev."* (Formaalses loogikas on see kehtiv disjunktiivne süllogism).
+> Ma ei suuda lõpetada nende šokolaadide söömist. Ma kas armastan väga šokolaadi või mul puudub tõsiselt tahtejõud. Ma tean, et ma armastan väga šokolaadi; seega ei saa mul tahtejõud puududa.
 
-### Nõuanne
-Ole tähelepanelik, kui keegi üritab väita, et kuna üks selgitus on tõene, siis teine peab olema vale. Küsi endalt: "Kas on võimalik, et mõlemad vastused on õiged?"
+**Selgitus:** Jättes kõrvale võimaliku *[väära dilemma](vale-dilemma.md)*, ei välista tõsiasi, et inimene armastab väga šokolaadi, automaatselt teist võimalust – tahtejõu puudumist.
+
+**Näide 2:**
+
+> Ma lähen magama või vaatan telerit. Ma olen kurnatud, nii et lähen magama; seega ei saa ma telerit vaadata.
+
+**Selgitus:** On loogiliselt ja füüsiliselt võimalik minna magama ja vaadata samal ajal telerit – ma tean seda kindlalt, sest teen seda peaaegu igal õhtul. „Või“ ei välista loogiliselt valimata jäänud võimalust.
+
+**Erand:** Kui valikud *on* üksteist välistavad (kas paratamatult või sõnaga „kas… või“ välja öeldud), saab järeldada, et teine valik peab olema väär. Jällegi eeldame, et üks meile antud valikutest esindab tõde.
+
+Täna on kas esmaspäev või pühapäev. Täna on esmaspäev. Seega ei ole täna pühapäev.
+
+Formaalses loogikas nimetatakse ülaltoodut *kehtivaks disjunktiivseks süllogismiks*.
+
+Kui mõtled: „Aga kui räägime kahest erinevast ajavööndist, võib olla korraga esmaspäev ja pühapäev“, siis anna endale nutikuse eest kolm punkti ja seejärel lahuta neli punkti selle eest, et jätsid eksituse mõtte täiesti kahe silma vahele.
+
+**Lisa (Eesti):** Mõisted:
+
+- **Disjunktsioon:** „kas/või“-vormis väide, mis on tõene, kui üks või mõlemad selle osadest on tõesed.
+- **Disjunkt:** disjunktsiooni üks osa.
+
+Kui keegi väidab, et kuna üks selgitus on tõene, peab teine olema väär, küsi endalt: „Kas on võimalik, et mõlemad on õiged?“
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Affirming a Disjunct." https://www.logicallyfallacious.com/logicalfallacies/Affirming-a-Disjunct
+- Kilgore, W. J. (1979). *An introductory logic*. Holt, Rinehart and Winston.

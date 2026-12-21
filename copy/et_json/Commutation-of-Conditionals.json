@@ -1,0 +1,22 @@
+{
+  "file": "tingimuslausete-aravahetamine.md",
+  "title": "Tingimuslausete äravahetamine",
+  "aka": [
+    "järelliikme eksitus",
+    "tingimuslause pööramine"
+  ],
+  "description": "Eesliikme ja järelliikme äravahetamine loogilises argumendis.",
+  "logical_form": "Kui P, siis Q.\n\nSeega, kui Q, siis P.",
+  "examples": [
+    {
+      "example": "Kui mul on doktorikraad, siis ma olen tark.\n\nSeega, kui ma olen tark, siis mul on doktorikraad.",
+      "explanation": "Paljud võiksid esimese eeldusega õigustatult mitte nõustuda, kuid isegi kui eeldada, et see eeldus on tõene, ei taga see järelduse tõesust. On palju tarku inimesi ilma doktorikraadita."
+    },
+    {
+      "example": "Kui mul on herpes, siis on mul imelik lööve.\n\nSeega, kui mul on imelik lööve, siis on mul herpes.",
+      "explanation": "Mul on hea meel, et see pole tõsi. Inimesel võib olla ka muid lööbeid peale herpese."
+    }
+  ],
+  "exceptions": "Kui p = q, siis on paratamatult tõsi, et q = p.",
+  "tips": "Kui arvad, et sul võib olla herpes, pöördu arsti poole."
+}

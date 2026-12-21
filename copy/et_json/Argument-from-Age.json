@@ -1,0 +1,21 @@
+{
+  "file": "vanusele-viitamise-eksitus.md",
+  "title": "Vanusele viitamise eksitus",
+  "aka": [
+    "muistsete tarkus"
+  ],
+  "description": "Eksiarvamus, et eelmistel põlvkondadel oli tänapäeva inimesest suurem tarkus, mistõttu sellele tarkusele tuginevaid järeldusi peetakse tõeseks või tõesemaks, kui need tegelikult on.",
+  "logical_form": "Isik 1 ütleb, et Y on tõene.\n\nIsik 1 oli muistne müstik.\n\nSeega on Y tõene.",
+  "examples": [
+    {
+      "example": "Swami Patooty kirjutas juba 6. sajandil: „Iseennast tunda tähendab ühel päeval ise tunda.“ Selliseid pärleid tänapäeval ei leia!",
+      "explanation": "Tänapäevalgi on palju ütlusi, mis on sama mitmetimõistetavad, hämarad ja mõttetud kui need, mis raiuti kivisse 1500 aastat tagasi – erinevus on tajus. Eriti „vana tarkuse“ puhul kipume mitmetimõistetavusse tähendust sisse lugema seal, kus seda pole, või seal, kus autori kavatsetud tähendust on võimatu teada."
+    },
+    {
+      "example": "Minu vanaema ütles mulle, et terve olemiseks peaksin igal hommikul hommikusöögiks peekonit ja mune sööma.",
+      "explanation": "Tundub poliitiliselt ebakorrektne vihjata, et vanemad põlvkonnad ei ole „targad“, kuid tõsiasi on, et tarkus ei ole tingimata vanuse funktsioon. Meil on kahe põlvkonna jagu teaduslikke teadmisi, mida meie vanavanematel ei olnud, ja maailm on viimase kahe põlvkonna jooksul üsna palju muutunud. Kuigi mõni nõuanne võib olla ajatu, põhines teine, näiteks näites toodud nõuanne, tolle aja uskumustel ja tuleks minema visata nagu tükiline piimapakk."
+    }
+  ],
+  "exceptions": "Kui vanus on otseselt seotud väite tõesusega, nagu ütluses „Vein muutub vanusega paremaks“.\n\n**Lõbus fakt:** Isegi muistsed kreeklased ütlesid rumalaid asju.",
+  "tips": ""
+}

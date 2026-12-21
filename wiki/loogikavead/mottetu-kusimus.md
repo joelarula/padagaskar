@@ -8,34 +8,36 @@ keel: "eesti"
 
 # Mõttetu küsimus
 
+*Ingliskeelne nimetus: Meaningless Question*
+
 **Kirjeldus:**
-Küsimuse esitamine, millele ei saa vastata mingisuguse ratsionaalse tähendusega. See on nulliga jagamise tekstiline ekvivalent.
+Küsimuse esitamine, millele ei saa anda mingit ratsionaalset tähendust omavat vastust. See on nulliga jagamise tekstiline vaste.
 
 **Loogiline vorm:**
 
-* Küsimus.*
-* Küsimus on mõttetu.*
+Esitatakse küsimus.
+
+Küsimus on mõttetu.
 
 **Näide 1:**
 
-> *Mis on põhjapoolusest põhja pool?*
+> Mis on põhjanabast põhja pool?
 
-**Selgitus:** Põhjapoolus on ruumi kõige põhjapoolsem punkt, kus me mõõdame suunda põhja-, lõuna-, ida- ja läänekoordinaatide abil. "Põhjapooluse põhjaosa" on mõttetu.
+**Selgitus:** Põhjanaba on selle ruumi kõige põhjapoolsem punkt, milles me mõõdame suunda põhja, lõuna, ida ja lääne koordinaatide abil. Põhjanabast „põhja pool“ on mõttetu.
 
 **Näide 2:**
 
-> *Mis juhtus enne aega?*
+> Mis juhtus enne aega?
 
-**Selgitus:** “Enne” on termin, mis on seotud ajakohaga. Ilma ajata on see mõiste mõttetu.
+**Selgitus:** „Enne“ on mõiste, mis on seotud kohaga ajas. Ilma ajata on see mõiste mõttetu.
 
 **Näide 3:**
 
-> *Mitu inglit mahub ühele nõelapeale?*
+> Mitu inglit mahub nõelapeale?
 
-**Selgitus:** Inglid on väidetavalt kummituslikud, kuna nad ei võta ruumi. "Sobiv" on sõna, mis viitab ruumile. Küsimus on mõttetu.
+**Selgitus:** Ingleid peetakse vaimolenditeks selles mõttes, et nad ei võta ruumi. „Mahtuma“ on sõna, mis viitab ruumile. Küsimus on mõttetu.
 
-**Lõbus fakt:** Vastused meie kolmele mõttetule küsimusele on 1) põhjalikkus, 2) ruumi ja energia seksimine ning 3) vastus sõltub sellest, kas taevas on Krispy Kreme sõõrikupoed või mitte.
+**Lõbus fakt:** Meie kolme mõttetu küsimuse vastused on 1) põhjasus, 2) ruum ja energia seksisid ning 3) vastus sõltub sellest, kas taevas on Krispy Kreme'i sõõrikupoode või mitte.
 
 **Viited:**
 - Yngve, V., & Wasik, Z. (2006). *Hard-Science Linguistics*. A&C Black.
-

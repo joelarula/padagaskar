@@ -1,0 +1,26 @@
+{
+  "file": "manguri-eksitus.md",
+  "title": "Mänguri eksitus",
+  "aka": [
+    "Monte Carlo eksitus",
+    "võimaluste küpsemise doktriin"
+  ],
+  "description": "Arutlus, et puhtalt juhuslikus olukorras võivad tulemust mõjutada varasemad tulemused.",
+  "logical_form": "Olukord X on puhtalt juhuslik.\n\nOlukorra X tulemus oli Y.\n\nJärgmine kord on Y tulemusena vähem tõenäoline.",
+  "examples": [
+    {
+      "example": "Mul on viis korda järjest tulnud kull. Seetõttu tuleb järgmisel viskel tõenäoliselt kiri.",
+      "explanation": "Iga viske tõenäosus arvutatakse teistest visetest sõltumatult. Iga viske tõenäosus on 50/50, olenemata sellest, mitu korda on varem kull tulnud."
+    },
+    {
+      "example": "Eric: Ma valisin oma lotonumbriteks 6, 14, 22, 35, 38, 40. Mis sina valisid?\n\nSteve: Mina valisin 1, 2, 3, 4, 5, 6.\n\nEric: Sa idioot! Need numbrid ei tule mitte kunagi!",
+      "explanation": "„Terve mõistus“ on loogika ja tõenäosusega vastuolus, kui inimesed arvavad, et mõni võimalik lotonumbrite kombinatsioon on tõenäolisem kui mõni teine. Põhjus on selles, et me näeme mustrites tähendust – tõenäosus aga ei näe. Niinimetatud *klasterdumise illusiooni* tõttu anname numbritele 1, 2, 3, 4, 5 ja 6 sellises järjekorras erilise tähenduse, kuid juhus annab esimeseks numbriks 1 sama tõenäoliselt kui 6. Teist väljaloositavat numbrit mõjutab esimene valik ainult selles mõttes, et esimene number ei ole enam võimalik valik, kuid number 2 valitakse ikkagi sama tõenäosusega kui 14 ja nii edasi."
+    },
+    {
+      "example": "Maury: Palun pange kõik mu žetoonid punasele 21-le.\n\nDiiler: Kas olete kindel, et soovite seda teha? Punane 21 tuli just eelmisel keerutusel.\n\nMaury: Ma ei teadnud seda! Aitäh! Pange need hoopis mustale 15-le. Ma ei suuda uskuda, et ma peaaegu selle vea tegin!",
+      "explanation": "Diiler (või kuidas iganes ruletiratta keerutajat nimetatakse) peaks tõesti paremini teadma – see, et punane 21 just tuli, on täiesti ebaoluline selle tõenäosuse seisukohast, et see tuleb uuesti järgmisel keerutusel. Kui see tuleks, tunduks see meile „veider“, kuid see on lihtsalt tõenäosuse vältimatu tulemus."
+    }
+  ],
+  "exceptions": "Kui arvad, et miski on juhuslik, kuid tegelikult see seda ei ole – näiteks võltsitud täring –, siis võib varasemaid tulemusi kasutada tulevaste tulemuste näitajana.",
+  "tips": "Mängi hasartmänge lõbu, mitte raha pärast, ja ära panusta rohkem, kui sul oleks ükskõik kaotada. Pea meeles, et vähemalt kasiinodes on tõenäosused sinu vastu."
+}

@@ -1,0 +1,25 @@
+{
+  "file": "selgituse-ja-vabanduse-segiaajamine.md",
+  "title": "Selgituse ja vabanduse segiajamine",
+  "aka": [],
+  "description": "Fakti selgituse käsitlemine nii, nagu oleks see fakti õigustus, kehtiv põhjus või tõend selle kohta.",
+  "logical_form": "Isik 1 soovib, et väide X oleks põhjendatud.\n\nIsik 2 selgitab väidet X üksikasjalikult.\n\nSeega on väide X põhjendatud / tõene.",
+  "examples": [
+    {
+      "example": "Barto: Kui maskid ei tööta, siis kuidas sa selgitad peaaegu täiuslikku korrelatsiooni maske kandvate kogukondade ja madalama nakatumismäära vahel?\n\nTikki: See tähendab ainult seda, et kogukondades, kus rohkem inimesi kannab maske, levib viirus vähem tõenäoliselt. See ei ole tõestus, et maskid on selle põhjuseks.",
+      "explanation": "Tikki mitte ainult ei jätnud esitatud küsimusele vastamata, vaid koostas vastuse, mis lihtsalt lahtiseletas Barto öeldut. Tikki selgitas, mis on korrelatsioon (st mitte „tõestus“), kuid ei jõudnud korrelatsiooni põhjuse selgitamisele sammugi lähemale."
+    },
+    {
+      "example": "Virgil: Kuidas sa põhjendad väidet, et Suurjalg on puuduv lüli inimahvide ja inimeste vahel?\n\nMarshall: Noh, „puuduv lüli“ on evolutsiooniprotsessis nende kahe vahel paiknev vaheliik.",
+      "explanation": "Marshall lihtsalt selgitas, mis on puuduv lüli; ta ei esitanud kehtivat põhjust, miks ta usub, et Suurjalg on see puuduv lüli."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "„Põhjus, miks ta leiba varastas, on see, et ta oli näljane ja tema pere nälgis.“\n\n„See ei ole mingi vabandus!“",
+      "explanation": "Teine kõneleja peab selgitust (miks varguse toime pani) vabanduseks ehk teo õigustuseks, kuigi esimene kõneleja ainult selgitas põhjust."
+    }
+  ],
+  "exceptions": "Kui mõlemale osapoolele on selge, et põhjendamist ei üritata, vaid lihtsalt nenditakse fakti, siis seda eksitust ei tehta.",
+  "tips": "Kui sa pole kindel, kas keegi püüab leida vabandust või lihtsalt nendib fakti, küsi temalt. Ära eelda."
+}

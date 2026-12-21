@@ -8,30 +8,32 @@ keel: "eesti"
 
 # Piiratud ulatus
 
+*Ingliskeelne nimetus: Limited Scope*
+
 **Kirjeldus:**
-Teooria ei selgita midagi muud peale nähtuse, mida ta seletab (see üks asi), ja parimal juhul on see tõenäoliselt puudulik.  Seda tehakse sageli lihtsalt termini või fraasi ümberdefineerimisega, mitte selle selgitamisega.
+Teooria ei seleta midagi peale nähtuse, mida see seletab (selle ühe asja), ja on parimal juhul tõenäoliselt puudulik. Sageli tehakse seda mõiste või väljendi lihtsalt ümberdefineerimisega, selle asemel et seda seletada.
 
 **Loogiline vorm:**
 
-* Teooria X on mõeldud Y selgitamiseks.*
-* X teooria ei seleta midagi muud kui Y.*
+Y seletamiseks pakutakse välja teooria X.
+
+Teooria X ei seleta midagi muud peale Y.
 
 **Näide 1:**
 
-> *Minu auto läks katki, kuna see enam ei tööta.*
+> Mu auto läks katki, sest see ei tööta enam.
 
-**Selgitus:** "See ei tööta" on lihtsalt üks viis öelda "katki läks" ja ei suuda selgitada, *miks* see katki läks.
+**Selgitus:** „See ei tööta“ on lihtsalt teine viis öelda „läks katki“ ega seleta, *miks* see katki läks.
 
 **Näide 2:**
 
-> *Inimesed teevad sageli rutakaid otsuseid, kuna neil ei ole piisavalt aega oma valikute kaalumiseks.*
+> Inimesed teevad sageli rutakaid otsuseid, sest nad ei võta piisavalt aega oma valikute kaalumiseks.
 
-**Selgitus:** See, et valikute kaalumiseks ei võta piisavalt aega, on just kiirustav otsus.  Jällegi ei pakuta selgitust, vaid seletuse asemel definitsioon.
+**Selgitus:** Valikute kaalumiseks piisava aja mittevõtmine ongi täpselt see, mis on rutakas otsus. Jällegi ei pakuta seletust, vaid seletuse asemel definitsiooni.
 
-**Erand:** Kui "sest" asendatakse fraasiga nagu "teisisõnu", siis on see tahtlik selgitus, mitte eksitus.
+**Erand:** Kui „sest“ asendada väljendiga nagu „teisisõnu“, on see teadlik täpsustus, mitte eksitus.
 
-**Lõbus tõsiasi:** **[Piiratud sügavus](https://www.logicallyfallacious.com/logicalfallacies/Limited-Depth)** ja *piiratud ulatusega* eksimusi nimetatakse mõnikord *seletusvigadeks*.
+**Lõbus fakt:** *[Piiratud sügavuse](piiratud-sugavus.md)* ja *piiratud ulatuse* eksitusi nimetatakse mõnikord *seletuse eksitusteks*.
 
 **Viited:**
 - Farha, B. (2013). *Pseudoscience and Deception: The Smoke and Mirrors of Paranormal Claims*. University Press of America.
-

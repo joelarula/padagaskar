@@ -1,0 +1,33 @@
+{
+  "file": "moodukuse-eksitus.md",
+  "title": "Mõõdukuse eksitus",
+  "aka": [
+    "mõõdukusele viitamine",
+    "kesktee",
+    "väär kompromiss",
+    "halli tooni eksitus",
+    "kuldse kesktee eksitus",
+    "keskmise eksitus",
+    "vahe pooleks jagamine"
+  ],
+  "description": "Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab olema õige.",
+  "logical_form": "Isik 1 ütleb A.\n\nIsik 2 ütleb Z.\n\nSeega peab õige olema kusagil M-i kandis.",
+  "examples": [
+    {
+      "example": "Nii et sa ütled, et su auto on väärt 20 000 dollarit. Mina arvan, et see on väärt 1 dollari, nii et teeme kompromissi ja ütleme, et see on väärt 10 000 dollarit. (Eeldades, et auto on väärt 20 000 dollarit.)",
+      "explanation": "Hind 20 000 dollarit oli auto mõistlik turuväärtus, samas kui hind 1 dollar oli ebamõistlik äärmus. Fakt on see, et auto on väärt umbes 20 000 dollarit – arvamine, et auto on väärt 1 dollari või 1 000 000 dollarit, seda fakti ei muuda."
+    },
+    {
+      "example": "Olgu, ma olen nõus möönma, et ehk ei hõlju taevas ja põrgus tegelikult ringi ingleid ja deemoneid, kuid sina pead möönma, et vähemalt üks Jumal peab olema. Kas see on aus kompromiss?",
+      "explanation": "Tõe osas ei ole kompromissi. Tõde on tõde. Kui on inglid, deemonid ja Jumal, siis on inglid, deemonid ja Jumal. Kui ei ole, siis ei ole. Kompromiss ja vahe pooleks jagamine toimivad mõnel juhul hästi, kuid mitte tõe kindlakstegemisel."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "Üks pool väidab, et Maa on kera, ja teine pool, et Maa on lame. Järelikult on kõige mõistlikum eeldada, et Maa on kuskil seal vahepeal.",
+      "explanation": "Maa kuju on faktiküsimus, mitte läbirääkimiste tulemus. Kompromiss kahe täiesti erineva tõeväärtusega väite vahel on loogiliselt mõttetu."
+    }
+  ],
+  "exceptions": "Kui kaks äärmust on „õigest“ väärtusest võrdsel kaugusel – ja kahe pakutud väärtuse vahel tõepoolest *on* õige või õiglane väärtus.\n\nNii et sa ütled, et su auto on väärt 40 000 dollarit. Mina arvan, et see on väärt 1 dollari, nii et teeme kompromissi ja ütleme, et see on väärt 20 000 dollarit. (Eeldades, et auto on väärt 20 000 dollarit.)",
+  "tips": "Kui tead, et oled astumas läbirääkimistesse, ole valmis selleks, et sulle pakutakse naeruväärselt madalat hinda, ja ära lase neil numbritel muuta oma sihtnumbrit, millega läbirääkimistele lähed."
+}

@@ -1,0 +1,23 @@
+{
+  "file": "nirvaana-eksitus.md",
+  "replaces": "nirvana-eksitus.md",
+  "title": "Nirvaana eksitus",
+  "aka": [
+    "täiusliku lahenduse eksitus",
+    "perfektsionisti eksitus"
+  ],
+  "description": "Realistliku lahenduse võrdlemine idealiseeritud lahendusega ning realistliku lahenduse pisendamine või isegi tagasilükkamine „täiusliku maailma“ või võimatu standardiga võrdlemise tulemusel, eirates asjaolu, et paranemine on sageli piisav põhjus.",
+  "logical_form": "X on see, mis meil on.\n\nY on täiuslik olukord.\n\nSeega ei ole X piisavalt hea.",
+  "examples": [
+    {
+      "example": "Mis mõte on keelata alla 21-aastastel alkoholi tarbimine? Lapsed saavad ikkagi alkoholi kätte.",
+      "explanation": "Alkoholi tarbimise vanusepiiri seadmise eesmärk on alaealiste joomist ohjeldada, mitte seda täielikult kaotada. Väita, et seadus on viljatu, kuna see ei kaota alaealiste joomist täielikult, on ekslik."
+    },
+    {
+      "example": "Mis mõte on elada? Me kõik sureme niikuinii.",
+      "explanation": "Siin vihjatakse, et elu eesmärk on mitte surra. Kuigi see on kindlasti väärt eesmärk, väidaksid paljud, et iseenesest on see veidi tühi, luues selle eksituse seal, kus seda tegelikult ei ole."
+    }
+  ],
+  "exceptions": "Täiuslikkuse poole püüdlemine ei ole sama mis *nirvaana eksitus*. Täiuslikkuse või peaaegu täiuslikkuse eesmärgi seadmine ja selle nimel töötamine on imetlusväärne. Kuid eesmärgist loobumine, kuna täiuslikkust ei saavutatud, hoolimata sellest, et saavutati suuri edusamme, on ekslik.",
+  "tips": "Mõnikord on piisavalt hea tõesti piisavalt hea."
+}

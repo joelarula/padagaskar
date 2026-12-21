@@ -1,0 +1,22 @@
+{
+  "file": "pakettlahenduse-eksitus.md",
+  "replaces": "pakettide-eksitus.md",
+  "title": "Pakettlahenduse eksitus",
+  "aka": [
+    "vale konjunktsioon"
+  ],
+  "description": "Eeldus, et asjad, mis sageli käivad koos, peavad alati koos käima, või eeldus, et nende lahutamisel on oodatust oluliselt rängemad tagajärjed.",
+  "logical_form": "X ja Y käivad tavaliselt koos.\n\nSeega ei saa X-i või Y-it lahutada.",
+  "examples": [
+    {
+      "example": "Michael on osa ansamblist Jackson Five. Ilma Tito ja teisteta ei saa ta kunagi hakkama.",
+      "explanation": "Michael Jackson oli *Jackson Five*'is kindlasti suurepärane, kuid nagu ajalugu tõestab, sai temast üksi legend. Eeldus, et ta üksi hakkama ei saa, oli hinnang, mis ei põhinenud tõenditel ega mõistusel."
+    },
+    {
+      "example": "Kui baarides siseruumides suitsetamine seadusega keelatakse, lähevad baarid pankrotti, sest inimesed, kes joovad, suitsetavad joomise ajal.",
+      "explanation": "See oli levinud argument suitsetamise keelustamise vastu baarides ja teistes joogikohtades. Hirm suitsetamise ja joomise lahutamise ees tulenes hirmust pankroti ees, mitte statistilistest andmetest ega muudest tõenditest, mida tavaliselt peetakse mõistlikuks. Palju aastaid hiljem näib, et suitsetamiskeelul ei olnud seda tüüpi asutustele märkimisväärset mõju."
+    }
+  ],
+  "exceptions": "Erandi võib teha isiklike maitse-eelistuste puhul.\n\nMa ei suuda isegi ette kujutada, et sööksin maapähklivõileiba ilma moosita (või Fluffita).",
+  "tips": "Ära kunagi alahinda inimese võimet kohaneda ja edukas olla."
+}

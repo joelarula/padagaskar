@@ -1,0 +1,23 @@
+{
+  "file": "vaite-vaikne-kitsendamine.md",
+  "replaces": "maandamine.md",
+  "title": "Väite vaikne kitsendamine",
+  "aka": [
+    "tagala kindlustamine",
+    "maandamine"
+  ],
+  "description": "Oma väite täpsustamine lihtsalt selleks, et vastutõenditest pääseda, ja seejärel käitumine nii, nagu oleks muudetud väide sama mis algne.",
+  "logical_form": "Esitatakse väide X.\n\nVäide X lükatakse ümber.\n\nSeejärel esitatakse väide Y ja seda esitatakse väitena X, kuigi see seda ei ole.",
+  "examples": [
+    {
+      "example": "Freddie: Kõik naised on kurjad, manipuleerivad meestevihkajad.\n\nWade: Kaasa arvatud su ema ja parim sõber?\n\nFreddie: Nemad mitte, aga kõik teised.\n\nWade: Kuidas sa saad seda öelda, kui sa tunned ehk sadakond naist?\n\nFreddie: Ilmselgelt räägin ma nendest, keda ma tunnen.",
+      "explanation": "Väide muutus üsna drastiliselt umbes 3,5 miljardilt naiselt umbes sajale, kuid Freddie ei tunnistanud seda drastilist muutust oma argumendis. Freddie on selle eksituse tegemises süüdi ja süüdi on ka need, kes peavad Freddie algset argumenti endiselt kehtivaks."
+    },
+    {
+      "example": "Adam: Noa laeva lugu on väga tõenäoline ja peaaegu kindlasti ajalooline ja teaduslik fakt.\n\nGreg: Nii et sa arvad, et on väga tõenäoline, et igast loomast tuli üle maailma kaks, kaasa arvatud loomad, kes ei suuda oma looduslikust keskkonnast väljaspool kuigi kaua ellu jääda?\n\nAdam: Noh, see osa nõudis Jumala abi.\n\nGreg: Sa arvad, et see on väga tõenäoline, kuigi praktiliselt iga geoloog ja loodusteadlane lükkab täna ülemaailmse veeuputuse idee tagasi?\n\nAdam: Tõenäosus eksisteerib paljudel tasanditel.\n\nGreg: Kas sa tõesti arvad endiselt, et see lugu on „väga tõenäoline“?\n\nAdam: Jah.",
+      "explanation": "Lisaks mitmele *[ad hoc](lf:Ad-Hoc-Rescue)* seletusele, mida Adam vastuväidetele vastamiseks kasutas, oli iga vastuväide tõend algse väite vastu, täpsemalt loo „väga tõenäolise“ olemuse vastu. Selle asemel et argumendis järele anda või väidet muuta, lasi Adam oma soovil õigus olla loogilisest mõtlemisest ette minna ja keeldus oma algset väidet muutmast."
+    }
+  ],
+  "exceptions": "Kui argumenteerimise eesmärk on tõesti tõele lähemale jõuda, ei ole väidete muutmises midagi häbiväärset. Kui seda tehakse, eksitust ei ole.\n\n**Lõbus fakt:** Iga kord, kui tunnistad, et eksid, oled sammu võrra lähemal sellele, et sul tegelikult õigus oleks.",
+  "tips": ""
+}

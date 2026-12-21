@@ -1,0 +1,25 @@
+{
+  "file": "modaalse-ulatuse-eksitus.md",
+  "replaces": "modaalne-ulatus-eksitus.md",
+  "title": "Modaalse ulatuse eksitus",
+  "aka": [
+    "modaalloogika eksitus",
+    "valesti tingimuslikustamine",
+    "paratamatuse eksitus",
+    "modaalne eksitus"
+  ],
+  "description": "*Modaalloogika* uurib viise, kuidas väited võivad olla tõesed või väärad; kõige tavalisemad on *paratamatus* ja *võimalikkus*. Mõned väited on paratamatult tõesed/väärad, teised võimalikult tõesed/väärad. Lühidalt: modaalne eksitus seisneb formaalse argumendi kehtetuks muutmises, ajades segi selle *ulatuse*, mis on tegelikult paratamatu või võimalik.",
+  "logical_form": "Paratamatut tõde kasutades esitatakse tingimuslik väide.\n\nSeega jõutakse järelduseni, et võimalik tõde on paratamatu, ilma tingimusliku väiteta.",
+  "examples": [
+    {
+      "example": "Kui Debbiel ja TJ-l on kaks poega ja kaks tütart, siis peab neil olema vähemalt üks poeg.\n\nDebbiel ja TJ-l on kaks poega ja kaks tütart.\n\nSeega peab Debbiel ja TJ-l olema vähemalt üks poeg.",
+      "explanation": "Meile öeldakse, et Debbiel ja TJ-l on kaks poega ja kaks tütart, seega loogiliselt, paratamatult, *on* neil vähemalt üks poeg. Kuid öelda, et Debbiel ja TJ-l *peab* olema vähemalt üks poeg, tähendab *ajada segi modaalsuse ulatus* ehk antud juhul viia *juhuslik fakt*, mis kehtib konkreetse juhtumi kohta ja sõltub tingimusest, et Debbiel ja TJ-l on kaks poega ja kaks tütart, üle üldisele hüpoteetilisele juhtumile, kus neil ei pea olema ühtegi last. Seega, kui neil ei *pea* olema ühtegi last, siis kindlasti ei *pea* neil (*paratamatu fakt*) olema vähemalt ühte poega."
+    },
+    {
+      "example": "Kui Barak on president, siis peab ta olema 35-aastane või vanem.",
+      "explanation": "Tehniliselt on see ekslik. Ei ole tingimust, mille korral keegi on *paratamatult* teatud vanuses. Täpsemalt öeldes:\n\n*Peab kehtima, et kui Barak on president, siis on ta 35-aastane või vanem.*\n\nSõna „peab“ hõlmab selles teises väites kogu tingimust, mitte ainult presidendi vanust."
+    }
+  ],
+  "exceptions": "See on üks neist eksitustest, mille pärast kellegi kritiseerimine teeks sind rumalaks, kui sa just ei viibi akadeemiliste filosoofide seltskonnas. Igapäevases argumenteerimises mõtlevad paljud inimesed tõepoolest „võimalikkust“, mitte „paratamatust“. Pea meeles, et pakkuda teistele nende argumendi heatahtlikku tõlgendust.\n\n**Lõbus fakt:** USA põhiseaduse II artikli kohaselt peab Ameerika Ühendriikide president olema sünnijärgne Ameerika Ühendriikide kodanik, vähemalt 35-aastane, olema elanud Ameerika Ühendriikides 14 aastat ning suutma ära tunda mao, elevandi ja alligaatori.",
+  "tips": ""
+}

@@ -1,0 +1,19 @@
+{
+  "file": "voimalikkusele-viitamise-eksitus.md",
+  "title": "Võimalikkusele viitamise eksitus",
+  "aka": [],
+  "description": "Kui järeldust eeldatakse mitte seetõttu, et see on tõenäoliselt tõene, vaid seetõttu, et on võimalik, et see on tõene, ükskõik kui ebatõenäoline see ka poleks.",
+  "logical_form": "X on võimalik.\n\nSeega on X tõene.\n\nX on võimalik.\n\nSeega on X tõenäoliselt tõene.",
+  "examples": [
+    {
+      "example": "Brittany: Ma ei ole peale Harvardi ühtegi teise kooli avaldust saatnud.\n\nCasey: Kas sa arvad, et see on hea mõte? Lõppude lõpuks on su keskmine hinne ainult 2,0, su SAT-i tulemused olid üsna halvad ja ausalt öeldes arvab enamik inimesi, et sul pole kõik kodus.\n\nBrittany: Kas sa ütled mulle, et mul on võimatu sisse saada?\n\nCasey: Mitte *võimatu*, aga...\n\nBrittany: Siis pane suu kinni.",
+      "explanation": "Jah, on võimalik, et Harvard võtab Brittany vastu mingi kaastundekvoodi täitmiseks või ajab keegi vastuvõtus Brittany segi „Britneyga“, 16-aastase aasialannaga, kelle keskmine hinne on 4,0 ja kes avastas vabal ajal ka vaktsiini haruldase gripi vastu, kuid kuna Brittany *viitab võimalikkusele*, teeb ta seda eksitust."
+    },
+    {
+      "example": "Dave: Kas sa teadsid, et Jeesusele meeldis naiseks riietuda ja muusikalilaule laulda?\n\nTim: Ja miks sa seda ütled?\n\nDave: Sa pead tunnistama, et see on võimalik!\n\nTim: Nagu ka see, et sa oled idioot.",
+      "explanation": "Me ei saa ainuüksi võimalikkuse põhjal eeldada, et Jeesusele meeldis naiseks riietuda, samal ajal 2000 aasta vanuseid muusikalilaule täiest kõrist lauldes. See hõlmab ka *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* eksitust – võimalikkuse järeldamist puuduva teabe põhjal (otsese väite puudumisel, et Jeesus neid asju ei teinud)."
+    }
+  ],
+  "exceptions": "Erandeid pole. Võimalikkus üksi ei õigusta kunagi tõenäosust.",
+  "tips": "Taba end iga kord, kui oled kasutamas sõna „võimatu“. Jah, on palju asju, mis on loogiliselt ja füüsiliselt võimatud, ning see on kehtiv mõiste ja sõna, kuid nii sageli kasutame seda sõna, kui tegelikult mõtleme „ebatõenäoline“. Võimatu segiajamine ebatõenäolise või vähetõenäolisega võib paljudel juhtudel hävitada suure edu võimaluse."
+}

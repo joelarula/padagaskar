@@ -1,35 +1,46 @@
 ---
-allikas: https://www.logicallyfallacious.com/logicalfallacies/Complex-Question-Fallacy
-loogikavea_nimi: Keeruka küsimuse eksitus
-ingliskeelne_nimi: Complex Question Fallacy
-ladinakeelne_nimi: plurium interrogationum
-keel: eesti
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Complex-Question-Fallacy"
+loogikavea_nimi: "Keeruka küsimuse eksitus"
+ingliskeelne_nimi: "Complex Question Fallacy"
+ladinakeelne_nimi: "plurium interrogationum"
+keel: "eesti"
 ---
 
 # Keeruka küsimuse eksitus
 
-(tuntud ka kui: paljude küsimuste eksitus, eelduse eksitus, laetud küsimus, trikiga küsimus, valeküsimus)
+*plurium interrogationum*
 
-**Kirjeldus:** Küsimus, mille sisse on ehitatud eeldus, mis vihjab millelegi, kuid kaitseb küsimuse esitajat valeväidete süüdistuste eest. See on eksitava diskursuse vorm ja see on eksitus, kui kuulajaskond ei märka küsimuses peituvat eeldust ja aktsepteerib seda faktina.
+(tuntud ka kui: paljude küsimuste eksitus, eelduse eksitus, laetud küsimus, trikiküsimus, väär küsimus)
 
-### Loogiline vorm:
+*Ingliskeelsed nimetused: Complex Question Fallacy, many questions fallacy, fallacy of presupposition, loaded question, trick question, false question*
+
+**Kirjeldus:**
+Küsimus, millesse on sisse ehitatud eeldus, mis vihjab millelegi, kuid kaitseb küsijat valeväidete süüdistuste eest. See on eksitava diskursuse vorm ja see on eksitus, kui kuulajaskond ei märka küsimuses peituvat eeldatud teavet ja aktsepteerib seda faktina.
+
+**Loogiline vorm:**
+
 Esitatakse küsimus X, mis nõuab kaudse väite Y aktsepteerimist, enne kui küsimusele X saab vastata.
 
-### Näide nr 1:
-Mitu korda päevas sa oma naist peksad?
+**Näide 1:**
 
-**Selgitus:** Isegi kui vastus on rõhutatud "mitte kordagi!", on kahju juba sündinud. Kui sa kuuleid seda küsimust, siis sa tõenäolisemalt aktsepteerid võimalust, et inimene, kellelt seda küsiti, on naisepeksja, mis on sinu poolt ekslik järeldus.
+> Mitu korda päevas sa oma naist peksad?
 
-### Näide nr 2:
-Kui palju koolitulistamisi peaksime veel taluma, enne kui muudame relvaseadusi?
+**Selgitus:** Isegi kui vastus on rõhutatud „mitte kordagi!“, on kahju juba tehtud. Kui sa seda küsimust kuuled, aktsepteerid sa tõenäolisemalt võimalust, et inimene, kellelt seda küsiti, on naisepeksja, mis on sinu poolt ekslik arutlus.
 
-**Selgitus:** Eeldus on see, et relvaseaduste muutmine vähendab koolitulistamiste arvu. See võib nii olla, kuid see on väide, mis on lauses kaudselt esitatud ja peidetud keerukama küsimuse taha. Reaktiivselt, kui keegi kuuleb sellist küsimust, püüab tema mõistus otsida vastust küsimusele – mis on tegelikult tähelepanu kõrvalejuhtimine esitatud kaudse väite tagasilükkamisest. See on üsna geniaalne, kuid siiski ekslik.
+**Näide 2:**
 
-### Erand:
-See ei ole eksitus, kui küsimuses peituv info on teadaolevalt aktsepteeritud fakt.
+> Kui palju koolitulistamisi peaksime veel taluma, enne kui relvaseadusi muudame?
 
-*Näide:* **Kui kaua suudab inimene ilma veeta ellu jääda?**  
-Siin eeldatakse, et me vajame ellujäämiseks vett, mida vaevalt keegi eitaks.
+**Selgitus:** Eeldus on, et relvaseaduste muutmine vähendab koolitulistamiste arvu. See võib nii olla, kuid see on väide, mis on lauses vihjatud ja keerukama küsimuse taha peidetud. Sellist küsimust kuuldes hakkab mõistus refleksina küsimusele vastust otsima – mis tegelikult juhib tähelepanu kõrvale esitatud kaudse väite tagasilükkamiselt. See on üsna geniaalne, kuid siiski ekslik.
 
-### Nõuanne:
-Pea meeles, et eksitavad tehnikad ei nõua, et neid kasutaval isikul puuduks mõistus; just publik või vestluspartner on ohus pettuse ohvriks langeda.
+**Erand:** See ei ole eksitus, kui küsimuses vihjatud teave on teadaolevalt aktsepteeritud fakt.
+
+*Kui kaua suudab inimene ilma veeta ellu jääda?*
+
+Siin eeldatakse, et me vajame ellujäämiseks vett, ja vähesed eitaksid seda fakti.
+
+**Nipp:** Pea meeles, et eksitavad võtted ei nõua, et neid kasutaval inimesel puuduks mõistus; pettuse õnge langemise ohus on kuulajaskond või vestluskaaslane.
+
+**Viited:**
+- Menssen, S., & Sullivan, T. D. (2007). *The Agnostic Inquirer: Revelation from a Philosophical Standpoint*. Wm. B. Eerdmans Publishing.

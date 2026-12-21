@@ -1,0 +1,19 @@
+{
+  "file": "piiratud-sugavus.md",
+  "title": "Piiratud sügavus",
+  "aka": [],
+  "description": "Aluseks olevale põhjusele viitamata jätmine ja selle asemel lihtsalt kategooriasse kuulumisele viitamine. Teisisõnu lihtsalt selle väitmine, mida püüad seletada, ilma tegelikult midagi seletamata.",
+  "logical_form": "Y kohta esitatakse väide X.\n\nVäide X on tõene, sest Y kuulub kategooriasse Z.",
+  "examples": [
+    {
+      "example": "Mu koer sorib meie prügi, sest ta on koer.",
+      "explanation": "Me teame, et su koer on koer, aga mis selles koeraks olemises paneb teda prügi sorima? Viidates su koerale kui kategooria „koer“ liikmele, ei seletata midagi."
+    },
+    {
+      "example": "Mormoonid on tõesti-tõesti toredad, sest nad käivad mormoonide kirikus.",
+      "explanation": "Kui jätta kõrvale *[küsimuse eeldamine](https://www.logicallyfallacious.com/logicalfallacies/Begging-the-Question)*, siis lihtsalt väide, et mormoonid kuuluvad rühma „mormoonide kirikus käijad“, ei seleta, miks nad toredad on. Mõistlik seletus peaks sisaldama kehtivat põhjuslikku seost toreduse ja mormoonide kirikus käimise vahel."
+    }
+  ],
+  "exceptions": "Mõnikord võib piiratud sügavust kasutada lühendina, kui eeldatakse, et sügavamat seletust ei ole vaja.\n\n*Ma vajan hapnikku, sest ma olen inimene!*\n\n**Lõbus fakt:** See, et mormoonid saavad mormoonide hauataguses elus oma planeedi, on tegelikult väärarusaam, mitte mormoonide ametlik õpetus.",
+  "tips": ""
+}

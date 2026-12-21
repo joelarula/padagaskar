@@ -8,7 +8,12 @@
   "examples": [
     {
       "number": 1,
-      "example": "Cult leaders appear to have a magical level of influence over their followers. They can do no wrong, and anything they say must be true. This mindset is enforced by rewards and punishments related to loyalty. When Jim Jones claimed that hostile forces would convert captured children of the cult to fascism, no fact-checking was involved. Out of loyalty to the leader, Jones’ followers reasoned that suicide was a better alternative and “drank the Kool-Aid” (Flavor Aid). Nine hundred and nine inhabitants of Jonestown died of apparent cyanide poisoning. Three hundred and four of them were children.\n\n**Example #2: **\n\nLiberal Friend: Posts fake quote allegedly by a conservative.\nMe: Asks for a source because the quote is unbelievable.\nLiberal Friend: Refuses to seek the source because it “sounds like something [this conservative] would say.”",
+      "example": "Cult leaders appear to have a magical level of influence over their followers. They can do no wrong, and anything they say must be true. This mindset is enforced by rewards and punishments related to loyalty. When Jim Jones claimed that hostile forces would convert captured children of the cult to fascism, no fact-checking was involved. Out of loyalty to the leader, Jones’ followers reasoned that suicide was a better alternative and “drank the Kool-Aid” (Flavor Aid). Nine hundred and nine inhabitants of Jonestown died of apparent cyanide poisoning. Three hundred and four of them were children.",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "example": "Liberal Friend: Posts fake quote allegedly by a conservative.\nMe: Asks for a source because the quote is unbelievable.\nLiberal Friend: Refuses to seek the source because it “sounds like something [this conservative] would say.”",
       "explanation": "While my liberal friend did not insist the quote was true, he did refuse to investigate it further out of loyalty to his ideological position. In both politics and religion, people on social media uncritically accept or reject information based on loyalty to their ideology. These are implied arguments rather than explicit arguments. The implication is that because the information is in-line with/goes against the person’s ideology, it must be true/false. This is a form of confirmation bias that is applied to a specific argument."
     }
   ],

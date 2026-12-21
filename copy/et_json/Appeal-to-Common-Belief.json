@@ -1,0 +1,41 @@
+{
+  "file": "enamuse-arvamusele-viitamise-eksitus.md",
+  "title": "Enamuse arvamusele viitamise eksitus",
+  "aka": [
+    "aktsepteeritud uskumusele viitamine",
+    "demokraatiale viitamine",
+    "laialt levinud uskumusele viitamine",
+    "massidele viitamine",
+    "uskumusele viitamine",
+    "üldisele uskumusele viitamine",
+    "enamusele viitamine",
+    "konsensusega argumenteerimine",
+    "konsensuse eksitus",
+    "paljude autoriteet",
+    "karjaefekti eksitus",
+    "arvule viitamine",
+    "argumentum ad numerum",
+    "argumentum consensus gentium",
+    "rahvahulgale viitamine",
+    "galeriile viitamine",
+    "consensus gentium",
+    "rahvahulga poole pöördumine",
+    "sotsiaalne konformsus",
+    "kogukonna väärtus",
+    "vox populi"
+  ],
+  "description": "Kui väidet, et enamik või paljud inimesed üldiselt või teatud rühmas aktsepteerivad mingit uskumust tõesena, esitatakse selle väite tõendina. Teise inimese või paljude inimeste uskumuse aktsepteerimine, nõudmata tõendeid selle kohta, miks see inimene uskumust aktsepteerib, on laisk mõtlemine ja ohtlik viis teabe vastuvõtmiseks.",
+  "logical_form": "Paljud inimesed usuvad X-i.\n\nSeega peab X olema tõene.",
+  "examples": [
+    {
+      "example": "Kuni 16. sajandi lõpuni uskus enamik inimesi, et Maa on universumi keskpunkt. Tol ajal peeti seda piisavaks põhjuseks, et seda tõena aktsepteerida.",
+      "explanation": "*Geotsentriline mudel* põhines (piiratud) vaatlusel ja usul, kuid enamik mudeli aktsepteerijatest tegi seda tolle aja levinud ja aktsepteeritud uskumuse põhjal, mitte oma vaatluste, arvutuste ja/või arutluse põhjal. Just sellised inimesed nagu Kopernik, Galilei ja Kepler keeldusid *enamuse arvamusele viitamast* ja avastasid tõe, mis ei olnud ülejäänud inimkonnale ilmne."
+    },
+    {
+      "example": "Mark: Kas sa usud neitsilikku sündi?\n\nSue: Sa mõtled, et beebid sünnivad neitsitena?\n\nMark: Ma mõtlen sündi ilma viljastamiseta.\n\nSue: Ei.\n\nMark: Kuidas sa ei saa uskuda neitsilikku sündi? Umbes kaks miljardit inimest usub seda, kas sa ei arva, et peaksid oma seisukoha üle järele mõtlema?",
+      "explanation": "Kellelgi, kes usub neitsilikku sündi, ei ole oma uskumuse kohta empiirilisi tõendeid. See on usu peale aktsepteeritud väide, mis on teabe aktsepteerimise individuaalne ja subjektiivne vorm, ning see ei tohiks sinu uskumusi mõjutada. Ära unusta, et oli aeg, mil levinud uskumuste hulka kuulusid lame Maa, Maa-keskne universum ja deemonitest vaevatus kui enamiku haiguste põhjus."
+    }
+  ],
+  "exceptions": "Mõnikord on häid põhjusi arvata, et levinud uskumust jagavad inimesed, kellel on uskumiseks head tõendid. Näiteks kui praktiliselt kõik maateadlased aktsepteerivad, et universum on umbes 13,7 miljardit aastat vana, on tark neid uskuda, sest nad suudavad esitada objektiivseid ja empiirilisi tõendeid selle kohta, miks nad seda usuvad.",
+  "tips": "Ajalugu on näidanud, et ajaloo käiku muudavad need, kes levinud uskumustest lahti murravad. Ole juht, mitte järgija."
+}

@@ -1,0 +1,26 @@
+{
+  "file": "nork-analoogia.md",
+  "title": "Nõrk analoogia",
+  "aka": [
+    "halb analoogia",
+    "väär analoogia",
+    "vigane analoogia",
+    "küsitav analoogia",
+    "näilisel sarnasusel põhinev argument",
+    "väär metafoor"
+  ],
+  "description": "Kui argumendi tõestamiseks või ümberlükkamiseks kasutatakse analoogiat, kuid analoogia on tõhusaks olemiseks liiga erinev, st see erineb argumendist rohkem, kui sellega sarnaneb.",
+  "logical_form": "X on nagu Y.\n\nY-l on omadus P.\n\nSeega on X-il omadus P.\n\n(kuid X ei ole tegelikult kuigi Y moodi)",
+  "examples": [
+    {
+      "example": "Jeesuse sõnasõnalisse ülestõusmisse mitte uskumine sellepärast, et Piiblis on vigu ja vastuolusid, on nagu eitamine, et Titanic uppus, sest pealtnägijad ei olnud ühel meelel, kas laev murdus enne või pärast uppumist pooleks.",
+      "explanation": "See on tegelik analoogia, mida kasutas üks kristlik väitleja (selline, kes tavaliselt näib hindavat mõistust ja loogikat). Sellel analoogial on mitu probleemi, sealhulgas:\n\n* Titanic uppus hiljutises ajaloos\n\n* Me teame kindlalt, et meil olevad tunnistused on pealtnägijate omad\n\n* Meil on füüsilised tõendid uppunud Titanicu kohta"
+    },
+    {
+      "example": "Jeesuse sõnasõnalisse ülestõusmisse uskumine on nagu zombide sõnasõnalisse olemasolusse uskumine.",
+      "explanation": "See on levinud analoogia, mida kasutavad mõned kristluse vastu argumenteerivad ateistid. See on *nõrk analoogia*, sest:\n\n* Jeesuse kohta öeldi, et ta oli elus, mitte lihtsalt elav surnu\n\n* Kui eeldada Jumalat, siis oli Jumalal põhjus Jeesus (iseennast) tagasi tuua – zombide puhul sellist põhjust ei ole\n\n* Zombid söövad ajusid, Jeesus mitte (niipalju kui me teame)"
+    }
+  ],
+  "exceptions": "On oluline märkida, et analoogiad ei saa olla „vigased“ ega „õiged“ ning isegi nende nimetamine „heaks“ või „halvaks“ ei ole nii täpne kui nende nimetamine kas „nõrgaks“ või „tugevaks“. Analoogia kasutamine on omaette argument, mille tugevus on väga subjektiivne. See, mis on ühe jaoks nõrk, on teise jaoks tugev.",
+  "tips": "Analoogiad on väga kasulikud, võimsad ja veenvad viisid ideede edastamiseks. Kasuta neid – lihtsalt tee need tugevaks."
+}

@@ -1,0 +1,23 @@
+{
+  "file": "mitmetahenduslikkuse-eksitus.md",
+  "replaces": "kahtlemine.md",
+  "title": "Mitmetähenduslikkuse eksitus",
+  "aka": [
+    "ekvivokatsioon",
+    "kahepalgeline keelekasutus"
+  ],
+  "description": "Mitmetähendusliku mõiste kasutamine rohkem kui ühes tähenduses, mis muudab argumendi eksitavaks.",
+  "logical_form": "Mõistet X kasutatakse eelduses tähenduses Y.\n\nMõistet X kasutatakse järelduses tähenduses Z.",
+  "examples": [
+    {
+      "example": "Ma tahan veeta toreda väikese jõulu, kuid ma keeldun tegemast seda, mida laul soovitab, ja muutmast jõuluaega *gay*'ks. Ma ei arva, et seksuaalsel sättumusel peaks pühade nautimisega mingit pistmist olema.",
+      "explanation": "Sõna „gay“ on (laulus „Have Yourself a Merry Little Christmas“) mõeldud tähenduses „rõõmsameelne, lõbus ja muretu“, mitte homoseksuaalsuse tähenduses."
+    },
+    {
+      "example": "Preester ütles mulle, et mul peaks olema usku.\n\nMa usun, et mu pojal läheb sel aastal koolis hästi.\n\nSeega peaks preester minuga rahul olema.",
+      "explanation": "Preester kasutas sõna „usk“ religioosses tähenduses, s.t Jumalasse uskumisena ilma piisavate tõenditeta. See erineb pojasse „uskumisest“, mille puhul aastatepikkune hea varasem soorituste ajalugu annab alust sellele „usule“, mis sul pojasse võib olla."
+    }
+  ],
+  "exceptions": "Mitmetähenduslikkus toimib suurepäraselt, kui eesmärk on teadlikult nalja teha.",
+  "tips": "Kui kahtlustad mitmetähenduslikkuse eksitust, asenda sõna kõigil kasutuskordadel sama definitsiooniga ja vaata, kas tulemus on mõttekas."
+}

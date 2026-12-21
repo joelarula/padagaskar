@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Hearsay"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Hearsay"
 loogikavea_nimi: "Kuuldustele viitamise eksitus"
 ingliskeelne_nimi: "Argument from Hearsay"
 keel: "eesti"
@@ -7,45 +8,54 @@ keel: "eesti"
 
 # Kuuldustele viitamise eksitus
 
-Sündmuse või olukorra kohta tunnistuse esitamine allika kaudu, kes ise ei olnud sündmuse pealtnägija.
+(tuntud ka kui: telefonimäng, rikutud telefon, anekdootlikud tõendid, anekdootlik eksitus / Volvo eksitus [vorm])
 
-On tõestatud, et iga kord, kui infot edastatakse inimeselt inimesele, kipub sõnumi sisu muutuma. Iga väike muutus võib viia suurte moonutusteni, sarnaselt liblikaefektile kaoseteoorias. Kuuldusi peetakse väga nõrgaks tõendusmaterjaliks, eriti kui neid on võimatu kontrollida või ümber lükata.
+*Ingliskeelsed nimetused: Argument from Hearsay, the telephone game, Chinese whispers, anecdotal evidence, anecdotal fallacy/Volvo fallacy [form of]*
 
-Tuntud ka kui: *telefonimäng*, *analoogtõendid*, *anekdootlik eksitus*, *Volvo eksitus*.
+**Kirjeldus:**
+Sellise allika tunnistuse esitamine, kes ei olnud kõnealuse sündmuse pealtnägija. On veenvalt näidatud, et iga teabe edasiandmisega analoogse edastuse teel muutub sõnumi sisu tõenäoliselt. Iga väike muutus võib viia ja sageli viibki paljude olulisemate muutusteni, nagu *liblikaefekt* *kaoseteoorias*.
 
-### Loogiline vorm
+Kuulduste põhjal esitatut peetakse üldiselt väga nõrgaks tõendiks, kui seda üldse tõendiks peetakse. Eriti kui selline tõend on *[falsifitseerimatu](falsifitseerimatus.md)* (seda ei ole võimalik vääraks tõestada).
 
-Isik 1 rääkis mulle, et tema nägi (või kuulsi), et Y on tõene.
-Seega pean ma aktsepteerima, et Y on tõene.
+**Loogiline vorm:**
 
-### Näide #1
-**Lolita:** "Bill varastas firma kassast raha."
-**Byron:** "Kuidas sa seda tead?"
-**Lolita:** "Sest Diane rääkis mulle."
-**Byron:** "Kuidas tema teab?"
-**Lolita:** "Julian rääkis talle."
-**Byron:** "Kas keegi tegelikult ka nägi Billi varastamas?"
-**Lolita:** "Ma ei tea, me võiksime Morriselt küsida."
-**Byron:** "Kes Morris on?"
-**Lolita:** "See tüüp, kes rääkis Julianile."
+Isik 1 ütles mulle, et ta nägi Y-it.
 
-**Selgitus:** Lolita esitab süüdistuse, mis põhineb mitmekordselt vahendatud kuuldustel. Ükski ahelas osalenud inimene (peale potentsiaalselt Morrise) ei ole sündmust ise näinud, mis muudab väite äärmiselt ebausaldusväärseks.
+Seega pean aktsepteerima, et Y on tõene.
 
-### Näide #2
-"Pärast surma on elu olemas! Ma kuulsin oma sõbra õelt, et tema parima sõbranna nõbu tundis ühte tüüpi, kelle sõber oli koomas olnud ja näinud tunnelit ja oma vanavanemaid, kes ütlesid talle isegi lotonumbrid! See on raudselt tõsi!"
+**Näide 1:**
 
-**Selgitus:** Sellised lood on tavaliselt kas puhtad väljamõeldised või tugevad liialdused. Inimesed, kes tahavad sellistesse nähtustesse uskuda (soovmõtlemine), aktsepteerivad neid lugusid tõenditena, kuigi tegelikult on tegemist vaid kontrollimatu kuuldustega.
+> Lolita: Bill varastas ettevõtte väikekassast raha.
+>
+> Byron: Kust sa tead?
+>
+> Lolita: Sest Diane ütles mulle.
+>
+> Byron: Kust tema teab?
+>
+> Lolita: Julian ütles talle.
+>
+> Byron: Kas keegi tegelikult nägi Billi raha varastamas?
+>
+> Lolita: Ma ei tea, me võiksime Morriselt küsida.
+>
+> Byron: Kes see on?
+>
+> Lolita: See tüüp, kes Julianile ütles.
 
-### Erand
-Kui sa usaldad allikat ja tead, et ta edastab fakte täpselt ning riskid eksimuse korral on väikesed, võib kuuldusi teatud piirini usaldada.
-*Näide: Kui su parim sõber ütleb, et tema õde nägi kaubamajas suurt allahindlust, on mõistlik seda uskuda ja kohale minna, sest risk (ajakulu) on väike.*
+**Selgitus:** Lolita esitab Billi kohta julge väite, mis põhineb kuuldustel. Mitte ainult Lolita ei näinud Billi raha varastamas, vaid ka Diane ja Julian mitte, ning kes teab, kuidas on lood Morrisega.
 
-### Variatsioonid
-**Anekdootlik eksitus (Volvo eksitus):** Üksiku eraldiseisva loo või kogemuse (anekdoodi) kasutamine üldise reegli tõestamiseks, eirates statistilisi andmeid.
+**Näide 2:**
 
-### Nõuanne
-Suhtu kuuldustesse alati skeptiliselt, eriti kui tegemist on oluliste või skandaalsete väidetega. Püüa alati leida algallikas või otsesed tõendid.
+> Pärast surma on elu! Kuulsin kunagi oma sõbra õelt lugu, et tema pruutneitsi õetütar tundis üht tüüpi, kelle sõber kuulis oma laagrikasvatajalt lugu, kus mingi mees oli koomas ja nägi valgustunnelis oma vanavanemaid, ning nad ütlesid talle võidunumbrid loteriis! Ma vannun Jumala nimel, et see on tõsi!
+
+**Selgitus:** Kõrvale jättes koomapatsiendi tunnistuse kehtivuse, on sellised lood suure tõenäosusega kas puhtad väljamõeldised või mõne palju vähem huvitava loo liialdused. Nn *kinnituskalde* ja *[soovmõtlemise](soovmotlemine.md)* eksituse tõttu aktsepteerivad need, kes juba sellistesse nähtustesse usuvad, selliseid lugusid tõenäoliselt nende tõesuse tõendina, kuigi tegelikult ei ole sellised lood tõendid.
+
+**Erand:** Kui sa usaldad allikat ja usaldad, et allikas esitab fakte täpselt, võid väite vähemalt osaliselt aktsepteerida, sõltuvalt väite aktsepteerimise või tagasilükkamise tagajärgedest. Näiteks kui sinu parim sõbranna ütles sulle, et tema parim sõbranna rääkis talle kaubanduskeskuse hämmastavast ühepäevasest allahindlusest, võib 10-minutilise sõidu riskimine kaubanduskeskusesse olla allikate põhjal õigustatud.
+
+**Lõbus fakt:** Inimesed eksivad sündmuste tõlgendamisel sageli rängalt. Aja möödudes aetakse kujutlus segi tegelike sündmustega. Võid usaldada, et su parim sõbranna räägib sulle tõtt, kuid ainult niivõrd, kuivõrd ta seda oma esialgsest tõlgendusest mäletab.
+
+**Variatsioon:** *Anekdootlik eksitus* ehk *Volvo eksitus* on see, kui lastakse konkreetsel anekdootliku tõendi juhtumil anda argumendile palju rohkem kaalu, kui see peaks.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument from Hearsay." https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Hearsay
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

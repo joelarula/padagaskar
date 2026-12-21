@@ -1,43 +1,48 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Flattery"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Flattery"
 loogikavea_nimi: "Meelitamise eksitus"
 ingliskeelne_nimi: "Appeal to Flattery"
-ladinakeelne_nimi: "argumentum ad superbiam"
 keel: "eesti"
 ---
 
 # Meelitamise eksitus
 
-Olukord, kus püütakse võita toetust argumendile või panna kedagi midagi tegema, kasutades selleks meelitusi, mitte sisulisi tõendeid või loogikat.
+(tuntud ka kui: õunte poleerimine, rataste määrimine, lipitsemine, uhkusele viitamine / argumentum ad superbiam, edevusele viitamine)
 
-Meelitamine on manipuleerimisvõte, mis mängib inimliku edevuse ja tunnustusvajaduse peal. See uinutab kriitilist meelt, sest meile meeldib kuulda enda kohta positiivseid asju ning me kaldume olema leebemad nende suhtes, kes meid kiidavad.
+*Ingliskeelsed nimetused: Appeal to Flattery, apple polishing, wheel greasing, brown nosing, appeal to pride / argumentum ad superbiam, appeal to vanity*
 
-Tuntud ka kui: *edevusele rõhumine*, *uhkusele rõhumine*, *argumentum ad superbiam*.
+**Kirjeldus:**
+Kui püütakse võita argumendile toetust mitte argumendi tugevuse, vaid meelituste abil nende suhtes, kellelt soovid oma argumendi aktsepteerimist. See eksitus on sageli põhjus, miks inimesed petetakse tegema midagi, mida nad tegelikult teha ei taha.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-X on tõene / X tuleb ära teha.
-(siia lisatakse meelitus või kiitus).
-Seega on X tõene / X tuleb ära teha.
+X on tõene.
 
-### Näide #1
-"Sa peaksid täna kindlasti ise nõud ära pesema – sa oled selles lihtsalt nii osav ja teed seda palju kiiremini kui keegi teine!"
+(siia tuleb meelitus)
 
-**Selgitus:** See, et keegi on nõudepesemises osav, ei ole loogiline põhjus, miks ta peab seda ülesannet täitma. Meelitust kasutatakse siin selleks, et panna teine inimene tegema tööd, mida meelitaja ise teha ei taha.
+Seega on X tõene.
 
-### Näide #2
-**Müügimees:** "See ülikond sobib teile suurepäraselt! See toob teie silmad esile ja te näete selles välja nagu edukas ettevõtja, vähemalt kümme aastat noorem."
-**Klient:** "Tõesti? Olgu, ma ostan selle ära!"
+**Näide 1:**
 
-**Selgitus:** Kliendi välimus või see, kui palju noorem ta välja näeb, ei ole ratsionaalne tõend ülikonna kvaliteedi, hinna ja väärtuse suhte või vajalikkuse kohta. Müüja kasutab meelitust, et sõlmida tehing, rõhudes kliendi edevusele.
+> Just sina peaksid kindlasti nõud ära pesema – sa oled selles lihtsalt nii osav!
 
-### Erand
-Siiras kiitus ei ole meelitamine. Kui argument on otseselt seotud kiituse sisuga, siis ei pruugi see olla ekslik.
-*Näide: "Sa oled väga musikaalne ja sul on hea rütmitaju – sa peaksid proovima trummimängu õppida."* Siin on kiitus otseselt seotud soovituse põhjendusega.
+**Selgitus:** Sa võid olla nõudepesus suurepärane, kuid see fakt iseenesest ei ole piisav põhjus, miks just sina peaksid nõud pesema. Kas see töö vajab sinusugust nõudepesu meistrit või on see mõttetu töö, millega saab igaüks suurepäraselt hakkama?
 
-### Nõuanne
-Meelitamine võib viia sind olukordadesse, kus sa tegelikult olla ei taha. Kui keegi hakkab sind ootamatult ülevoolavalt kiitma vahetult enne mingi palve või väite esitamist, lülita sisse oma kriitiline mõtlemine ja küsi endalt: "Kas see kiitus on tegelikult seotud sellega, mida ta minult soovib?"
+**Näide 2:**
+
+> Müügimees: Te peaksite kindlasti selle auto ostma. Te näete selles nii hea välja – roolis paistate vähemalt kümme aastat noorem.
+>
+> Tamera: Ma võtan selle!
+
+**Selgitus:** Märkus, et auto tõttu paistab ostja kümme aastat noorem, on ilmne meelitus, mitte fakt. See ei kvalifitseeru sellise ostu tegemise kehtivaks põhjuseks.
+
+**Erand:** Siiras kiitus ei ole meelitus ja seda hinnatakse kõikjal. Kuid ka siiras kiitus mõistuse asemel argumendis on eksitus, välja arvatud juhul, kui argument on siira kiitusega otseselt seotud.
+
+Sa oled vapustavalt ilus tüdruk – sa peaksid olema modell.
+
+**Lõbus fakt:** Meelitusega võid kuhugi jõuda, kuid tavaliselt on see koht, kus sa olla ei taha.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Flattery." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Flattery
+- LaBossiere, M. C. (1995). Fallacies. *Journal*.
+- [[1]](#_ftnref) There are exceptions: Women you don’t know very well don’t usually appreciate praise about their breasts or buttocks -- especially in a professional situation.

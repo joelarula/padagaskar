@@ -1,0 +1,24 @@
+{
+  "file": "pohjuslik-reduktsionism.md",
+  "title": "Põhjuslik reduktsionism",
+  "aka": [
+    "keeruline põhjus",
+    "ühe põhjuse eksitus",
+    "põhjuslik liiglihtsustamine",
+    "taandamise eksitus"
+  ],
+  "description": "Ühe põhjuse või ajendi eeldamine, kuigi tegelikult oli põhjusi või ajendeid mitu.",
+  "logical_form": "X juhtus pärast Y-it.\n\nSeega põhjustas Y X-i (kuigi X oli ka A, B, C… jne tulemus).",
+  "examples": [
+    {
+      "example": "Hank: Ma sõitsin autoga teelt välja, sest see neetud orav jooksis mu auto ette.\n\nPolitseinik Sam: Kas sa ei arva, et sel oli midagi pistmist asjaoluga, et sa püüdsid oma tüdruksõbrale sõnumit saata ja juhtisid autot purjus peaga?",
+      "explanation": "Kui poleks olnud oravat, poleks Hank võib-olla oma autot romuks sõitnud. Kuid kui ta poleks purjus peaga roolis olles sõnumeid saatnud, oleks ta peaaegu kindlasti suutnud vältida oma loata otseteed läbi metsa ja puu otsa."
+    },
+    {
+      "example": "Põhjus, miks üha rohkem inimesi loobub kummitustesse uskumisest, on Bo raamatud.",
+      "explanation": "Aitäh, kuid see oleks ekslik arutlus. Kuigi minu raamatud *võisid mängida rolli* selles, et *mõned* inimesed loobusid kummitustesse uskumisest, kahtlen, et see oli ainus põhjus, ja olen üsna kindel, et üldiselt on minu raamatutel üldsusele väga väike mõju."
+    }
+  ],
+  "exceptions": "Põhjused ja ajendid võivad olla vaieldavad, nii et kui suudad piisavalt kaitsta seda, et usud, et põhjus oli ainult üks, ei ole see ekslik.",
+  "tips": "Kasuta rohkem väljendit „kaasaaitavad tegurid“ ja palju vähem väljendeid „põhjus“ või „ajend“."
+}

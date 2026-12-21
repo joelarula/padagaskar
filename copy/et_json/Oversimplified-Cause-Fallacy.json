@@ -1,0 +1,24 @@
+{
+  "file": "liigselt-lihtsustatud-pohjuse-eksitus.md",
+  "replaces": "liiga-lihtsustatud-pohjuse-vale.md",
+  "title": "Liigselt lihtsustatud põhjuse eksitus",
+  "aka": [],
+  "description": "Kui kaasaaitavat tegurit peetakse põhjuseks või kui keerukas põhjuslike tegurite kogum taandatakse ühele põhjusele. See on lihtsustatud mõtlemise vorm, mis eeldab, et miski on kas põhjus või mitte. See jätab tähelepanuta olulise asjaolu, et eriti inimkäitumise puhul on põhjused väga keerulised ja mitmemõõtmelised.",
+  "logical_form": "X on Y-le kaasaaitav tegur.\n\nX ja Y on olemas.\n\nSeega, Y kõrvaldamiseks kõrvalda X.",
+  "examples": [
+    {
+      "example": "E1. Pliimürgistus võib kaasa aidata vägivaldsele käitumisele.\n\nE2. Paljude kesklinna vaesemate linnaosade laste veres on ohtlikul tasemel pliid.\n\nJ. Seega **saab** vaesemate linnaosade vägivallakuritegevuse **lahendada** pliiprobleemi kõrvaldamisega.",
+      "explanation": "Oleme juba kindlaks teinud, et pliimürgistus *võib kaasa aidata* vägivaldsele käitumisele (pane tähele tõenäosuslikku sõnastust). See tähendab, et on mingi täpsustamata tõenäosus. Teeme põhjendamatu hüppe, kui väidame, et vägivallakuritegevuse saab *lahendada* (binaarne sõnastus) pliiprobleemi kõrvaldamisega. Ja juhuks, kui sa seda ei märganud: siin esineb ka *[küsimuse eeldamine](https://www.logicallyfallacious.com/logicalfallacies/Begging-the-Question)*, sest eeldatakse, et vägivaldne *käitumine* viib vägivaldse *kuriteoni*."
+    },
+    {
+      "example": "E1. Istuv eluviis aitab kaasa rasvumisele.\n\nE2. Inimesed on viimastel aastakümnetel muutunud istuvamaks.\n\nJ. Seega **saab** rasvumise kasvu **parandada** sellega, et inimesed liiguvad rohkem.",
+      "explanation": "Tegime hüppe sõnast „aitab kaasa“ sõnadeni „saab parandada“. Parimal juhul võime järeldada, et rasvumise probleemi saab *leevendada* sellega, et inimesed liiguvad rohkem."
+    },
+    {
+      "example": "E1. Suitsetamine on empiiriliselt tõestatult kopsuvähi põhjus.\n\nJ. Seega, kui me kaotame suitsetamise, kaotame kopsuvähi.",
+      "explanation": "Kuigi on mõistlik pidada suitsetamist kopsuvähi „põhjuseks“, mitte „kaasaaitavaks teguriks“, on ekslik eeldada, et see on **ainus** põhjus."
+    }
+  ],
+  "exceptions": "",
+  "tips": "Põhjuslikkuse kindlakstegemine on äärmiselt keeruline. Kui sa ei väida kindlaks tehtud fakti, hakka kasutama rohkem tõenäosuslikku sõnastust, näiteks „aitab kaasa“, „viib“, „on teadaolevalt vähendanud mõju“ või muud sarnast."
+}

@@ -1,0 +1,19 @@
+{
+  "file": "iseenesestmoistetavusele-viitamise-eksitus.md",
+  "title": "Iseenesestmõistetavusele viitamise eksitus",
+  "aka": [],
+  "description": "Väitmine, et miski on „iseenesestmõistetav“, kui see ei ole iseenesestmõistetav, selle asemel et väidet mõistuspäraselt põhjendada. Igapäevases tähenduses on miski „iseenesestmõistetav“, kui selle tähenduse mõistmine toob kohe kaasa teadmise, et see on tõene, näiteks 2+2=4. Iseenesestmõistetavuse mõiste on vaieldav ja filosoofid vaidlevad selle üle oma epistemoloogiliste ideede põhjal. See tähendab, et see, mis on ühe inimese jaoks „iseenesestmõistetav“, ei pruugi olla iseenesestmõistetav teise jaoks. Mõned ideed on siiski selgelt iseenesestmõistetavad ja mõned mitte.",
+  "logical_form": "Isik 1 väidab Y-it ilma tõenditeta.\n\nIsik 2 küsib tõendeid.\n\nIsik 1 väidab, et Y on iseenesestmõistetav.",
+  "examples": [
+    {
+      "example": "Richie: Lord Xylon on universumi ainus tõeline valitseja.\n\nToby: Miks sa nii arvad?\n\nRichie: See on iseenesestmõistetav.",
+      "explanation": "Inimesed ajavad sageli oma subjektiivsed tunded ja tõlgendused segi iseenesestmõistetavusega. Richie võib uskuda, et Lord Xylon on universumi ainus tõeline valitseja, kuid tema uskumust ei saa kasutada tõendite asemel."
+    },
+    {
+      "example": "Sara: Ükski inimene ei tohiks kunagi teist inimest tappa.\n\nDottie: Miks mitte?\n\nSara: See on iseenesestmõistetav.",
+      "explanation": "Eksitus peitub kaudses väites, et argument ei vaja tõendeid ega selgitust, sest see on „iseenesestmõistetav“."
+    }
+  ],
+  "exceptions": "See eksitus sõltub sellest, et väide „iseenesestmõistetavuse“ kohta ei ole iseenesestmõistetav. Mõistlikult iseenesestmõistetav väide ei oleks ekslik:\n\nRichie: Ma olen olemas.\n\nToby: Miks sa nii arvad?\n\nRichie: See on iseenesestmõistetav.",
+  "tips": "Kui sa ei suuda midagi selgitada, ei tähenda see, et tegemist on millegi iseenesestmõistetavaga; see võib olla lihtsalt sinu suutmatus midagi selgitada."
+}

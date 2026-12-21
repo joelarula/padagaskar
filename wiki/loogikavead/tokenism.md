@@ -8,33 +8,40 @@ keel: "eesti"
 
 # Tokenism
 
+*Ingliskeelne nimetus: Tokenism*
+
 **Kirjeldus:**
-Sümboolse žesti tõlgendamine tõelise asja adekvaatse asendajana.
+Sümboolse žesti tõlgendamine tegeliku asja piisava asendajana.
 
 **Loogiline vorm:**
 
-* Probleem X on olemas.*
-* Pakutakse lahendust Y.*
-* Lahendus Y ei ole probleemi X lahendamiseks piisav, kuid aktsepteeritud kui piisav.*
+Esineb probleem X.
+
+Pakutakse lahendust Y.
+
+Lahendus Y ei ole probleemi X lahendamiseks piisav, kuid seda aktsepteeritakse piisavana.
 
 **Näide 1:**
 
-> *Presidendikandidaati on süüdistatud rassistlikkuses.  Kuid ta ütles hiljuti, et talle meeldis film "Roots", nii et ma arvan, et ta ei ole rassist.*
+> Presidendikandidaati on süüdistatud rassismis. Kuid ta ütles hiljuti, et talle meeldis väga film „Juured“, nii et ilmselt ta ei ole rassist.
 
-**Selgitus:** Meeldida üks film, mis paljastab rassismi ja julgustab võrdsust, pole kaugeltki sama, mis mitte olla rassist.
+**Selgitus:** Ühe rassismi paljastava ja võrdsust edendava filmi meeldimine ei ole kaugeltki sama, mis mitte olla rassist.
 
 **Näide 2:**
 
-> *Hr. McBossi ettevõte koosneb 50 juhist, kes kõik on mehed, ja 50 sekretärist, kes kõik on naised.  Näidamaks, et ta soovib võrdseid võimalusi, on ta nõustunud palkama naisjuhi.*
+> Härra McBossi ettevõttes on 50 juhti, kes kõik on mehed, ja 50 sekretäri, kes kõik on naised. Näitamaks, et ta on täielikult võrdsete võimaluste poolt, on ta nõustunud palkama ühe naisjuhi.
 
-**Selgitus:** See "märk" žest ei kompenseeri hr McBossi ettevõtte ebaproportsionaalseid töölevõtmise tavasid.
+**Selgitus:** See „sümboolne“ žest ei korva kaugeltki härra McBossi ettevõtte ebaproportsionaalseid värbamistavasid.
 
-**Erand:** Kui märgižesti peetakse märgiks, mitte sobivaks asenduseks, ei ole see eksitus.
+**Näide 3:**
 
-*Ma tean, et mul on kaaluprobleem, ja ma üritan.  Seni olen oma tavapärase sõõrikute hommikusöögi asendanud üheainsa greibiga.*
+> 2020. aasta suvel, kui rassilised pinged olid suured, andsid paljud meediaallikad oma panuse rassismi lahendamisse, kirjutades mustanahalistele viidates suure „B“ (Black), jättes valgenahalistele viidates „w“ (white) väikeseks. Mõned allikad, kes selle loo üles võtsid, nägid selles sümboolset žesti, mis aitab neid kaitsta avalike rassismisüüdistuste eest.
 
-**Lõbus tõsiasi: **Mõned katsed rassismi lahendada on rumalad suure S-iga.
+**Erand:** Kui sümboolset žesti nähakse sümboolsena, mitte piisava asendajana, ei ole see eksitus.
+
+*Ma tean, et mul on kaaluprobleem, ja ma püüan. Seni olen asendanud oma tavapärase sõõrikutest hommikusöögi ühe greibiga.*
+
+**Lõbus fakt:** Mõned rassismi lahendamise katsed on Rumalad suure „R“-iga.
 
 **Viited:**
 - Cogan, R. (1998). *Critical Thinking: Step by Step*. University Press of America.
-

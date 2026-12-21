@@ -8,8 +8,8 @@
     "black swan fallacy [form of]",
     "toupee fallacy [form of]"
   ],
-  "description": "",
-  "logical_form": "",
+  "description": "The assumption of a conclusion or fact based primarily on lack of evidence to the contrary.  Usually best described by, “absence of evidence is not evidence of absence.”",
+  "logical_form": "X is true because you cannot prove that X is false.\n\nX is false because you cannot prove that X is true.",
   "examples": [
     {
       "number": 1,

@@ -1,0 +1,20 @@
+{
+  "file": "tahtlik-teadmatus.md",
+  "replaces": "tahtmatu-teadmatus.md",
+  "title": "Tahtlik teadmatus",
+  "aka": [],
+  "description": "Keeldumine meelt muutmast või vastuolulist teavet kaalumast, lähtudes soovist säilitada oma olemasolevad uskumused.",
+  "logical_form": "Ma usun X-i.\n\nSul on tõendid Y kohta.\n\nMa ei taha neid näha, sest ma ei taha lõpetada X-i uskumist, seega on X endiselt tõene.",
+  "examples": [
+    {
+      "example": "Ma ei taha, et miski minu ja minu uskumuste vahele tuleks; seega suhtlen ma ainult inimestega, kes jagavad minu uskumusi.",
+      "explanation": "See on selle eksituse levinud vorm – enda väljaarvamine ühiskonnast kui tervikust väiksematesse alarühmadesse, kus jagatakse samu üldisi arvamusi."
+    },
+    {
+      "example": "Carl: Treenimine põhjustab vähki.\n\nJanet: See ei ole tõsi. Mul on mägede viisi tõendeid, mida saan sulle näidata ja mis näitavad vastupidist.\n\nCarl: Hoia oma treeningupropaganda endale. Ma tean, mida ma tean. Ja nüüd, kui lubad, pean ma maratonina „Baywatchi“ vaatama.",
+      "explanation": "Carl on oma uskumuses õndsalt teadmatu, mis võimaldab tal vältida treenimise imelist valu. Võib-olla Carl kahtlustabki, et ta eksib, kuid tunneb, et ei pea oma uskumust muutma enne, kui tema eksimust on tõestatud. Seega ei anna ta Janetile võimalust tema eksimust tõestada."
+    }
+  ],
+  "exceptions": "Võib olla olukordi, kus teadmatus on tõepoolest õndsus ja parem on säilitada positiivne illusioon kui puutuda kokku karmi tõega, mida inimene ei ole psühholoogiliselt valmis vastu võtma.\n\n**Lõbus fakt:** See eksitus sarnaneb *kinnituskaldega*, kuid eksitusena kasutatakse seda argumenteerimisel.",
+  "tips": ""
+}

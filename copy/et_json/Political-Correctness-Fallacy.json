@@ -1,0 +1,29 @@
+{
+  "file": "poliitilise-korrektsuse-eksitus.md",
+  "title": "Poliitilise korrektsuse eksitus",
+  "aka": [
+    "PK-eksitus"
+  ],
+  "description": "See on viimasel ajal levinud eksitus. See on eeldus või tunnistus, et kaks või enam rühma, isikut või rühmade või isikute ideed on võrdsed, võrdse väärtusega või mõlemad tõesed, tuginedes hiljutisele poliitilise korrektsuse nähtusele, mida defineeritakse kui *mõistet, mis tähistab keelt, ideid, poliitikaid ja käitumist, mida nähakse püüdlusena minimeerida sotsiaalset ja institutsionaalset solvamist seoses elukutse, soo, rassi, kultuuri, seksuaalse sättumuse, teatud teiste religioonide, uskumuste või ideoloogiate, puude ja vanusega, ning mis, nagu mõiste väidab, teeb seda liigsel määral.*\n\nSeda võib vaadelda kui *[stereotüpiseerimise (eksituse)](https://www.logicallyfallacious.com/logicalfallacies/Stereotyping-the-fallacy)* ülekorrigeerimist.",
+  "logical_form": "Väide A on poliitiliselt ebakorrektne.\n\nSeega on väide A väär.",
+  "examples": [
+    {
+      "example": "Rassiline/kultuuriline profileerimine lennujaamades on vale. Täiskasvanud Lähis-Ida päritolu mees on terrorist sama tõenäoliselt kui neljaaastane Ameerika tüdruk.",
+      "explanation": "Kuigi paljud asjad on võimalikud, sealhulgas see, et neljaaastane Ameerika tüdruk on terrorist, töötab profileerimine tõenäosustega. Poliitilise korrektsuse sissetoomine läheb siin mõistusega vastuollu, väites, et iga inimene on terrorist sama tõenäoliselt."
+    },
+    {
+      "example": "Kuriteo toime pannud maskis isik oli umbes 6 jalga ja 2 tolli pikk ning võttis paljaste kätega maha neli meessoost turvatöötajat. Sama tõenäoliselt oli kurjategija naine.",
+      "explanation": "Kuigi on kindlasti võimalik, et kurjategija on 6 jala ja 2 tolli pikkune naissoost võitluskunstide meister, on see väga ebatõenäoline ja oleks ressursside raiskamine küsitleda võrdset arvu mehi ja naisi lihtsalt soovist mitte diskrimineerida."
+    },
+    {
+      "example": "Igaühel on õigus oma usulistele veendumustele. Nii et kui alasti tänavatel tantsimine on osa nende rituaalist, peame neile selle õiguse andma.",
+      "explanation": "Kas kõik usul põhinevad käitumisviisid on vastuvõetavad? Kas peame lubama igasugust usu väljendamist? Kuhu tõmbame piiri ja miks?"
+    },
+    {
+      "example": "Neitsite ohverdamine on osa selle hõimu kultuurist ja pärandist. Seega on see sama vastuvõetav kui meie kultuuri traditsioon süüa pesapallimängul hot-dogi.",
+      "explanation": "Siin siseneme moraali valdkonda ja valime „kultuurilise uskumuse“ kaitsmise noore tüdruku elu päästmise asemel.\n\nNeed näited – ja see eksitus – on väga vastuolulised. Nagu kõigi eksituste puhul, tuleb esitada argumente. Mina esitan argumendi, et poliitiline korrektsus võib paljudel juhtudel olla eksitus. Võid nõustuda, võid mitte nõustuda. Igal juhul ole valmis oma seisukohta kehtivate põhjustega kaitsma."
+    }
+  ],
+  "exceptions": "Vt eespool.",
+  "tips": "Oma olemuselt on „poliitiliselt korrektne“ olemine uskumus, et sotsiaalse ja institutsionaalse solvamise minimeerimine on lahke ja kaastundlik tegu. Ära aja seda segi eksitusega, kus väite tõesus määratakse selle tajutava poliitilise korrektsuse põhjal. Reaalsus ei hooli sotsiaalsest ega institutsionaalsest solvamisest."
+}

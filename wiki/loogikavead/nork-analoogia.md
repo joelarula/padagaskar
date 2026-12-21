@@ -8,48 +8,50 @@ keel: "eesti"
 
 # Nõrk analoogia
 
-(tuntud ka kui: halb analoogia, vale analoogia, vigane analoogia, küsitav analoogia, väide valest sarnasusest, vale metafoor)
+(tuntud ka kui: halb analoogia, väär analoogia, vigane analoogia, küsitav analoogia, näilisel sarnasusel põhinev argument, väär metafoor)
 
-inglise (also known as: bad analogy, false analogy, faulty analogy, questionable analogy, argument from spurious similarity, false metaphor)
+*Ingliskeelsed nimetused: Weak Analogy, bad analogy, false analogy, faulty analogy, questionable analogy, argument from spurious similarity, false metaphor*
 
 **Kirjeldus:**
-Kui argumendi tõestamiseks või ümberlükkamiseks kasutatakse analoogiat, kuid analoogia on liiga erinev, et olla tõhus, see tähendab, et see erineb argumendist rohkem kui argumendist.
+Kui argumendi tõestamiseks või ümberlükkamiseks kasutatakse analoogiat, kuid analoogia on tõhusaks olemiseks liiga erinev, st see erineb argumendist rohkem, kui sellega sarnaneb.
 
 **Loogiline vorm:**
 
-* X on nagu Y.
-* Y-l on vara P.
-* Seetõttu on X-l omadus P.
-* (aga X pole tegelikult liiga palju Y-ga sarnane)
+X on nagu Y.
+
+Y-l on omadus P.
+
+Seega on X-il omadus P.
+
+(kuid X ei ole tegelikult kuigi Y moodi)
 
 **Näide 1:**
 
-> Jeesuse sõnasõnalises ülestõusmises mitte uskumine, sest Piiblis on vigu ja vastuolusid, on nagu eitamine, et Titanic uppus, kuna pealtnägijad ei nõustunud, kas laev murdus pooleks enne või pärast uppumist.
+> Jeesuse sõnasõnalisse ülestõusmisse mitte uskumine sellepärast, et Piiblis on vigu ja vastuolusid, on nagu eitamine, et Titanic uppus, sest pealtnägijad ei olnud ühel meelel, kas laev murdus enne või pärast uppumist pooleks.
 
-**Selgitus:** See on tegelik analoogia, mida kasutab kristlik väitleja (kes tavaliselt näib hindavat mõistust ja loogikat).  Selle analoogiaga on mitmeid probleeme, sealhulgas:
+**Selgitus:** See on tegelik analoogia, mida kasutas üks kristlik väitleja (selline, kes tavaliselt näib hindavat mõistust ja loogikat). Sellel analoogial on mitu probleemi, sealhulgas:
 
-* Titanic uppus lähiajaloos
+* Titanic uppus hiljutises ajaloos
 
-* Teame kindlalt, et meie tunnistused on pealtnägijatelt
+* Me teame kindlalt, et meil olevad tunnistused on pealtnägijate omad
 
-* Meil ​​on füüsilised tõendid uppunud Titanicu kohta
+* Meil on füüsilised tõendid uppunud Titanicu kohta
 
 **Näide 2:**
 
-> Jeesuse sõnasõnalisse ülestõusmisse uskumine on sama, mis zombide otsesesse olemasolusse.
+> Jeesuse sõnasõnalisse ülestõusmisse uskumine on nagu zombide sõnasõnalisse olemasolusse uskumine.
 
-**Selgitus:** See on levinud analoogia, mida kasutavad mõned ateistid, kes vaidlevad kristluse vastu.  See on *nõrk analoogia*, sest:
+**Selgitus:** See on levinud analoogia, mida kasutavad mõned kristluse vastu argumenteerivad ateistid. See on *nõrk analoogia*, sest:
 
-* Jeesus oli väidetavalt elus, mitte ainult surnud
+* Jeesuse kohta öeldi, et ta oli elus, mitte lihtsalt elav surnu
 
-* Kui oletada Jumalat, siis oli Jumalal põhjus Jeesus (iseennast) tagasi tuua – zombide puhul sellist põhjust pole
+* Kui eeldada Jumalat, siis oli Jumalal põhjus Jeesus (iseennast) tagasi tuua – zombide puhul sellist põhjust ei ole
 
-* Zombid söövad ajusid, Jeesus mitte (meie teada)
+* Zombid söövad ajusid, Jeesus mitte (niipalju kui me teame)
 
-**Erand:** Oluline on märkida, et analoogiad ei saa olla "vigased" või "õiged" ja isegi nende nimetamine "headeks" või "halbadeks" ei ole nii täpne, kui nimetada neid "nõrgaks" või "tugevaks".  Analoogia kasutamine on omaette argument, mille tugevus on väga subjektiivne.  Mis ühele on nõrk, on teise jaoks tugev.
+**Erand:** On oluline märkida, et analoogiad ei saa olla „vigased“ ega „õiged“ ning isegi nende nimetamine „heaks“ või „halvaks“ ei ole nii täpne kui nende nimetamine kas „nõrgaks“ või „tugevaks“. Analoogia kasutamine on omaette argument, mille tugevus on väga subjektiivne. See, mis on ühe jaoks nõrk, on teise jaoks tugev.
 
-**Nipp:** Analoogiad on väga kasulikud, võimsad ja veenvad viisid ideede edastamiseks.  Kasutage neid – muutke need lihtsalt tugevaks.
+**Nipp:** Analoogiad on väga kasulikud, võimsad ja veenvad viisid ideede edastamiseks. Kasuta neid – lihtsalt tee need tugevaks.
 
 **Viited:**
 - Luckhardt, C. G., & Bechtel, W. (1994). *How to Do Things with Logic*. Psychology Press.
-

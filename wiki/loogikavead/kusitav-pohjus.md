@@ -11,39 +11,38 @@ keel: "eesti"
 
 *cum hoc ergo propter hoc*
 
-(tuntud ka kui: liblika loogika, ühise põhjuse ignoreerimine, ühise põhjuse tähelepanuta jätmine, segane korrelatsioon ja põhjuslik seos, põhjuse ja tagajärje segi ajamine, vale põhjus, kolmas põhjus, kolmanda põhjuse eksitus, kõrvutamine [vorm], põhjuslikkuse/vale suuna muutmine [vorm])
+(tuntud ka kui: liblikaloogika, ühise põhjuse eiramine, ühise põhjuse tähelepanuta jätmine, korrelatsiooni ja põhjuslikkuse segiajamine, põhjuse ja tagajärje segiajamine, vale põhjus, kolmas põhjus, kolmanda põhjuse eksitus, kõrvutamine [vorm], põhjuslikkuse ümberpööramine / vale suund [vorm])
 
-inglise (also known as: butterfly logic, ignoring a common cause, neglecting a common cause, confusing correlation and causation, confusing cause and effect, false cause, third cause, third-cause fallacy, juxtaposition [form of], reversing causality/wrong direction [form of])
+*Ingliskeelsed nimetused: Questionable Cause, butterfly logic, ignoring a common cause, neglecting a common cause, confusing correlation and causation, confusing cause and effect, false cause, third cause, third-cause fallacy, juxtaposition [form of], reversing causality/wrong direction [form of]*
 
 **Kirjeldus:**
-Järeldades, et üks asi põhjustas teise, lihtsalt sellepärast, et neid seostatakse regulaarselt.
+Järeldus, et üks asi põhjustas teise, lihtsalt sellepärast, et need esinevad regulaarselt koos.
 
 **Loogiline vorm:**
 
-* A on regulaarselt seotud B-ga; seetõttu põhjustab A B.
+A esineb regulaarselt koos B-ga; seega põhjustab A B-d.
 
 **Näide 1:**
 
-> Iga kord kui magama lähen, loojub päike.  Seetõttu paneb minu magama jäämine päikese loojuma.
+> Iga kord, kui ma magama lähen, loojub päike. Seega põhjustab minu magamaminek päikeseloojangut.
 
-**Selgitus:** Loodan, et ekslik arutluskäik on siin väga selge ega vaja selgitust.
+**Selgitus:** Loodan, et ekslik arutlus on siin väga selge ega vaja selgitust.
 
 **Näide 2:**
 
-> Paljudel homoseksuaalidel on AIDS. Seetõttu põhjustab homoseksuaalsus AIDS-i.
+> Paljudel homoseksuaalidel on AIDS. Seega põhjustab homoseksuaalsus AIDS-i.
 
-**Selgitus:** Kuigi AIDSi leidub palju suuremal protsendil homoseksuaalsest elanikkonnast kui heteroseksuaalsest elanikkonnast, ei saa me järeldada, et homoseksuaalsus on AIDSi põhjus, nagu ka seda, et heteroseksuaalsus on raseduse põhjuseks.
+**Selgitus:** Kuigi AIDS-i esineb homoseksuaalse elanikkonna seas palju suuremal protsendil kui heteroseksuaalse elanikkonna seas, ei saa me järeldada, et homoseksuaalsus on AIDS-i põhjus, nagu me ei saa järeldada ka seda, et heteroseksuaalsus on raseduse põhjus.
 
-**Erand:** Kui põhjusliku seose kohta esitatakse kindlad tõendid, ei ole see eksitus.
+**Erand:** Kui põhjuslikkuse kohta esitatakse tugevaid tõendeid, ei ole see eksitus.
 
-**Variatsioon:** *kõrvutamise eksitus* on kahe elemendi/idee kokkupanek, mis viitab põhjuslikule seosele, kuid ei kinnita kunagi, et see on olemas.
+**Variatsioon:** *Kõrvutamise eksitus* on kahe asja/idee kõrvuti asetamine, vihjates põhjuslikule seosele, kuid kunagi otseselt väitmata, et see on olemas.
 
-See on naljakas, kuidas alati, kui olete läheduses, haiseb tuba halvasti.
+Naljakas, kuidas iga kord, kui sina läheduses oled, haiseb ruumis halvasti.
 
-*Põhjuslikkuse ümberpööramine* või *vale suund *on just see, mis kõlab – see on ikkagi vale põhjus, kuid konkreetne juhtum, kus väidetakse, et midagi päikeseloojangut loojub, sest on tulemas öö.
+*Põhjuslikkuse ümberpööramine* ehk *vale suund* on täpselt see, mida nimi ütleb – see on endiselt vale põhjus, kuid konkreetne juhtum, kus keegi väidab näiteks, et päike loojub sellepärast, et öö on tulekul.
 
-**Lõbus fakt:** Põhjusliku seose kindlakstegemiseks peate näitama kolme asja: 1) et X tuli enne Y-d, 2) et vaadeldud seos X ja Y vahel ei tekkinud juhuslikult ja 3) et X ja Y seose põhjuseks pole midagi muud.
+**Lõbus fakt:** Põhjuslikkuse kindlakstegemiseks pead näitama kolme asja: 1) et X oli enne Y-it, 2) et X-i ja Y vaheline täheldatud seos ei tekkinud ainult juhuslikult ja 3) et miski muu ei seleta seost „X, siis Y“.
 
 **Viited:**
 - Johnson, R. H., & Blair, J. A. (2006). *Logical Self-defense*. IDEA.
-

@@ -1,0 +1,19 @@
+{
+  "file": "etumoloogiline-eksitus.md",
+  "title": "Etümoloogiline eksitus",
+  "aka": [],
+  "description": "Eeldus, et sõna tänapäevane tähendus peaks olema või on sarnane selle ajaloolise tähendusega. See eksitus eirab keele arengut ja keeleteaduse olemust. Tavaliselt tehakse seda eksitust siis, kui sõna ajalooline tähendus on kellelegi meelepärasem või tema argumendile soodsam. See on *[definitsioonile viitamise eksituse](lf:Appeal-to-Definition)* kitsam vorm.",
+  "logical_form": "X-i definitsioon on Y.\n\nVarem oli X-i definitsioon Z.\n\nSeega tähendab X Z-i.",
+  "examples": [
+    {
+      "example": "Elba: Ma ei suuda uskuda, et kunstikriitik nimetas mu kunstiteost sõnaga *awful* (kohutav)!\n\nRowena: Ta pidi silmas pidama sõna vana tähendust – et su kunstiteos tekitab aukartust (*awe*)!\n\nElba: Jah! Nüüd on see mõistetav!",
+      "explanation": "Ingliskeelne sõna *awful* tähendas kunagi tõesti „aukartust tekitav“, kuid seda tähendust ei kasuta enam peaaegu keegi, kui üldse. Ainult seetõttu, et see teeb Elbale meele paremaks, ei saa seda eeldada."
+    },
+    {
+      "example": "Steve: Ma arvan, et see on fantastiline, et sina ja Sylvia abiellute!\n\nChuck: Ma ei suuda uskuda, et sa arvad, nagu eksisteeriks mu abiellumine ainult mu kujutlusvõimes! Seda ju „fantastiline“ lõppude lõpuks tähendab.",
+      "explanation": "Jah, on tõsi, et „fantastilist“ kasutati kunagi kõige sagedamini tähenduses „ainult kujutlusvõimes eksisteeriv“, kuid selle sõna tavapärasel kasutusel on hoopis teine tähendus."
+    }
+  ],
+  "exceptions": "Kui küsitav allikas mõtleb välja võlts-„tänapäevase“ definitsiooni, ei muuda see kõiki teisi allikaid „ajaloolisteks“.",
+  "tips": "Ära nimeta koduperenaist sõnaga *hussy* (lits), kuigi ingliskeelne *hussy* tuleneb sõnast *housewife* (koduperenaine) ja tähistas kunagi majapidamise perenaist, mitte halva mainega naist, nagu tänapäeval. Neile see ei meeldi."
+}

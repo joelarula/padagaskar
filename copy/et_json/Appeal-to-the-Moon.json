@@ -1,0 +1,19 @@
+{
+  "file": "kuu-argument.md",
+  "title": "Kuu-argument",
+  "aka": [],
+  "description": "Argumendi „Kui me suudame saata inimese Kuule, suudame ka…“ kasutamine väite tõendina. See on *[nõrga analoogia](https://www.logicallyfallacious.com/logicalfallacies/Weak-Analogy)* spetsiifiline vorm.",
+  "logical_form": "Kui me suudame saata inimese Kuule, suudame ka X-i.",
+  "examples": [
+    {
+      "example": "Kui me suudame saata inimese Kuule, suudame ravida kõiki vähivorme.",
+      "explanation": "Inimese Kuule saatmist peetakse praktiliselt võimatuks ülesandeks, kuid kuna me tegime selle ära, on (vigane) arutlus, et me suudame siis teha mis tahes praktiliselt võimatu ülesande. Pea meeles, et pelk võimalikkus ei ole sama mis tõenäosus. Sellised argumendid ei vihja pelgale võimalikkusele, vaid tõenäosusele, tuginedes asjaolule, et meil õnnestus inimene Kuule saata."
+    },
+    {
+      "example": "Kui NASA suudab saata inimese Kuule, võid sa kindlasti täna öösel minuga magada.",
+      "explanation": "See on veelgi halvem analoogia. NASA saavutused ei sõltu meie isiklikest saavutustest."
+    }
+  ],
+  "exceptions": "Kui argument puudutab inimese uuesti Kuule saatmist, siis see toimiks.\n\nKui me suutsime 1969. aastal inimese Kuule saata, suudame seda ka täna.",
+  "tips": "Usu võimalikkusse, lihtsalt ära looda sellele, kui see ei ole tõenäoline."
+}

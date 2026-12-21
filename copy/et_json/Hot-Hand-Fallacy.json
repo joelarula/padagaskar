@@ -1,0 +1,21 @@
+{
+  "file": "kuuma-kae-eksitus.md",
+  "title": "Kuuma käe eksitus",
+  "aka": [
+    "kuuma käe fenomen"
+  ],
+  "description": "Kuuma käe eksitus on irratsionaalne uskumus, et kui võidad või kaotad mitu õnnemängu järjest, oled vastavalt kas „kuum“ või „külm“, mis tähendab, et seeria jätkub tõenäoliselt ja on seotud millegi muuga kui puhas tõenäosus. Kuna me oleme selle mõistmisel üldiselt rumalad ja selle fakti omaksvõtmisel jäärapäised, teenivad kasiinod üle kogu maailma palju raha. See on sarnane *[mänguri eksitusega](https://www.logicallyfallacious.com/logicalfallacies/Gamblers-Fallacy)*.",
+  "logical_form": "Isik 1 on võitnud tõenäosusmängu X korda järjest.\n\nSeega on isik 1 „kuum“ ja võidab tõenäoliselt ka järgmise mängu.",
+  "examples": [
+    {
+      "example": "Marta: (mängib kraps-täringumängu) Võtame raha nüüd välja. Meil läks suurepäraselt, aga lõpetame, kuni oleme plussis.\n\nCarlos: Unusta ära! Meil on kuum käsi! Vaatame, kui kaua see seeria kestab!",
+      "explanation": "Statistiliselt kaotavad Carlos ja Marta järgmise mängu tõenäolisemalt, sest a) nende „seeria“ põhineb tõenäosusel, mitte andel, ja b) kraps-mängus on tõenäosused nende vastu. Carlos peab võitude jada ekslikult seeriaks, mis pigem jätkub kui mitte."
+    },
+    {
+      "example": "On näiteid, mis põhinevad sündmustel, mis ei ole puhtalt tõenäosuslikud, näiteks korvpallis korvi viskamine. Need näited on vastuolulised, sest kuigi osa edust võib osa ajast omistada ainult tõenäosusele, ei ole kahtlust, et anne ja usk võivad tulemust mõjutada.\n\n**Lõbus fakt:** Uskumus, et oled „hoos“ (s.t esined erakordselt hästi), võib *isetäituva ennustuse* kaudu viia parema soorituseni. On olukordi, kus liiga kriitiline mõtlemine võib sooritust negatiivselt mõjutada.",
+      "explanation": ""
+    }
+  ],
+  "exceptions": "Nagu mainitud, võib soodsate andel põhinevate tegevuste seeria olla üleoleva füüsilise ja vaimse soorituse tulemus.",
+  "tips": ""
+}

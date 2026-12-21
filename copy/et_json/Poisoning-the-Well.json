@@ -1,0 +1,23 @@
+{
+  "file": "kaevu-murgitamine.md",
+  "title": "Kaevu mürgitamine",
+  "aka": [
+    "diskrediteerimine",
+    "laimutaktika",
+    "eetosele viitamine [vorm]"
+  ],
+  "description": "Ennetava *[ad hominem (solvava)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)* rünnaku tegemine vastase vastu. See tähendab kuulajate ettevalmistamist vastast puudutava ebasoodsa infoga juba algusest peale, püüdes muuta oma väide vastuvõetavamaks või vähendada vastase väite usaldusväärsust.",
+  "logical_form": "Esitatakse isiku 1 kohta ebasoodsat infot (olgu see tõene või väär).\n\nSeega on isiku 1 väide (väited) väär.",
+  "examples": [
+    {
+      "example": "Tim: Ülemus, te kuulsite minu poolt loost, miks ma arvan, et Bill tuleks vallandada, mitte mina. Nüüd olen kindel, et Bill tuleb teie juurde mingi haletsusväärse katsega oma loodud valest välja vingerdada.",
+      "explanation": "Tim *mürgitab kaevu*, valmistades ülemust ette Billi iseloomu ründamisega ja kujutades igasugust kaitset, mida Bill võiks esitada, „haletsusväärsena“. Tim kasutab siin seda ekslikku taktikat, kuid kui ülemus võtaks Timi nõuande Billi kohta omaks, teeks eksituse tema."
+    },
+    {
+      "example": "Loodan, et esitasin oma argumendi selgelt. Nüüd püüab mu vastane minu argumenti ümber lükata oma ekslike, ebajärjekindlate ja ebaloogiliste ajalooversioonidega.",
+      "explanation": "Mitte just kena eelhäälestus vastase jaoks. Kuulajana, kui lased sellel „mürgil“ mõjutada seda, kuidas sa vastase argumenti hindad, oled süüdi ekslikus arutluses."
+    }
+  ],
+  "exceptions": "Pea meeles, et kui inimene esitab argumendi seisukohalt olulisi fakte, ei ole tegemist *[ad hominem (solvava)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)* rünnakuga. Esimeses näites, kui muu „mürk“ välja jätta, ei tehtaks eksitust.\n\nTim: Ülemus, te kuulsite minu poolt loost, miks ma arvan, et Bill tuleks vallandada, mitte mina. Nüüd olen kindel, et Bill tuleb teie juurde oma poolega loost, kuid palun pidage meeles, et meil on sündmusest kaks tunnistajat, kes mõlemad kinnitavad, et just Bill ütles kliendile, et tal on inetud lapsed.\n\n**Variatsioon:** *Eetosele viitamine* hõlmab argumendi tagasilükkamist argumendi esitaja iseloomu ründamise põhjal.\n\n*Gertie: Tony ütleb, et film algab täna kell 8.*\n\n*Jane: Noh, Tony on naistevihkajast siga!*\n\n*Gertie: Hmm, siis peaksime kellaaja üle kontrollima.*\n\n**Lõbus fakt:** Et mõista, kui võimas võib olla kuulajate ettevalmistamine ebasoodsa infoga, mõtle Rosenhani eksperimendile, kus kaheksa vaimselt tervet üliõpilast ja teadlast teesklesid lühiajaliselt kuulmishallutsinatsioone, et saada psühhiaatriahaiglatesse. Pärast vastuvõtmist ütlesid nad, et neil ei ole enam hallutsinatsioone, ja käitusid normaalselt. Üks patsientidest, kes oli samuti üliõpilane, tegi eksperimendi jaoks märkmeid, mida üks haigla töötajatest tõlgendas patoloogilise „kirjutamiskäitumisena“.",
+  "tips": ""
+}

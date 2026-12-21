@@ -6,7 +6,7 @@
     "some are/some are not"
   ],
   "description": "Assuming that *implicature* means *implication*, when it logically does not.  *Implicature* is a relation between the fact that someone makes a statement and a proposition.  *Implication* is a relation between propositions, that is, the meanings of statements.",
-  "logical_form": "",
+  "logical_form": "Some S are P.\n\nTherefore, some S are not P.\n\nSome S are not P.\n\nTherefore, some S are P.",
   "examples": [
     {
       "number": 1,

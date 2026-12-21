@@ -1,43 +1,52 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Pity"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Pity"
 loogikavea_nimi: "Kaastundele rõhumise eksitus"
 ingliskeelne_nimi: "Appeal to Pity"
+ladinakeelne_nimi: "ad misericordiam"
 keel: "eesti"
 ---
 
 # Kaastundele rõhumise eksitus
 
-Katse juhtida tähelepanu järelduse tõelt kõrvale kaastunde või haletsuse kasutamise abil.
+*ad misericordiam*
 
-Selle asemel, et keskenduda faktidele või loogikale, püütakse kuulajat mõjutada emotsionaalse kaastunde kaudu, et saavutada soovitud tulemus või vabandus.
+(tuntud ka kui: sümpaatiale viitamine, ohvristaatusele viitamine [vorm])
 
-Tuntud ka kui: *ad misericordiam*, *sümpaatiale rõhumine*, *ohvrirollile rõhumine*.
+*Ingliskeelsed nimetused: Appeal to Pity, appeal to sympathy, appeal to victimhood [form of]*
 
-### Loogilised vormid
+**Kirjeldus:**
+Katse juhtida tähelepanu järelduse tõesuselt kõrvale haletsuse abil.
 
-1. Isikut 1 süüdistatakse teos Y, kuid isik 1 on haletsusväärses olukorras. Seega on isik 1 süütu.
-2. Väide X on tõene, sest isik 1 on selle saavutamiseks väga palju vaeva näinud või kannatanud.
+**Loogiline vorm:**
 
-### Näide #1
-**Tudeng:** "Ma väärin selle essee eest kõrgeimat hinnet, professor. Ma mitte ainult ei õppinud oma vanaema matuste ajal, vaid ma loobusid ka olulisest operatsioonist, et see töö õigeks ajaks valmis saaks."
+Isikut 1 süüdistatakse Y-is, kuid isik 1 on haletsusväärne.
 
-**Selgitus:** Tudeng võib väärtustada oma pühendumuse eest, kuid akadeemilisi töid hinnatakse sisu, mitte isiklike ohvrite põhjal. See, et me tunneme talle kaasa, ei muuda essee kvaliteeti. Kui õppejõud muudaks hinnet haletsuse tõttu, langeks ta loogikavea ohvriks.
+Seega on isik 1 süütu.
 
-### Näide #2
-**Naaber:** "Sinu koer jooksis just meie majja ja puistas kogu köögi laiali!"
-**Omanik:** "Ta ei teeks seda kunagi, vaata kui armas ta oma kutsikasilmadega on!"
+X on tõene, sest isik 1 nägi X-i tõeseks tegemise nimel tõesti palju vaeva.
 
-**Selgitus:** Haletsusväärne või "armas" välimus ei muuda fakti, et tegu pandi toime. Emotsionaalne seisund ei ole tõend süütuse kohta.
+**Näide 1:**
 
-### Erand
-Kui on kokku lepitud, et loogika ja mõistus taanduvad antud hetkel emotsioonide ees ning ei esitata objektiivset tõeväidet, vaid avaldatakse arvamust (nt "Ärme karista teda seekord, tal on olnud raske päev"), siis võib see loogikaveast pääseda, kuna ei üritata tõestada fakti, vaid palutakse armu.
+> Ma väärin selle kirjatöö eest tõesti „A“-d, professor. Ma mitte ainult ei õppinud oma vanaema matuste ajal, vaid loobusin ka südamesiirdamise operatsioonist, kuigi see oli esimene sobiv doonor 3 aasta jooksul.
 
-### Variatsioonid
-**Ohvrirollile rõhumine:** Kasutatakse kaastunnet, et vihjata, nagu oleks tõde alati ohvri poolel. See on seotud *haloefektiga*, kus ohvrit nähakse nii positiivsena, et ka kõik tema väited tunduvad automaatselt tõesed ja puutumatud, ilma et neid peaks tõenditega kontrollima.
+**Selgitus:** Tudeng väärib „A“-d pingutuse ja pühendumuse eest, kuid kahjuks kirjatöid nii ei hinnata. Tõsiasi, et peaksime teda haletsema, ei ole kirjutatud töö kvaliteediga kuidagi seotud ja kui me muudaksime hinnet nutulugude tõttu, oleksime langenud *kaastundele rõhumise* ohvriks.
 
-### Nõuanne
-Väldi argumentatsioonis kaastundele rõhumist. See on tavaliselt selge märk sellest, et sul napib sisulisi tõendeid oma seisukoha toetuseks.
+**Näide 2:**
+
+> Ginger: Sinu koer jooksis just meie majja ja rüüstas meie köögi!
+>
+> Mary: Ta ei teeks seda kunagi, vaata, kui armas ta on oma kutsikasilmadega!
+
+**Selgitus:** Haletsusväärsus ei vabasta kedagi tema kuritegudest, isegi kui ta on naeruväärselt armas kutsikas.
+
+**Erand:** Nagu iga argumendi puhul, kui on kokku lepitud, et loogika ja mõistus peaksid jääma emotsioonide varju ning objektiivset tõesusväidet ei esitata, vaid avaldatakse arvamust millegi kohta, mida tuleks või ei tuleks teha, võib see eksitusest pääseda.
+
+Ärme laksa Spotti naabri köögi rüüstamise eest – ta on lihtsalt liiga neetult armas!
+
+**Variatsioon:** *Ohvristaatusele viitamine* kasutab haletsuse vormi, et kas tuvastada ohvri süütus või vihjata, et tõde on ohvri poolel. See on *halo-efekti* rakendus, mille puhul ohvreid kiputakse nägema positiivselt, seetõttu nähakse ka seda, mis on ohvriga seotud (nt tema süütust või tema väiteid), positiivsena (põhjendamatult ja ilma tõenditeta).
+
+**Nipp:** Väldi argumenteerimisel haletsust. See on selge märk, et sinu argumendi tõendid on nõrgad.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Pity." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Pity
+- Walton, D. (2006). *Fundamentals of Critical Argumentation*. Cambridge University Press.

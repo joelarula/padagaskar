@@ -1,0 +1,25 @@
+{
+  "file": "reifikatsioon.md",
+  "title": "Reifikatsioon",
+  "aka": [
+    "abstraktsioon",
+    "konkretism",
+    "väärkonkreetsuse eksitus",
+    "hüpostaseerimine",
+    "pateetiline eksitus [vorm]"
+  ],
+  "description": "Kui abstraktsiooni (abstraktset uskumust või hüpoteetilist konstrukti) käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem – kui ideed käsitletakse nii, nagu oleks sel reaalne olemasolu.",
+  "logical_form": "Abstraktsiooni X käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem.\n\nKuna abstraktsiooni nähakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem, on järeldus tõene.",
+  "examples": [
+    {
+      "example": "Dr Simmons: Ma töötan selle kallal, kuidas pikendada inimese eluiga umbes 200 aastani.\n\nMisty: Sa kuulutad sõja Emakesele Loodusele ja Emake Loodus võidab alati!",
+      "explanation": "Siin kujutatakse „Emakest Loodust“ iseseisva olendina, kes on võimeline inimkonnaga sõdima. Kui see nii oleks, tunduks Emakese Loodusega jamamine mõttetu. Tegelikkuses oleme me osa loodusest ning saame loodust muuta ja oleme seda alati teinud – mõnikord halvemuse, kuid sageli paremuse poole."
+    },
+    {
+      "example": "Kui oled sellele avatud, leiab armastus sinu üles.",
+      "explanation": "Armastus on abstraktsioon, mitte väike paks lendav vibu ja nooltega beebi, kes ohvreid otsib. Sellised armsad ütlused võivad olla halb nõuanne inimestele, kes muidu teeksid jõupingutusi romantilise partneri leidmiseks, kuid otsustavad seda mitte teha, uskudes, et see „armastuse olend“ on hõivatud nende ideaalse kaaslase otsimisega."
+    }
+  ],
+  "exceptions": "Enamikul juhtudel, isegi ülaltoodud näidetes, kasutatakse neid retoorilise võttena. Kui reifikatsioon on teadlik ja kahjutu ega ole kasutusel väite või järelduse toetava tõendina, ei ole see ekslik.\n\n*On aeg oma tulevikul munadest kinni haarata.*\n\nTulevik on abstraktsioon. Tal ei ole munandeid. Kui oleks, ei tahaks sa neist ilmselt kinni haarata, sest su tulevik võiks sind seksuaalse väärkäitumise eest kohtusse kaevata.\n\n**Variatsioon:** *Pateetiline eksitus* on elutute objektide käsitlemine nii, nagu oleks neil inimlikud tunded, mõtted või aistingud. Mõtle sellele, kuidas sa oma arvutit sõimad, kui see ei anna oodatud tulemusi.\n\n**Lõbus fakt:** *Reifikatsioon* sarnaneb *[antropomorfismiga](https://www.logicallyfallacious.com/logicalfallacies/Anthropomorphism)*, välja arvatud see, et *reifikatsioon* ei pea olema seotud inimlike omadustega.",
+  "tips": ""
+}

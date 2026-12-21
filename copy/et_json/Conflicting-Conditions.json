@@ -1,0 +1,22 @@
+{
+  "file": "vastandlikud-tingimused.md",
+  "title": "Vastandlikud tingimused",
+  "aka": [
+    "enesevastuolu",
+    "ennast ümberlükkav idee"
+  ],
+  "description": "Kui argument on iseendaga vastuolus ega saa kuidagi tõene olla.",
+  "logical_form": "*Esitatakse väide X, mis on võimatu, nagu näitab väide X tervikuna või osaliselt.*",
+  "examples": [
+    {
+      "example": "Ainus kindel asi on ebakindlus.",
+      "explanation": "Ebakindlus ise ei saa definitsiooni järgi olla kindel. See on enesevastuolu."
+    },
+    {
+      "example": "Mind ei huvita, mida sa usud, kuni su uskumused teisi ei kahjusta.",
+      "explanation": "See on vastuolu. Esmapilgul näib „kuni“ olevat tingimus väitele „Mind ei huvita, mida sa usud“, kuid see pole nii; väide *peab* olema kõigil juhtudel väär. *Argumenteerija peab alati hoolima sellest, kas inimene usub midagi, mis teisi kahjustab, või mitte.*"
+    }
+  ],
+  "exceptions": "Kui enesevastuolulist lauset ei esitata argumendina, vaid pigem iroonilise väitena, võib-olla eesmärgiga edasi anda mingit sügavamat tõde või tähendust, mida ei pea tingimata sõna-sõnalt võtma, siis seda eksitust ei tehta.\n\n**Lõbus fakt:** See lause on väär.",
+  "tips": ""
+}

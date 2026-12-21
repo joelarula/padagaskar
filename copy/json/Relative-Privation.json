@@ -7,7 +7,7 @@
     "it could be better"
   ],
   "description": "Trying to make a scenario appear better or worse by comparing it to the best or worst case scenario.",
-  "logical_form": "",
+  "logical_form": "Scenario S is presented.\n\nScenario B is presented as a best-case.\n\nTherefore, Scenario S is not that good.\n\nScenario S is presented.\n\nScenario B is presented as a worst-case.\n\nTherefore, Scenario S is very good.",
   "examples": [
     {
       "number": 1,

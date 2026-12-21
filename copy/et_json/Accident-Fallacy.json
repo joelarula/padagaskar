@@ -1,0 +1,27 @@
+{
+  "file": "erandipimedus.md",
+  "title": "Erandipimedus",
+  "aka": [
+    "erandi hävitamine",
+    "dicto secundum quid ad dictum simpliciter",
+    "dicto simpliciter",
+    "vastupidine juhuslikkus",
+    "pöördjuhuslikkus",
+    "üldreegli eksitus",
+    "pühkiv üldistus"
+  ],
+  "description": "Kui püütakse rakendada üldreeglit kõigile olukordadele, kuigi reeglil on selgelt erandeid. Lihtsustatud reeglid või seadused võtavad õigustatud erandeid harva arvesse ja nende erandite eiramine tähendab mõistusest möödaminekut, et säilitada täiusliku seaduse illusioon. Inimestele meeldib lihtsus ja sageli eelistavad nad hoida lihtsust ratsionaalsuse arvelt.",
+  "logical_form": "X on levinud ja aktsepteeritud reegel.\n\nSeega ei ole X-il erandeid.",
+  "examples": [
+    {
+      "example": "Ma usun, et kunagi ei tohiks teisele inimesele tahtlikult haiget teha, sellepärast ei saa minust kunagi kirurgi.",
+      "explanation": "Kirurgia liigitamine kellelegi „haiget tegemise“ alla tähendab kirurgiaga kaasnevate ilmsete hüvede eiramist. Sellised äärmuslikud vaated tuginevad harva mõistusele."
+    },
+    {
+      "example": "Piibel ütleb selgelt: „Sa ei tohi tunnistada valet tunnistust.“ Seega, kristlasena, mine parem ust avama ja ütle meie püssiga purjus naabrile, et tema naine, keda ta tappa tahab, peidab end meie keldris. Vastasel juhul trotsid sa Jumalat ennast!",
+      "explanation": "Eeldada, et mis tahes seadus, isegi jumalik, kehtib iga inimese kohta igal ajal ja igas olukorras, isegi kui seda pole otsesõnu öeldud, on eeldus, mis ei põhine tõenditel, ja ekslik arutlus."
+    }
+  ],
+  "exceptions": "Üldreegli väljaütlemist ei peeta eksituseks, kui on võimalik esitada hea argument, et kõnealune tegu rikub reeglit.\n\nPiibel ütleb: „Sa ei tohi mõrvata“, seega, kristlasena, pane parem see mootorsaag maha ja seo see väike laps lahti.",
+  "tips": "Sul on õigus seada kahtluse alla seadusi, millest sa aru ei saa või millega sa ei nõustu."
+}

@@ -1,0 +1,21 @@
+{
+  "file": "eksistentsiaalne-eksitus.md",
+  "title": "Eksistentsiaalne eksitus",
+  "aka": [
+    "eksistentsiaalne instantsieerimine"
+  ],
+  "description": "Formaalne loogikaviga, mis tehakse siis, kui kategooriline süllogism jõuab kahest üldisest eeldusest („kõik“) osalise („mõned“) järelduseni.\n\nKehtivas kategoorilises süllogismis, mille mõlemad eeldused on üldised, *peab* ka järeldus olema üldine.\n\nSelle eksituse põhjus saab selgeks, kui kasutada klasse, millel pole ühtegi liiget, ja järeldus väidab, et sellel klassil on liikmeid – mis on vale.",
+  "logical_form": "Kõik X on Y.\n\nKõik Z on X.\n\nSeega mõned Z on Y.",
+  "examples": [
+    {
+      "example": "Kõigil lapsehoidjatel on vistrikud.\n\nKõik lapsehoidjate klubi liikmed on lapsehoidjad.\n\nSeega on mõnel lapsehoidjate klubi liikmel vistrikud.",
+      "explanation": ""
+    },
+    {
+      "example": "Kõik metsaolendid elavad metsas.\n\nKõik leprechaunid on metsaolendid.\n\nSeega elavad mõned leprechaunid metsas.",
+      "explanation": "Mõlemas näites tehakse eksitus, sest meil on kaks üldist eeldust ja osaline järeldus – kuid näite 1 järeldus tundub ju mõistlik? **See, et järeldus *võib* olla tõene, ei tähenda, et selle saamiseks kasutatud loogika oli kehtiv.** Just nii panevad SAT- ja GRE-testid meid ära ning tehniliselt on ülaltoodud näites vistrikud *kõigil* lapsehoidjate klubi liikmetel, mitte ainult *mõnel*.\n\nVaata nüüd teist näidet. Vorm on sama, kuid kui kasutame klasse, millel (enamiku inimeste jaoks ilmselgelt) ei ole liikmeid (leprechaunid), näeme, et tulemuseks on väär järeldus."
+    }
+  ],
+  "exceptions": "Sellel formaalsel eksitusel *on* tegelikult erand: kui kasutame rangelt aristotelliku loogikat, on see lubatud, sest Aristoteles ei näinud ilmselt probleemi eelduses, et klassidel on liikmeid, isegi kui meile seda otseselt ei öelda.",
+  "tips": "Väite esitamisel ole selle ulatuse suhtes võimalikult täpne. Ära ütle lihtsalt „mehed on närakad“, ütle „mõned mehed on närakad“ või veel parem „12,62% meestest on närakad“."
+}

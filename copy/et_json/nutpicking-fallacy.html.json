@@ -1,0 +1,13 @@
+{
+  "file": "hullude-valjanoppimise-eksitus.md",
+  "replaces": "pahklivale-eksitus.md",
+  "title": "Hullude väljanoppimise eksitus",
+  "aka": [
+    "pähklinoppimine"
+  ],
+  "description": "Kui keegi esitab rühma ebatüüpilist või nõrka liiget nii, nagu oleks ta rühma tüüpiline või tugev esindaja.",
+  "logical_form": "Isikut X esitatakse rühma Y tüüpilise või tugeva esindajana.\n\nIsik X on tegelikult rühma Y ebatüüpiline või nõrk liige.\n\nSeega peetakse isikut X rühma Y tüüpiliseks või tugevaks esindajaks.",
+  "examples": [],
+  "exceptions": "Nagu Stephen Woodford viidatud videos märgib, levivad „hullud“ mõnikord rühmas nii laialt, et „hull“ on rühmale tüüpiline. Näiteks lamemaalased. Ütlen seda vabandamata.\n\n**Variatsioon:** Selle eksituse variatsioon on *[ülepaisutatud nördimus](https://www.logicallyfallacious.com/logicalfallacies/Overextended-Outrage)*. Sisuliselt on see hullude väljanoppimine eesmärgiga väljendada või õhutada nördimust terve rühma vastu.\n\n**Lõbus fakt:** Olen kuulnud, kuidas mõned inimesed nimetavad *[kirsinoppimise](https://www.logicallyfallacious.com/logicalfallacies/Cherry-Picking)* eksitust *hullude väljanoppimise* eksituseks. Vaata *kirsinoppimise* eksitus üle ja näed, et nende vahel on märkimisväärseid erinevusi.",
+  "tips": ""
+}

@@ -1,0 +1,22 @@
+{
+  "file": "kvantorite-nihutamise-eksitus.md",
+  "replaces": "quantifier-shift-fallacy.md",
+  "title": "Kvantorite nihutamise eksitus",
+  "aka": [
+    "lubamatu kvantorite nihe"
+  ],
+  "description": "Eksitus, mis seisneb kahe kvantori järjekorra ümberpööramises.",
+  "logical_form": "Igal X-il on temaga seotud Y.\n\nSeega on olemas mingi Y, mis on seotud iga X-iga.",
+  "examples": [
+    {
+      "example": "Igaühel on ema.\n\nSeega on kusagil üks naine, kes on meie kõigi ema.",
+      "explanation": "Kuigi on tõsi, et igaühel on (või oli) ema, ei ole mõiste „ema“ ainsuslik mõiste, mis on kõigile ühine – eeldatakse, et see on kategooria, kuhu kuulub palju emasid. Järeldus väidab tähenduse vastupidist – et tegelikult on ainult üks ema, kes on kõigile ühine. Selline arutlusvorm on kehtetu ja seega ekslik."
+    },
+    {
+      "example": "Igaühel on aju.\n\nSeega on üks aju, mida me kõik jagame.",
+      "explanation": "Igaühel on *oma* aju, mitte üks, mida me kõik jagame. Kuigi olen kohanud paljusid inimesi, kellel ei näi oma aju olevat. Selline arutlusvorm on kehtetu ja seega ekslik."
+    }
+  ],
+  "exceptions": "",
+  "tips": "Pea meeles, et kvantor on väljend (nt kõik, mõned), mis näitab selle termini ulatust, mille juurde see kuulub."
+}

@@ -6,7 +6,7 @@
     "appeal to the common man"
   ],
   "description": "In place of evidence, attempting to establish a connection to the audience based on being a “regular person” just like each of them.  Then suggesting that your proposition is something that all common folk believe or should accept.",
-  "logical_form": "",
+  "logical_form": "X is just common folk wisdom.\n\nTherefore, you should accept X.\n\nPerson 1 is a common man who proposes Y.\n\nYou are also a common man.\n\nTherefore, you should accept Y.",
   "examples": [
     {
       "number": 1,

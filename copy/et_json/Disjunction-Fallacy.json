@@ -1,0 +1,19 @@
+{
+  "file": "disjunktsiooni-eksitus.md",
+  "title": "Disjunktsiooni eksitus",
+  "aka": [],
+  "description": "Sarnaselt *[konjunktsiooni eksitusele](lf:Conjunction-Fallacy)* tekib *disjunktsiooni eksitus* siis, kui keegi hindab disjunktiivset väidet (see *või* teine) vähem tõenäoliseks kui vähemalt üht selle koostisosa.",
+  "logical_form": "Disjunktsioon X või Y (mõlemad koos) on vähem tõenäoline kui selle koostisosa Y.",
+  "examples": [
+    {
+      "example": "Hr Pius käib igal pühapäeval kirikus. Suurema osa oma religiooniteadmistest saab ta kirikust ja Piiblit ta eriti ei loe. Hr Piusel on kodus Püha Maarja kujuke. Eelmisel aastal Rooma sõites külastas ta Vatikani. Selle info põhjal on tõenäolisem, et hr Pius on katoliiklane, kui et ta on katoliiklane või moslem.",
+      "explanation": "See on vale. Kuigi selle info põhjal on väga tõenäoline, et hr Pius on katoliiklane, on tõenäolisem, et ta on katoliiklane või moslem."
+    },
+    {
+      "example": "Bill on 6 jalga ja 11 tolli pikk, sale, kuid lihaseline. Me teame, et ta on kas profikorvpallur või džokei. Järeldame, et on tõenäolisem, et ta on profikorvpallur, kui et ta on profikorvpallur või džokei.",
+      "explanation": "See on vale. Kuigi on väga tõenäoline, et Bill mängib korvpalli – ta ilmselt litsuks hobuse lömaks –, on statistiliselt tõenäolisem, et ta on kas profikorvpallur või džokei, sest see variant hõlmab ka võimalust, et ta on lihtsalt profikorvpallur. Ära lase terve mõistusena näival asjal end petta."
+    }
+  ],
+  "exceptions": "Erandeid ei ole, sest see tuleneb tõenäosusteooria alustest.",
+  "tips": "Mine tagasi ja loe *[konjunktsiooni eksituse](lf:Conjunction-Fallacy)* kirjeldus uuesti läbi ning veendu, et tead nende erinevust."
+}

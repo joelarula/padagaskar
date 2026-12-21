@@ -10,31 +10,30 @@ keel: "eesti"
 
 (tuntud ka kui: halvima stsenaariumi eksitus)
 
-inglise (also known as: worst case scenario fallacy)
+*Ingliskeelsed nimetused: Just In Case Fallacy, worst case scenario fallacy*
 
 **Kirjeldus:**
-Argumendi esitamine halvima stsenaariumi, mitte kõige tõenäolisema stsenaariumi põhjal, lastes hirmul mõistusest võitu saada.
+Argumendi rajamine halvimale, mitte kõige tõenäolisemale stsenaariumile, lastes hirmul mõistuse üle võimust võtta.
 
 **Loogiline vorm:**
 
-* Hea mõte oleks nõue X aktsepteerida, kuna see on sündmuse Y puhul võimalik.
+Oleks hea mõte võtta omaks väide X, kuna sündmus Y on võimalik.
 
 **Näide 1:**
 
-> Maury, sa peaksid malet mängides tõesti kiivrit kandma.  Võite kergesti erutuda, toolilt maha kukkuda ja pea lahti murda.
+> Maury, sa peaksid tõesti male mängides kiivrit kandma. Sa võid kergesti elevile minna, toolilt maha kukkuda ja pea lõhki lüüa.
 
-**Selgitus:** Igal teie tehtud otsusel on nii kulud kui ka kasu.  Ekslikud argumendid, nagu ülaltoodud, püüavad panna teid otsuseid langetama pigem hirmust kui mõistusest lähtudes, suurendades seega kiivri mittekandmise *tajutavaid* kulusid.  Muidugi on malet mängides kiivri kandmise hind ajaloolise mõõtmega kaaslaste naeruvääristamine.
+**Selgitus:** Igal otsusel, mille teed, on nii kulud kui ka tulud. Ekslikud argumendid, nagu ülaltoodu, püüavad panna sind otsustama hirmu, mitte mõistuse põhjal, suurendades seeläbi kiivri kandmata jätmise *tajutavat* kulu. Muidugi on male mängides kiivri kandmise kulu ajaloolise ulatusega pilkamine kaaslaste poolt.
 
 **Näide 2:**
 
-> Kui põrgu on tõeline, siis oleks mõistlik aktsepteerida kristlust tõena.
+> Kui põrgu on olemas, oleks sul tark võtta kristlus tõena omaks.
 
-**Selgitus:** Katse on panna teid tegema otsuseid pigem hirmust kui mõistusest lähtudes, suurendades sellega kristluse tõena mitte aktsepteerimise *tajutavaid* kulusid.  On palju kristlasi, kes lükkavad tagasi idee põrgust ja igavesest piinast täiuslikult armastava Jumala poolt.  Lisaks on üle miljardi inimese, kes liituvad religiooniga, mis usub, et peale Allahi kellegi kummardamine ostab teile üheotsapileti põrgu tulisesse auku.  Läbi mõistuse saate neid valikuid hinnata ja teha otsuse mõistuse, mitte hirmu põhjal.
+**Selgitus:** Eesmärk on panna sind otsustama hirmu, mitte mõistuse põhjal, suurendades seeläbi kristluse tõena omaks võtmata jätmise *tajutavat* kulu. On palju kristlasi, kes lükkavad tagasi põrgu ja täiesti armastava Jumala poolt igavese piinamise idee. Lisaks on üle miljardi inimese, kes järgivad religiooni, mille kohaselt toob kellegi muu kui Allahi kummardamine sulle ühe otsa pileti põrgu tulistesse aukudesse. Mõistuse abil saad neid valikuid hinnata ja teha otsuse mõistuse, mitte hirmu põhjal.
 
-**Erand:** Kui jõuate mõistlikule järeldusele, et halvimaks stsenaariumiks valmistumine on majanduslikult kõige mõistlikum (nagu kulude ja tulude puhul – mitte tingimata rahaline), siis ekslikkust ei tehta.
+**Erand:** Kui jõuad mõistliku järelduseni, et halvimaks stsenaariumiks valmistumine on majanduslikult kõige mõistlikum tegevusviis (kulude ja tulude mõttes – mitte tingimata rahaliselt), siis eksitust ei tehta.
 
-**Nipp:** Kindlustuse või garantii ostmine ei ole alati hea mõte – riski maandamisega kaasnevad kulud, mis sageli ei ole ilmsed.
+**Nipp:** Kindlustuse või garantii ostmine ei ole alati hea mõte – riskide maandamisega kaasnevad kulud, mis ei ole sageli ilmsed.
 
 **Viited:**
 - This a logical fallacy frequently used on the Internet. No academic sources could be found.
-

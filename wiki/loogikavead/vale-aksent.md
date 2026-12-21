@@ -1,53 +1,42 @@
 ---
 allikad:
   - "https://www.logicallyfallacious.com/logicalfallacies/Accent-Fallacy"
-loogikavea_nimi: "Vale aksent"
+loogikavea_nimi: "Vale aktsent"
 ingliskeelne_nimi: "Accent Fallacy"
 ladinakeelne_nimi: "accentus"
 keel: "eesti"
 ---
 
-# Vale aksent (Accent Fallacy)
+# Vale aktsent
 
 *accentus*
 
-(tuntud ka kui: rõhuasetuse viga, prosoodiaviga, eksitav aktsent)
+(tuntud ka kui: rõhuasetuse eksitus, aktsendi eksitus, prosoodia eksitus, eksitav aktsent)
 
-inglise (also known as: emphasis fallacy, fallacy of accent, fallacy of prosody, misleading accent)
+*Ingliskeelsed nimetused: Accent Fallacy, emphasis fallacy, fallacy of accent, fallacy of prosody, misleading accent*
 
 **Kirjeldus:**
-Aksendi viga tekib siis, kui sõna, lause või kogu idee tähendust tõlgendatakse erinevalt seeläbi, et muudetakse rõhuasetuse asukohta.
+Kui sõna, lause või terve idee tähendust tõlgendatakse erinevalt, muutes kohta, kuhu rõhk langeb.
 
 **Loogiline vorm:**
 
-* Väide esitatakse rõhuga sõnal X, andes väitele tähenduse Y.
-* Väidet tõlgendatakse rõhuga sõnal A, andes väitele tähenduse B.
+*Väide esitatakse rõhuga sõnal X, mis annab väitele tähenduse Y.*
+
+*Väidet tõlgendatakse rõhuga sõnal A, mis annab väitele tähenduse B.*
 
 **Näide 1:**
 
-> Filmis *"My Cousin Vinny"* kuulatakse Ralph Macchio tegelaskuju Billi üle mõrvakahtluse tõttu. Kui politseinik küsib temalt: "Mis hetkel sa ametnikku tulistasid?", vastab Bill šokis: "***Mina*** tulistasin ametnikku? ***Mina*** tulistasin ametnikku?" Hiljem loeb politseinik kohtus Billi lauset ette puhtsüdamliku ülestunnistusena: "...ja ta ütles: 'Mina tulistasin ametnikku. Mina tulistasin ametnikku.'"
+> Filmis *„Minu nõbu Vinny“* (*My Cousin Vinny*) kuulatakse Ralph Macchio tegelast Billi üle mõrvakahtluse tõttu. Kui politseinik temalt küsib: „Mis hetkel sa müüjat tulistasid?“, vastab Bill šokeeritult: „***Mina*** tulistasin müüjat? ***Mina*** tulistasin müüjat?“ Hiljem filmis loeb politseinik kohtus Billi ütlust ette kui ülestunnistust: „...ja ta ütles: „Mina tulistasin müüjat. Mina tulistasin müüjat.““
 
-**Selgitus:** Filmis näib politseinik siiralt mõistvat Billi retoorilist ja šokeeritud küsimust ülestunnistusena. Tegemist ei pruukinud olla politseiniku pahatahtlik taktika, vaid kriitilise mõtlemise viga, mille põhjustas tugev kinnituskalduvus (*confirmation bias*). Kuna ametnik oli veendunud Billi süüs, ei suutnud ta tajuda küsimuse vokaalset nüanssi ja rõhuasetust.
+**Selgitus:** Filmis näis, et politseinik mõistiski Billi küsimust ülestunnistusena. Seega ei paistnud see olevat politseiniku eksitav taktika, vaid pigem kriitilise mõtlemise läbikukkumine, ehk tugeva kinnituskalde tõttu (ametnik oli väga kindel, et Bill on süüdi, ega märganud seetõttu küsimuse nüanssi).
 
 **Näide 2:**
 
-> Broadway muusikalis *"The Book of Mormon"* on laulunumber, kus üks tegelane selgitab, kuidas "halbu mõtteid" maha matta lihtsalt neid "välja lülitades" (nagu tulede lülitit). Selgitav tegelane õpetab peategelasele, kuidas geimõtteid alla suruda, samal ajal kui peategelase "halvad mõtted" ei puuduta üldse homoseksuaalsust. Pärast juhiseid püüab peategelane seda selgitada, kinnitades: "***Minul*** ei ole geimõtteid," mille peale teised tegelased rõõmustavad: "Hurraa! See toimis!"
+> Naljakas Broadway muusikalis *„Mormoni raamat“* (*The Book of Mormon*) on laulunumber, kus üks tegelane selgitab, kuidas „halbu mõtteid“ maha matta, lihtsalt need „välja lülitades“ (nagu valguslülitiga). Selgitav tegelane (hiilgavas laulus) seletab peategelasele konkreetselt, kuidas geimõtteid alla suruda, kuigi peategelase „halvad mõtted“ ei ole geiks olemisega kuidagi seotud. Pärast juhiseid püüab peategelane seda selgeks teha, kinnitades: „***Minul*** ei ole geimõtteid,“ mille peale teised tegelased vastavad: „Hurraa! See töötas!“
 
-**Selgitus:** Rõhku sõnal "Minul" eiratakse ja seda tõlgendatakse ekslikult kui "Kuulge, mul *ei ole enam* geimõtteid!". Kuigi tegemist on komöödiaga, kujutab see ehedalt aksendi loogikaviga.
+**Selgitus:** Rõhku sõnal „Minul“ eirati ja see aeti segi lausega „Hei, mul *ei ole* enam geimõtteid!“ Kuigi tegu oli komöödiaga, kujutas see argumenti.
 
-**Nipp:** Meie eelarvamused võivad panna meid häälelist nüanssi ja intonatsiooni eirama. Kuula aktiivselt ja kriitiliselt ning ära tee ennatlikke järeldusi.
+**Nipp:** Meie kalded võivad panna meid häälelist nüanssi märkamata jätma. Kuula aktiivselt ja kriitiliselt ning püüa mitte teha ennatlikke järeldusi. Ja geimõtteid ei saa välja lülitada nagu valguslülitit.
 
 **Viited:**
 - Damer, T. E. (2008). *Attacking Faulty Reasoning: A Practical Guide to Fallacy-Free Arguments*. Cengage Learning.
-
----
-
-## Eestikeelsed ja täiendavad lisanäited
-
-### Lisanäide 1: "Armu anda mitte hukkata"
-See on klassikaline lauseehituslik näide sellest, kuidas kirjavahemärgi puudumine või kõnes vale rõhuasetus ja paus muudab lause tähenduse vastupidiseks:
-* **Variant A (Armuandmine):** "Armu anda, mitte hukkata." (Rõhk sõnal "armu", paus pärast seda.)
-* **Variant B (Hukkamine):** "Armu anda mitte, hukkata." (Rõhk sõnal "mitte", paus pärast seda.)
-
-### Lisanäide 2: Mitmetähenduslik rõhuasetus lauses
-* *"I never said she stole my money."* (Sõltuvalt sellest, millisele sõnale lauses rõhk asetada, tekib 7 täiesti erinevat tähendusvarjundit.)

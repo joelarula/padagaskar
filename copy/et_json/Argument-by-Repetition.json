@@ -1,0 +1,22 @@
+{
+  "file": "kordamise-eksitus.md",
+  "title": "Kordamise eksitus",
+  "aka": [
+    "näägutamisel põhinev argument",
+    "väitega tõestamine"
+  ],
+  "description": "Argumendi või eelduse ikka ja jälle kordamine paremate toetavate tõendite asemel.",
+  "logical_form": "X on tõene. X on tõene. X on tõene. X on tõene. X on tõene. X on tõene… jne.",
+  "examples": [
+    {
+      "example": "See film „Tapa, veri, sisikond“ väärib parima filmi Oscarit. On ka teisi häid filme, aga mitte sellist nagu see. Teised võivad väärida aukülalise mainimist, aga mitte Oscarit, sest „Tapa, veri, sisikond“ väärib Oscarit.",
+      "explanation": "Ei esitata ühtegi põhjust, miks *„Tapa, veri, sisikond“* Oscarit väärib, ega jagata isegi arvamust. Meil on ainult korduv väide, mis on iga kord veidi erinevalt sõnastatud."
+    },
+    {
+      "example": "Saul: Kunagi rääkisid kõik inimesed sama keelt. Siis vihastas Jumal Paabeli torni pärast ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.\n\nKevin: Ma õppisin ülikoolis lingvistikat ja võin sulle praktiliselt garanteerida, et nii see ei juhtunud. Milliseid muid tõendeid sul peale Piibli lühikese loo selle teooria toetuseks on?\n\nSaul: Me teame Jumala Sõna tõttu, et Jumal vihastas ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.\n\nKevin: Sa ütlesid seda juba. Milliseid muid tõendeid sul selle teooria toetuseks on?\n\nSaul: Piiblis on kirjas, et kõik inimesed rääkisid kunagi sama keelt. Siis vihastas Jumal Paabeli torni pärast ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.\n\nKevin: (kordamisest iiveldama hakanud, oksendab Sauli pükstele)",
+      "explanation": "Samade väidete uuesti esitamine, isegi sõnu ümber paigutades või asendades, ei ole sama mis uute väidete esitamine ega muuda väiteid kindlasti mitte tõesemaks."
+    }
+  ],
+  "exceptions": "Kui vastane püüab argumenti kõrvale juhtida, on argumendi kordamine, et rööbastele tagasi saada, tark samm.",
+  "tips": "Kordamine võib olla hea strateegia, kui sinu vestluskaaslane ei näi sinu mõtet tunnistavat. Selle asemel et end korrata, sõnasta ümber ja korda. Esita sama mõte, kuid teistmoodi."
+}

@@ -1,0 +1,21 @@
+{
+  "file": "otsad-kokku-argument.md",
+  "title": "Otsad kokku argument",
+  "aka": [
+    "õiglusele viitamine [vorm]"
+  ],
+  "description": "Tõendite aktsepteerimine soovist saavutada lõpetatus – teemaga ühele poole saada. Kuigi lõpetatuse soov on reaalne psühholoogiline nähtus, mis mõjutab inimeste heaolu, on „lõpetatuse“ kasutamine põhjusena aktsepteerida tõendeid, mida muidu ei aktsepteeritaks, ekslik. See sarnaneb *[teadmatusel põhineva argumendiga](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)*, kus inimene esitab teabe puudumise põhjal väite, sest mitteteadmine on psühholoogiliselt liiga ebamugav. *Otsad kokku argument* keskendub aga tõendite aktsepteerimisele ja seda lõpetatuse põhjusel.",
+  "logical_form": "Esitatakse tõend X ja leitakse, et see on ebapiisav (või hinnatakse seda lõpetatuse soovi tõttu tugevalt kallutatult).\n\nSoovitakse lõpetatust.\n\nSeega aktsepteeritakse tõend X.",
+  "examples": [
+    {
+      "example": "Pärast linnale tehtud terrorirünnakut olid kodanikud raevus ja tahtsid õiglust. Seega arreteerisid nad alibita moslemimehe, kes nägi kahtlane välja, ja esitasid talle kuriteos süüdistuse.",
+      "explanation": ""
+    },
+    {
+      "example": "Art: Miks teil Marciga välja ei tulnud?\n\nSteve: Selgus, et ta oli lesbi.\n\nArt: Kas sa teadsid, et tema ja Jack just abiellusid?\n\nSteve: [tema ego saab kõva hoobi]",
+      "explanation": "Ma kuulsin Suzilt, kes rääkis Tanyale, kes rääkis Jenniferile, et Marci pidas Steve'i lihtsalt tõbraks, kuid söötis talle klassikalise lahkumislause: „Asi ei ole sinus, asi on minus.“ Steve, olles see alfaisane, kes ta on, ei suutnud toime tulla psühholoogilise traumaga, et tal pole kindlat vastust, miks Marci ei tahtnud temaga olla, nii et tuginedes asjaolule, et Marci kommenteeris kord, et ühel supermodellil on „ilusad silmad“, lõpetas Steve teema, kirjutades Marci lesbiks. Steve avastas, et Marci lesbiks nimetamine oli tegelikult lihtsalt tema enda homoseksuaalsete ihade projitseerimine Marcile. Täna elab Steve õnnelikult koos oma partneri Raúli ja nende valge pärsia kassi härra Muffinsiga.\n\nKahjuks on lahendamata kuriteod võimulolijatele poliitiliselt halvad ning valearreteerimiste arvu ja osakaalu põhjal on selge, et lõpetatusele viitamisel on paljude süütute inimeste jaoks tõsised tagajärjed."
+    }
+  ],
+  "exceptions": "Mujal on väidetud, et „jääme eri meelele“ kuulub *otsad kokku argumendi* alla. See ei ole nii, sest eri meelele jäämine ei tähenda, et kumbki pool aktsepteerib teise tõendeid – tegelikult vastupidi. Inimesed võivad kokku leppida „edasi liikuda“ või „teema kõrvale panna“ paljudel loogilistel põhjustel. See sarnaneb läbirääkimiste ja kompromissiga. Kui inimesed teevad kompromissi, ei nõustu nad tavaliselt aktsepteerima tõendeid, mida nad muidu ei aktsepteeriks. Näiteks kui ateist ja teist vaidlevad Piibli Jumala olemasolu üle, ei ütleks nad: „Olgu, ma nõustun, et mingisugune loojajumal on olemas, kui sina nõustud, et see jumal ei sekku praegu universumisse.“\n\n**Variatsioon:** *Õiglusele viitamine* puudutab samuti lõpetatust, kuid „õiglast“ lõpetatust. Fookuses on õigluse mõiste, faktid ja arutlus on teisejärgulised. „Kas sa tahad elada maailmas, kus inimesed saavad panku röövida ja karistuseta pääseda? Siis, kui on aeg otsust langetada, hääleta pahapoiss Billy süüdi!“",
+  "tips": "Pea meeles, et õiglus on subjektiivne mõiste. Kui inimesed nõuavad „õiglust“, on nad sageli loonud narratiivi väga selgete kangelaste ja kurikaeltega, kuigi tõde on palju sagedamini ebaselge."
+}

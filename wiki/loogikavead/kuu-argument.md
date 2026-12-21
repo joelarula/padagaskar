@@ -1,40 +1,39 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Moon"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Moon"
 loogikavea_nimi: "Kuu-argument"
 ingliskeelne_nimi: "Appeal to the Moon"
-ladinakeelne_nimi: "argumentum ad lunam"
 keel: "eesti"
 ---
 
 # Kuu-argument
 
-See loogikaviga seisneb väites: "Kui me suutsime saata inimese Kuule, siis me peaksime suutma ka [midagi muud keerulist teha]". See on **nõrga analoogia** erivorm.
+*Ingliskeelne nimetus: Appeal to the Moon*
 
-Eksituse tuum seisneb eelduses, et ühe äärmiselt keerulise tehnoloogilise saavutuse õnnestumine tähendab, et ka mis tahes muu peaaegu võimatu ülesanne on tehtav või tõenäoline, eirates asjaolu, et erinevatel probleemidel on täiesti erinevad põhjused, ressursid ja lahendusteed.
+**Kirjeldus:**
+Argumendi „Kui me suudame saata inimese Kuule, suudame ka…“ kasutamine väite tõendina. See on *[nõrga analoogia](nork-analoogia.md)* spetsiifiline vorm.
 
-Tuntud ka kui: *argumentum ad lunam*.
+**Loogiline vorm:**
 
-### Loogiline vorm
+Kui me suudame saata inimese Kuule, suudame ka X-i.
 
-Kui me suudame saata inimese Kuule, siis me suudame saavutada ka X.
+**Näide 1:**
 
-### Näide #1
-"Kui me suutsime saata inimese Kuule, siis peaksime suutma välja ravida ka kõik vähivormid."
+> Kui me suudame saata inimese Kuule, suudame ravida kõiki vähivorme.
 
-**Selgitus:** Inimese Kuule saatmine oli tohutu insenertehniline saavutus, kuid see ei ole bioloogiliselt võrreldav vähi ravimisega. Need on täiesti erinevad valdkonnad. See, et üks "peaaegu võimatu" asi õnnestus, ei muuda teist täiesti erinevat "peaaegu võimatut" asja automaatselt tõenäoliseks.
+**Selgitus:** Inimese Kuule saatmist peetakse praktiliselt võimatuks ülesandeks, kuid kuna me tegime selle ära, on (vigane) arutlus, et me suudame siis teha mis tahes praktiliselt võimatu ülesande. Pea meeles, et pelk võimalikkus ei ole sama mis tõenäosus. Sellised argumendid ei vihja pelgale võimalikkusele, vaid tõenäosusele, tuginedes asjaolule, et meil õnnestus inimene Kuule saata.
 
-### Näide #2
-"Kui NASA suudab saata inimese Kuule, siis suudad sina kindlasti täna õhtuks oma toa ära koristada."
+**Näide 2:**
 
-**Selgitus:** See on absurdne analoogia. NASA kollektiivne saavutus ja tehnoloogiline võimekus ei ole kuidagi seotud üksikisiku motivatsiooni või isiklike ülesannetega.
+> Kui NASA suudab saata inimese Kuule, võid sa kindlasti täna öösel minuga magada.
 
-### Erand
-Kui argument on otseselt seotud kosmosetehnoloogia või inimese uuesti Kuule saatmisega, siis ei pruugi see olla ekslik.
-*Näide: "Kui me suutsime saata inimese Kuule 1969. aastal, siis tänapäevase tehnoloogiaga peaks see olema veelgi lihtsam."*
+**Selgitus:** See on veelgi halvem analoogia. NASA saavutused ei sõltu meie isiklikest saavutustest.
 
-### Nõuanne
-On hea uskuda võimalikkusesse, kuid ära kasuta ühte suurt ajaloolist saavutust tõendina selle kohta, et mis tahes muu keeruline probleem on samamoodi lahendatav. Iga probleem vajab omaenda sisulist analüüsi ja tõendeid.
+**Erand:** Kui argument puudutab inimese uuesti Kuule saatmist, siis see toimiks.
+
+Kui me suutsime 1969. aastal inimese Kuule saata, suudame seda ka täna.
+
+**Nipp:** Usu võimalikkusse, lihtsalt ära looda sellele, kui see ei ole tõenäoline.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to the Moon." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-the-Moon
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -1,41 +1,50 @@
 ---
 allikad:
- - "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Tu-quoque"
+  - "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Tu-quoque"
 loogikavea_nimi: "Ad hominem (sina ise ka)"
 ingliskeelne_nimi: "Ad Hominem (Tu quoque)"
 ladinakeelne_nimi: "argumentum ad hominem tu quoque"
 keel: "eesti"
 ---
 
-
 # Ad hominem (sina ise ka)
 
-(tuntud ka kui: silmakirjalikkusele viitamine, "sina ise ka" eksitus, isiklik vastuolu, Ka sina, Brutus)
+*argumentum ad hominem tu quoque*
+
+(tuntud ka kui: silmakirjalikkusele viitamine, „sina ise ka“ eksitus, silmakirjalikkus, isiklik vastuolu)
+
+*Ingliskeelsed nimetused: Ad Hominem (Tu quoque), appeal to hypocrisy, “you too” fallacy, hypocrisy, personal inconsistency*
 
 **Kirjeldus:**
-See loogikaviga seisneb selles, et väidetakse: argumendis on viga, sest selle esitaja ise ei käitu oma väite järgi või on käitunud vastuolus oma väitega.
+Väitmine, et argument on vigane, osutades sellele, et argumendi esitaja ei käitu argumendi väidetega kooskõlas.
 
 **Loogiline vorm:**
 
-* Isik 1 väidab, et Y on tõene, kuid ise käitub nii, nagu Y poleks tõene.
-* Järelikult Y ei ole tõene.
+Isik 1 väidab, et Y on tõene, kuid isik 1 käitub nii, nagu Y ei oleks tõene.
+
+Seega ei saa Y olla tõene.
 
 **Näide 1:**
 
-Helga: "Sa ei peaks seda sööma... on teaduslikult tõestatud, et rasvased burgerid on tervisele kahjulikud."
-Hugh: "Aga sa ise sööd kogu aeg rasvaseid burgereid, järelikult see ei saa tõsi olla."
+> Helga: Sa ei peaks seda sööma… on teaduslikult tõestatud, et rasvased burgerid on tervisele kahjulikud.
+>
+> Hugh: Sa sööd ise kogu aeg rasvaseid burgereid, nii et see ei saa tõsi olla.
 
-**Selgitus:** Pole oluline, kas Helga järgib oma nõuannet või mitte – see ei mõjuta väite tõesust. Võib tunduda, et ta ei usu oma väidet, kuid võib-olla on burgerid lihtsalt liiga ahvatlevad.
+**Selgitus:** Ei ole oluline (vähemalt argumendi tõesusväite jaoks), kas Helga järgib oma nõuannet või mitte. Kuigi võib tunduda, et ta ei järgi oma nõuannet sellepärast, et ei usu selle tõesusse, võib asi olla ka selles, et need rasvased burgerid on lihtsalt neetult vastupandamatud.
 
 **Näide 2:**
 
-"Jimmy Swaggart mõistis hukka seksuaalse ebamoraalsuse, kuid oli ise abielus olles korduvalt prostituutidega vahekorras; järelikult on seksuaalne ebamoraalsus aktsepteeritav."
+> Jimmy Swaggart võttis seksuaalse ebamoraalsuse vastu jõuliselt sõna, kuid abielus olles on tal olnud mitu suhet prostituutidega; seega on seksuaalne ebamoraalsus vastuvõetav.
 
-**Selgitus:** See, et Swaggart käitus ise ebamoraalselt, ei tõesta midagi seksuaalse ebamoraalsuse kohta üldiselt, vaid ainult tema enda kohta.
+**Selgitus:** Tõsiasi, et Jimmy Swaggartile meeldib mõne kohaliku ettevõtliku daamiga magamistoagolfi mängida, ei ole tõend seksuaalse ebamoraalsuse kohta *üldiselt*, vaid ainult selle kohta, et *tema* on seksuaalselt ebamoraalne.
 
-**Erand:** Kui inimene väidab, et tema käitumine on kooskõlas tema põhimõtetega, on see arutluses asjakohane.
+**Erand:** Kui Jimbo väidaks, et tema teod on kooskõlas seksuaalmoraaliga, oleks see argumendi väga asjakohane osa.
 
-**Nipp:** Tunnista, kui su enda tahtejõu puudumine või järjepidevuse puudumine ei mõjuta väite tõesust. Näiteks: "Ära kunagi hakka suitsetama, see on kohutav harjumus, mis tapab – ma tean, sest suitsetan ise ja see on mind kahjustanud."
+**Nipp:** Jällegi, tunnista, kui sinu enesekontrolli või tahtejõu puudumine ei ole väite tõesusega kuidagi seotud. Järgnev on see, mida ma mäletan isa mulle suitsetamise kohta ütlemas (ta suitsetas alates 14. eluaastast umbes neli pakki päevas).
+
+Bo, ära kunagi ole selline loll t–ra nagu mina ja ära hakka suitsetama. See on vastik harjumus, mis ma tean, et lõpuks mu tapab. Kui sa kunagi ei alusta, ei hakka sa sellest kunagi puudust tundma.
+
+Minu isa suri 69-aastaselt – kopsuvähki. Ma ei ole elus kordagi sigaretti puudutanud ega kavatse seda kunagi teha.
 
 **Viited:**
-- Walton, D. (1998). Ad hominem arguments. University of Alabama Press.
+- Walton, D. (1998). *Ad hominem arguments*. University of Alabama Press.

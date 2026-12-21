@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Spite"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Spite"
 loogikavea_nimi: "Pahameelele rõhumise eksitus"
 ingliskeelne_nimi: "Appeal to Spite"
 ladinakeelne_nimi: "argumentum ad odium"
@@ -8,34 +9,46 @@ keel: "eesti"
 
 # Pahameelele rõhumise eksitus
 
-Loogikaviga, kus argumendi tõendusmaterjali asemel kasutatakse pahameelt, kiusu või viha mõne isiku, grupi või nähtuse vastu. See on emotsionaalne reaktsioon, kus väite tõesust või väärust hinnatakse selle põhjal, kui palju meile vastaspool või seonduv olukord ei meeldi.
+*argumentum ad odium*
 
-Selle asemel, et analüüsida fakte, püütakse tekitada kuulajas negatiivne emotsioon ("Kas sa pole tüdinenud sellest, kuidas nad...") ja siduda seejärel oma soovitud järeldus selle negatiivse tundega.
+*Ingliskeelne nimetus: Appeal to Spite*
 
-Tuntud ka kui: *kiusule rõhumine*, *argumentum ad odium*.
+**Kirjeldus:**
+Kiusu (väiklase pahatahtlikkuse või viha koos sooviga ärritada, tüüdata või nurjata) kasutamine argumendis tõendite asemel või põhjusena väidet toetada või tagasi lükata.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
 Esitatakse väide X.
-Väidet X seostatakse nähtusega Y, mille suhtes tuntakse pahameelt või viha.
-Seetõttu on X tõene (või vale).
 
-### Näide #1
-"Kas sa pole tüdinenud sellest pidevast poliitilisest kemplemisest meie riigis? Just seetõttu peaksid sa toetama minu ettepanekut uue maksuseaduse osas – see lõpetaks igasuguse vaidlemise."
+Väidet X seostatakse asjaga Y, mille suhtes inimesed tunnevad kiusu.
 
-**Selgitus:** Siin mängitakse kuulaja pahameelele (tüdimus poliitilisest kemplemisest). Maksuseaduse sisulist väärtust ei tõestata, vaid pakutakse seda kui "pääseteed" vihatud olukorrast. Inimene võib nõustuda seadusega vaid seetõttu, et ta vihkab kemplemist, mitte seetõttu, et seadus ise on hea.
+Seega on X tõene / väär.
 
-### Näide #2
-"Miks ma peaksin üldse vaeva nägema ja tervislikult toituma, kui minu ülemus istub samal ajal kallis restoranis ja õgib praadi? See on ebaõiglane!"
+**Näide 1:**
 
-**Selgitus:** Tervisliku toitumise vajalikkus on täiesti sõltumatu ülemuse käitumisest või sotsiaalsest ebaõiglusest. Inimene kasutab pahameelt ülemuse vastu ettekäändena (põhjendusena), et loobuda talle endale kasulikust tegevusest.
+> Kas sa ei ole tüdinud poliitilisest lõhestatusest selles riigis? Vabariiklased teavad, millest räägivad, kui jutt on sisserändest. Kas sa ei nõustu?
 
-### Erand
-See eksitus ei kehti tähtsusetute isiklike ja emotsionaalsete valikute puhul. Kui keegi on sinu vastu pahatahtlik olnud, on sul täielik õigus keelduda talle teenet tegemast (nt autoga sõidutamast), tuginedes oma pahameelele. See ei ole loogiline arutelu tõe üle, vaid isiklik valik.
+**Selgitus:** See on osav viis panna keegi oma väitega nõustuma. Argumenteerija alustas levinud ideega, mida paljud inimesed põlgavad – poliitiline lõhestatus (asi Y). Seejärel esitas ta väite (väide X), mille tagasilükkamiseks peaks inimene ise poliitilist lõhestatust üles näitama, pannes ta sisuliselt asendama mõistuse kiusuga poliitilise lõhestatuse idee vastu.
 
-### Nõuanne
-Ole tähelepanelik, kui keegi alustab oma argumenti viitega millelegi, mis tekitab sinus viha või ärritust. Küsi endalt: "Kas see pahameel on tegelikult seotud selle väite sisu ja tõestusega?" Ära lase oma negatiivsetel emotsioonidel dikteerida oma loogilisi järeldusi.
+**Näide 2:**
+
+> Jon: Miks ma peaksin üldse trenni tegema, kui mu naine on puhkusel ja topib endale toitu sisse?
+
+**Selgitus:** Trenni tegemise põhjused ei sõltu Joni naise tegudest. Väide on siin, et Jon ei peaks trenni tegemisega vaeva nägema. Väidet seostatakse ideega, et tema naine „topib endale toitu sisse“ (millegi suhtes, mida Jon kiusab). Jon järeldab, et ta ei peaks trenni tegema. Kui Jon kasutaks mõistust, mitte kiusu emotsiooni, leiaks ta mõne muu põhjuse trenni mitte teha – näiteks selle, et ta on *„Kuldsete tüdrukute“* (*The Golden Girls*) kordustega liiga palju maha jäänud.
+
+**Erand:** See ei kehti emotsionaalsete, suhteliselt tähtsusetute vaidluste kohta.
+
+Sib: Kuule, kas sa saaksid mind kaubanduskeskusesse sõidutada?
+
+Eddie: Sa mõtled minu autoga, mille kohta sa ütlesid, et see on „vaid pisut parem kui purjus eesliga ringi liikumine“?
+
+Sib: Jah.
+
+Eddie: Ei. Sa ei ole minu uhke autoga sõitmist väärt.
+
+Väide on, et Sib ei ole Eddie autoga sõitmist väärt (emotsionaalne/subjektiivne väide). Kuigi Eddie viitab oma põhjenduses kiusule, on tal selleks antud juhul õigus.
+
+**Nipp:** Ole õnnelik. Väldi kiusu kõigis selle vormides.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Spite." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Spite
+- Moore, B. N., & Parker, R. (1997). *Critical Thinking Instructor’s Manual: The Logical Accessory*. Mayfield Publishing Company.

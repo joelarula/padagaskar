@@ -1,0 +1,26 @@
+{
+  "file": "traditsioonile-viitamise-eksitus.md",
+  "title": "Traditsioonile viitamise eksitus",
+  "aka": [
+    "üldlevinud tavale viitamine",
+    "vanusele viitamine",
+    "traditsioonilisele tarkusele viitamine",
+    "tõestus traditsioonist",
+    "varasemale praktikale viitamine",
+    "traditsiooniline tarkus"
+  ],
+  "description": "Inimeste ajalooliste eelistuste (traditsiooni) kasutamine – kas üldiselt või nii konkreetselt kui ühe inimese ajaloolised eelistused – tõendina, et see ajalooline eelistus on õige. Traditsioone antakse sageli põlvest põlve edasi ilma muu selgituseta peale „nii on seda alati tehtud“ – mis ei ole põhjus, *see on põhjuse puudumine*.",
+  "logical_form": "Me oleme teinud X-i põlvkondade kaupa.\n\nSeega peaksime X-i tegemist jätkama.\n\nMeie esivanemad pidasid X-i õigeks.\n\nSeega on X õige.",
+  "examples": [
+    {
+      "example": "Dave: Viis põlvkonda on meie pere mehed õppinud Stanfordis ja saanud arstideks, samal ajal kui naised abiellusid ja kasvatasid lapsi. Seega on minu kohus saada arstiks.\n\nKaitlin: Kas sa tahad arstiks saada?\n\nDave: Sellel pole tähtsust – see on meie pere traditsioon. Kes mina olen, et seda murda?",
+      "explanation": "Nii nagu traditsioonide alustamiseks on vaja inimesi, on vaja inimesi ka nende lõpetamiseks. Traditsioon ei ole põhjus tegutsemiseks – see on nagu sama filmi ikka ja jälle vaatamine, küsimata kordagi, miks sa peaksid seda edasi vaatama."
+    },
+    {
+      "example": "Abielu on traditsiooniliselt olnud mehe ja naise vahel; seega ei tohiks samasooliste abielu lubada.",
+      "explanation": "Väga sageli tulenevad traditsioonid religioossetest ja/või arhailistest uskumustest ning kuni inimesed ei sea selliste traditsioonide taga olevat loogikat ja arutlust kahtluse alla, kannatavad edasi need, keda sellised traditsioonid negatiivselt mõjutavad. See, et miski oli minevikus teistes kultuurides ja aegadel vastuvõetav, ei tähenda, et see on vastuvõetav täna. Mõtle rassismile, seksismile, orjandusele ja kehalisele karistamisele."
+    }
+  ],
+  "exceptions": "Ohvriteta traditsioonid, mida hoitakse alles traditsiooni enda säilitamise nimel, ei vaja muud põhjust.",
+  "tips": "Kui poleks olnud meie esivanemate loovust, poleks meil ühtegi traditsiooni. Ole loov ja alusta oma traditsioone, mis muudavad maailma kuidagi paremaks."
+}

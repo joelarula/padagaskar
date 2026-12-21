@@ -1,53 +1,52 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Silence"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Silence"
 loogikavea_nimi: "Vaikuse eksitus"
 ingliskeelne_nimi: "Argument from Silence"
 ladinakeelne_nimi: "argumentum e silentio"
 keel: "eesti"
-alternatiivsed_nimed:
-  - "vaikimine-on-nõusolek"
-  - "tõendite puudumine kui tõend"
 ---
 
 # Vaikuse eksitus
 
-Loogikaviga, mis seisneb järelduse tegemises vastaspoole vaikimise põhjal. See tekib siis, kui oponendi keeldumist vastata või tõendeid esitada tõlgendatakse kas nõusoleku, süü või väite tõesuse kinnitusena.
+*argumentum e silentio*
 
-Vaikimine üksi ei ole loogiline tõend. Inimene võib vaikida paljudel põhjustel: ta võib olla hämmastunud, ta ei pruugi küsimust kuulda, ta võib pidada vastamist asjatuks, ta võib olla vandunud saladust või ta lihtsalt ei soovi sel hetkel rääkida.
+*Ingliskeelne nimetus: Argument from Silence*
 
-Tuntud ka kui: *argumentum e silentio*, *vaikimine-on-nõusolek*.
+**Kirjeldus:**
+Järelduse tegemine vastase vaikimise põhjal, kui vastane keeldub mis tahes põhjusel tõendeid esitamast.
 
-### Loogilised vormid
+**Loogiline vorm:**
 
-**Vorm A:**
-Isik 1 esitab väite X ja jääb seejärel vait.
-Isik 2 järeldab, et kuna Isik 1 ei lükanud ümber vastuväiteid, siis X peab olema tõene (või vale).
+Isik 1 väidab, et X on tõene, ja jääb seejärel vait.
 
-**Vorm B:**
-Isikule 1 esitatakse süüdistus või küsimus.
-Isik 1 ei vasta.
-Isik 2 järeldab, et Isik 1 vaikimine on kinnitus süüle või väite tõesusele.
+Isik 2 järeldab seejärel, et X peab olema tõene.
 
-### Näide #1
-"Jay: Mees, kus mu autovõtmed on?
-Silent Bob: (vaikib)
-Jay: Ma TEADSIN, et sa varastasid need!"
+**Näide 1:**
 
-**Selgitus:** Silent Bobi vaikimine ei tähenda, et ta võtmed võttis. Ta võib olla lihtsalt vait, ta võib teada, kes need võttis, aga ei taha öelda, või ta ei viitsi Jay süüdistustele vastata. Vaikimine ei asenda asitõendeid.
+> Jay: Mees, kus mu autovõtmed on?
+>
+> Vaikne Bob: (ei ütle midagi)
+>
+> Jay: Ma TEADSIN, et sa võtsid need!
 
-### Näide #2
-"Ian: Kuidas sa saad kindlalt *teada*, et on olemas paralleeluniversumid?
-Wallace: (tõstab salapäraselt kulmu, vaatab Ianile sügavalt silma ja ei ütle sõnagi)
-Ian: Vau. Sa veendsid mind!"
+**Selgitus:** Keeldumine tõendeid jagamast ei ole tingimata tõend argumendi poolt ega vastu. Vaikse Bobi vaikimine ei tähenda, et ta võttis võtmed. Võib-olla võttis, võib-olla teab ta, kes võttis, võib-olla nägi ta, kuidas türannosaurus need ära sõi, ja haldjate kuningas ähvardas teda, et ta midagi ei räägiks, või võib-olla lihtsalt ei tahtnud ta vastata.
 
-**Selgitus:** See on manipulatsioonivõte, kus vaikimist kasutatakse "sügavamõttelisuse" teeskleks. Inimese kujutlusvõime täidab vaikuse sageli palju veenvamate põhjendustega, kui rääkija ise suudaks esitada. Kriitiline mõtleja aga mõistab, et vaikimine ei ole argument.
+**Näide 2:**
 
-### Erand
-Üldjuhul ei ole tõendite puudumine veel tõend puudumisest. Siiski, kui ootus vastusele on loogiliselt ja kontekstuaalselt väga suur ning vaikimine on otseses vastuolus sellega, mida rääkija peaks teadma, võib see anda alust kahtlusteks. Kuid ka siis on vaikimine vaid viide, mitte lõplik tõestus.
+> Morris: Oo noor vaim, sul on veel nii palju õppida. Ma tean kindlalt, et on olemas mitu dimensiooni, milles olendid elavad.
+>
+> Clifton: Kuidas sa saad seda kindlalt *teada*?
+>
+> Morris: (kergitab üht kulmu, vaatab Cliftonile sügavalt silma ega ütle midagi)
+>
+> Clifton: Vau. Sa veensid mind!
 
-### Nõuanne
-Vaikimine on võimas retooriline vahend. Avalikus esinemises aitab paus publikul öeldut seedida. Diskussioonis võib aga paus pärast tugevat argumenti suurendada tõenäosust, et vastane nõustub. Siiski peab meeles pidama, et tõde ei selgu vaikimise, vaid faktide ja loogika kaudu.
+**Selgitus:** Põhjus, miks see võte nii hästi töötab, on see, et *kujuteldavad põhjused on sageli veenvamad kui tegelikud põhjused*. Kui keegi tahab, et teda veendaks, töötab see võte nagu võluväel. Kriitilise mõtleja puhul see aga läbi ei lähe. Vaikus ei ole kehtiv asendus mõistusele ega tõenditele.
+
+**Erand:** Üldiselt ei ole tõendite puudumine tõend; siiski on palju juhtumeid, kus *põhjust*, miks tõendeid tagasi hoitakse, võib pidada tõendiks. Esimeses näites võiks Vaikse Bobi ajendamine oma vaikimise põhjust jagama viia Vaikse Bobi avalduseni, mida saab kasutada tõendina.
+
+**Nipp:** Vaikus võib olla väga võimas. Avalikus esinemises aitab teadmine, millal teha paus ja lasta publikul öeldut seedida, neil sinu sõnumit mõista. Vaidluses võib paus pärast tugeva punkti esitamist suurendada tõenäosust, et su vestluskaaslane(d) selle punkti omaks võtab (võtavad).
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument from Silence." https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Silence
+- Bernecker, S., & Pritchard, D. (2011). *The Routledge Companion to Epistemology.* Routledge.

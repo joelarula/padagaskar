@@ -1,0 +1,22 @@
+{
+  "file": "eitav-jareldus-jaatavatest-eeldustest.md",
+  "replaces": "jaatavate-eelduste-negatiivne-jareldus.md",
+  "title": "Eitav järeldus jaatavatest eeldustest",
+  "aka": [
+    "lubamatu jaatav"
+  ],
+  "description": "Standardkujul kategoorilise süllogismi järeldus on eitav, kuid mõlemad eeldused on jaatavad. Iga kategoorilise süllogismi kehtiv vorm, mis väidab eitavat järeldust, peab sisaldama vähemalt üht eitavat eeldust.",
+  "logical_form": "Kui A on B alamhulk ja B on C alamhulk, siis A ei ole C alamhulk.",
+  "examples": [
+    {
+      "example": "Kõik kassid on loomad.\n\nMõned lemmikloomad on kassid.\n\nSeega mõned lemmikloomad ei ole loomad.",
+      "explanation": "Järeldus võib olla tõene – mul oli lapsena lemmikkivi –, kuid argument ei toeta seda ikkagi loogiliselt. Mõtle hulkadele ja alamhulkadele. Kõik kassid on loomad: meil on loomade hulk ja kasside alamhulk. „Mõned“ lemmikloomad on kassid: seega teame ainult seda, et on osa meie hulgast „lemmikloomad“, mis lõikub alamhulgaga „kassid“, kuid meil puudub info, mida vajame, et loogiliselt järeldada, et mõned lemmikloomad ei ole loomad. See argument on kehtetu ja seega formaalse argumendina ekslik."
+    },
+    {
+      "example": "Kõik poisid on spordifännid.\n\nMõned pagarid on poisid.\n\nSeega mõned pagarid ei ole spordifännid.",
+      "explanation": "Järeldus võib olla tõene – kuid argument ei toeta seda ikkagi loogiliselt samadel põhjustel nagu esimeses näites. See argument on kehtetu ja seega formaalse argumendina ekslik.\n\n**Lõbus fakt:** Ma õpetasin oma lemmikkivi surnut mängima. See oli tema ainus trikk."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

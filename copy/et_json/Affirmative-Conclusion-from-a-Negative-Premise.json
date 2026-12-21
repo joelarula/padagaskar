@@ -1,0 +1,24 @@
+{
+  "file": "jaatav-jareldus-eitavast-eelvaite.md",
+  "title": "Jaatav järeldus eitavast eelväitest",
+  "aka": [
+    "lubamatu eitus",
+    "jaatava järelduse tegemine eitavatest eeldustest",
+    "eitavate eelduste eksitus"
+  ],
+  "description": "Standardvormis kategoorilise süllogismi järeldus on jaatav, kuid vähemalt üks eeldustest on eitav. Kõik kategoorilise süllogismi kehtivad vormid, mis sisaldavad eitavat eeldust, peavad lõppema eitava järeldusega.",
+  "logical_form": "Mis tahes kategoorilise süllogismi vorm, millel on jaatav järeldus ja vähemalt üks eitav eeldus.",
+  "examples": [
+    {
+      "example": "Ükski alla 66-aastane inimene ei ole pensionär.\n\nÜkski pensionär ei ole laps.\n\nSeega on kõik alla 66-aastased inimesed lapsed.",
+      "explanation": "Antud juhul on järeldus ilmselgelt faktidega vastuolus, kuigi mõlemad eeldused on tõesed. Miks? Sest see on kategooriline süllogism, kus meil on üks või mitu eitavat eeldust (st „ükski inimene…“ ja „ükski pensionär…“) ning me püüame teha positiivse (jaatava) järelduse (st „kõik inimesed…“)."
+    },
+    {
+      "example": "Ükski eesel ei ole kala.\n\nMõned hallid loomad on eeslid.\n\nSeega on mõned hallid loomad kalad.",
+      "explanation": "See on kategooriline süllogism, kus meil on üks eitav eeldus (st „ükski eesel“) ja me püüame teha positiivse (jaatava) järelduse (st „mõned hallid loomad“).\n\nMõnevõrra seotud märkusena: mõned juristid on eeslid."
+    }
+  ],
+  "exceptions": "Erandeid ei ole, kuna see on formaalne eksitus.",
+  "tips": "Süllogismid ja formaalsete eksituste tuvastamine (vähemalt vormi järgi) on intelligentsustestides tavalised. Tea seda ja ole intelligentsem (vähemalt paberil).",
+  "local_notes": "Mõisted:\n\n- **Süllogism:** argument, mis koosneb tavaliselt kolmest osast: suurem eeldus, väiksem eeldus ja järeldus.\n- **Kategooriline termin:** nimisõna või fraas, mis tähistab asjade klassi.\n- **Kategooriline väide:** ühendab täpselt kaks kategoorilist terminit ja väidab nendevahelist suhet.\n- **Kategooriline süllogism:** argument, mis koosneb täpselt kolmest kategoorilisest väitest, milles esineb kokku täpselt kolm kategoorilist terminit, igaüks täpselt kaks korda."
+}

@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Affirmative-Conclusion-from-a-Negative-Premise"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Affirmative-Conclusion-from-a-Negative-Premise"
 loogikavea_nimi: "Jaatav järeldus eitavast eelväitest"
 ingliskeelne_nimi: "Affirmative Conclusion from a Negative Premise"
 keel: "eesti"
@@ -7,43 +8,49 @@ keel: "eesti"
 
 # Jaatav järeldus eitavast eelväitest
 
-Standardvormis kategoorilise süllogismi järeldus on jaatav, kuid vähemalt üks eelväidetest on eitav.
+(tuntud ka kui: lubamatu eitus, jaatava järelduse tegemine eitavatest eeldustest, eitavate eelduste eksitus)
 
-Kõik kehtivad kategooriliste süllogismide vormid, mis sisaldavad eitavat eelväidet, peavad lõppema eitava järeldusega. See on üks formaalse loogika eksitustest.
+*Ingliskeelsed nimetused: Affirmative Conclusion from a Negative Premise, illicit negative, drawing an affirmative conclusion from negative premises, fallacy of negative premises*
 
-Tuntud ka kui: *lubamatu negatiivsus* (*illicit negative*), *jaatava järelduse tegemine eitavatest eelväidetest*, *eitavate eelväidete eksitus*.
+**Kirjeldus:**
+Standardvormis kategoorilise süllogismi järeldus on jaatav, kuid vähemalt üks eeldustest on eitav. Kõik kategoorilise süllogismi kehtivad vormid, mis sisaldavad eitavat eeldust, peavad lõppema eitava järeldusega.
 
-### Mõisted
+**Loogiline vorm:**
 
-- **Süllogism:** Argument, mis koosneb tavaliselt kolmest osast: suurem eelväide, väiksem eelväide ja järeldus.
-- **Kategooriline termin:** Nimisõna või fraas, mis tähistab asjade klassi.
-- **Kategooriline väide:** Ühendab täpselt kaks kategoorilist terminit ja kinnitab nendevahelist suhet.
-- **Kategooriline süllogism:** Argument, mis koosneb täpselt kolmest kategoorilisest väitest, milles esineb kokku täpselt kolm kategoorilist terminit, igaüht kasutatud täpselt kaks korda.
+Mis tahes kategoorilise süllogismi vorm, millel on jaatav järeldus ja vähemalt üks eitav eeldus.
 
-### Loogiline vorm
+**Näide 1:**
 
-Mis tahes kategooriline süllogism jaatava järelduse ja vähemalt ühe eitava eelväitega.
+> Ükski alla 66-aastane inimene ei ole pensionär.
+>
+> Ükski pensionär ei ole laps.
+>
+> Seega on kõik alla 66-aastased inimesed lapsed.
 
-### Näide #1
-1. Ükski alla 66-aastane inimene ei ole pensionär.
-2. Ükski pensionär ei ole laps.
-3. Seega kõik alla 66-aastased inimesed on lapsed.
+**Selgitus:** Antud juhul on järeldus ilmselgelt faktidega vastuolus, kuigi mõlemad eeldused on tõesed. Miks? Sest see on kategooriline süllogism, kus meil on üks või mitu eitavat eeldust (st „ükski inimene…“ ja „ükski pensionär…“) ning me püüame teha positiivse (jaatava) järelduse (st „kõik inimesed…“).
 
-**Selgitus:** Selles näites on järeldus ilmselgelt väär, kuigi mõlemad eelväited on tõesed. Miks? Sest see on süllogism, kus meil on eitavad eelväited, kuid me proovime teha jaatavat järeldust ("kõik inimesed on...").
+**Näide 2:**
 
-### Näide #2
-1. Ükski eesel ei ole kala.
-2. Mõned loomad on eeslid.
-3. Seega mõned loomad on kalad.
+> Ükski eesel ei ole kala.
+>
+> Mõned hallid loomad on eeslid.
+>
+> Seega on mõned hallid loomad kalad.
 
-**Selgitus:** See on süllogism, kus meil on üks eitav eelväide ("ükski eesel ei ole") ja me proovime teha positiivset järeldust ("mõned loomad on").
+**Selgitus:** See on kategooriline süllogism, kus meil on üks eitav eeldus (st „ükski eesel“) ja me püüame teha positiivse (jaatava) järelduse (st „mõned hallid loomad“).
 
-### Erand
-Formaalsete loogikavigade puhul erandid puuduvad.
+Mõnevõrra seotud märkusena: mõned juristid on eeslid.
 
-### Nõuanne
-Süllogismid ja formaalsete loogikavigade tuvastamine on intelligentsustestides tavaline. Nende reeglite tundmine aitab sul selliseid teste paremini sooritada.
+**Erand:** Erandeid ei ole, kuna see on formaalne eksitus.
+
+**Nipp:** Süllogismid ja formaalsete eksituste tuvastamine (vähemalt vormi järgi) on intelligentsustestides tavalised. Tea seda ja ole intelligentsem (vähemalt paberil).
+
+**Lisa (Eesti):** Mõisted:
+
+- **Süllogism:** argument, mis koosneb tavaliselt kolmest osast: suurem eeldus, väiksem eeldus ja järeldus.
+- **Kategooriline termin:** nimisõna või fraas, mis tähistab asjade klassi.
+- **Kategooriline väide:** ühendab täpselt kaks kategoorilist terminit ja väidab nendevahelist suhet.
+- **Kategooriline süllogism:** argument, mis koosneb täpselt kolmest kategoorilisest väitest, milles esineb kokku täpselt kolm kategoorilist terminit, igaüks täpselt kaks korda.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Affirmative Conclusion from a Negative Premise." https://www.logicallyfallacious.com/logicalfallacies/Affirmative-Conclusion-from-a-Negative-Premise
+- Schuyler, A. (1859). *The principles of logic: for high schools and colleges*. Wilson, Hinkle & co.

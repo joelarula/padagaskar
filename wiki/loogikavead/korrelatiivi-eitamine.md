@@ -8,60 +8,60 @@ keel: "eesti"
 
 # Korrelatiivi eitamine
 
-(tuntud ka kui: korrelatiivse sidendi eitamine)
+(tuntud ka kui: korrelatiivse sidesõna eitamine)
 
-inglise (also known as: denying the correlative conjunction)
+*Ingliskeelsed nimetused: Denying the Correlative, denying the correlative conjunction*
 
 **Kirjeldus:**
-Alternatiivide tutvustamine, kui neid tegelikult pole.  See võib juhtuda siis, kui teil on kaks üksteist välistavat väidet (*korrelatiivne konjunktsioon*) valikuna ja selle asemel, et valida üks või teine, tutvustage kolmandat – tavaliselt selleks, et juhtida tähelepanu kõrvale kahe esitatud alternatiivi vahel valiku tegemisest.
+Alternatiivide sissetoomine olukorras, kus neid tegelikult ei ole. See võib juhtuda, kui valikutena esitatakse kaks teineteist välistavat väidet (*korrelatiivne sidesõna*) ning ühe või teise valimise asemel tuuakse sisse kolmas – tavaliselt selleks, et kõrvale hiilida kahe esitatud alternatiivi vahel valimisest.
 
 **Loogiline vorm:**
 
-* Kas X või mitte X.
-* Seetõttu Y.
+Kas X või mitte X.
+
+Seega Y.
 
 **Näide 1:**
 
-> Rocco: Kas teil on viis tuhat, mis olete mulle võlgu, või mitte?
-> 
-> Paulie: Ma saan selle.
-> 
-> Rocco: See tähendab, et teil pole seda?
-> 
-> Paulie: Ma tean kedagi, kes seda teeb.
-> 
-> Rocco: Lugege mu huulilt: kas teil on mu raha või mitte?
-> 
-> Paulie: Ei.
-> 
-> (sound of a baseball bat breaking kneecaps)
+> Rocco: Kas sul on need viis tonni, mis sa mulle võlgned, või ei ole?
+>
+> Paulie: Ma saan need hankida.
+>
+> Rocco: See tähendab, et sul ei ole?
+>
+> Paulie: Ma tean kedagi, kellel on.
+>
+> Rocco: Kuula hoolega: kas sul on mu raha või ei ole?
+>
+> Paulie: Ei ole.
+>
+> (pesapallikurika poolt purustatavate põlvekedrade heli)
 
-**Selgitus:** Rocco esitas lihtsa küsimuse ja isikliku ohutuse huvides tegi Paulie eksituse, *eitades korrelatiivi*, pakkudes valikule, millel oli ainult kaks, teist võimalust.  Kui Paulie oleks targem, poleks ta aususe ja väikese läbirääkimise teel saanud eksimust teha ja päästa oma põlvekedrad:
+**Selgitus:** Rocco esitas lihtsa küsimuse ja Paulie tegi enda turvalisuse huvides *korrelatiivi eitamise* eksituse, pakkudes valikule, millel oli ainult kaks võimalust, veel ühe variandi. Kui Paulie oleks olnud nutikam, oleks ta võinud eksitust vältida ja oma põlvekedrad päästa aususe ja pisut läbirääkimistega:
 
-Rocco: Kas teil on viis tuhat, mis olete mulle võlgu, või mitte?
+Rocco: Kas sul on need viis tonni, mis sa mulle võlgned, või ei ole?
 
-Paulie: Ei. Ma saan aru, et ma ei pidanud oma tehingu lõppu vastu, nii et ma hüvitan teile selle.
+Paulie: Ei ole. Ma saan aru, et ma ei pidanud oma osa kokkuleppest, seega hüvitan selle sulle.
 
-Rocco: Mida sa räägid?
+Rocco: Mida sa sellega öelda tahad?
 
-Paulie: Mul on homme selleks kellaajaks teie 5000 dollarit, millele lisandub veel 500 dollarit selle eest, et peate veel ühe päeva ootama.
+Paulie: Ma saan sinu 5000 dollarit homseks selleks ajaks, pluss 500 dollarit lisaks selle eest, et pidid ühe päeva kauem ootama.
 
-Rocco: Tehing.  Ma tulen seekord homme tagasi.
+Rocco: Kokku lepitud. Tulen homme samal ajal tagasi.
 
-(südame heli, mis kukub kurgust)
+(kurgust tagasi oma kohale vajuva südame heli)
 
 **Näide 2:**
 
-> Kohtunik: Kas sa siis tapsid oma majaomaniku või mitte?
-> 
+> Kohtunik: Niisiis, kas te tapsite oma üürileandja või mitte?
+>
 > Kirk: Ma kaklesin temaga.
 
-**Selgitus:** Siin on klassikaline juhtum, kus oodatakse "jah" või "ei" vastust ja ainsat vastuvõetavat vastust sellisele küsimusele, kuid Kirk lükkab küsimuse kõrvale, pakkudes kolmanda vastusevarianti, mis jätab esialgse küsimuse vastuseta.
+**Selgitus:** See on klassikaline juhtum, kus oodatakse vastust „jah“ või „ei“ ning see on ainus vastuvõetav vastus sellisele küsimusele, kuid Kirk põikleb küsimusest kõrvale, pakkudes kolmanda vastusevariandi, mis jätab algse küsimuse vastuseta.
 
-**Erand:** Kui üksteist välistavad valikud esitatakse üksteist välistavate valikutena, on eksitus valikute esitajal (*[vale dilemma](https://www.logicallyfallacious.com/logicalfallacies/False-Dilemma)*).
+**Erand:** Kui teineteist mittevälistavaid valikuid esitatakse teineteist välistavatena, lasub eksitus valikute esitajal (*[vale dilemma](vale-dilemma.md)*).
 
-**Nipp:** Ärge laenake raha kelleltki nimega "Rocco".
+**Nipp:** Ära laena raha kelleltki, kelle nimi on „Rocco“.
 
 **Viited:**
 - This a logical fallacy frequently used on the Internet. No academic sources could be found.
-

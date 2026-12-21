@@ -1,0 +1,23 @@
+{
+  "file": "kokkusattumusele-viitamise-eksitus.md",
+  "title": "Kokkusattumusele viitamise eksitus",
+  "aka": [
+    "õnnele viitamine",
+    "halvale õnnele viitamine",
+    "heale õnnele viitamine"
+  ],
+  "description": "Järeldamine, et tulemus on tingitud juhusest, kuigi tõendid viitavad tugevalt muule. Variatsioon *õnnele viitamine* kasutab kokkusattumuse või juhuse asemel õnne.",
+  "logical_form": "Tõendid viitavad sellele, et X on Y tulemus.\n\nSiiski nõuab inimene, et X on juhuse tulemus.",
+  "examples": [
+    {
+      "example": "Bill: Steve, kahjuks pean ütlema, et sa oled kohutav autojuht!\n\nSteve: Miks sa nii ütled?\n\nBill: See on sinu sel aastal neljateistkümnes avarii.\n\nSteve: Mul on lihtsalt olnud ebaõnnelik aasta.",
+      "explanation": "Statistiliste normide põhjal on väga selge, et kellelgi, kes satub ühe aasta jooksul neljateistkümnesse avariisse, on autojuhina ohutusprobleem. Selle ilmse fakti eiramist ja selle „halva õnne“ arvele kirjutamist nähakse *kokkusattumusele viitamisena*."
+    },
+    {
+      "example": "Ema: See on juba kaheksas kord sel aastal, kui sind direktori kabinetti saadetakse. Direktor ütleb mulle, et ta on näinud sind oma kabinetis rohkem kordi kui ühtegi teist õpilast. Miks nii?\n\nDwight: Juhtub lihtsalt nii, et õpetaja hiilib minu juurde alati siis, kui ma teen midagi reeglite vastast, mida ma teen mitte sagedamini kui ükski teine õpilane.",
+      "explanation": "Dwight on pahandusetegija – see on üsna selge. Selle asemel et fakte tunnistada, *viitab ta kokkusattumusele*, vihjates, et jääb lihtsalt halva ajastuse tõttu sagedamini vahele."
+    }
+  ],
+  "exceptions": "Kokkusattumusi juhtub. Kui tõendid osutavad kokkusattumuse suunas, võib kokkusattumus olla parim valik.",
+  "tips": "Mäletad seda üks-miljonist asja, mis sinuga juhtus? See oli tõenäoliselt kokkusattumus. Arvestades, kui palju asju meiega iga päev juhtub, peaksime me kõik oma elu jooksul kogema palju üks-miljonist sündmusi."
+}

@@ -1,0 +1,22 @@
+{
+  "file": "olematuse-toestamise-noue.md",
+  "replaces": "olematuse-toestamine.md",
+  "title": "Olematuse tõestamise nõue",
+  "aka": [
+    "olematuse tõestamine"
+  ],
+  "description": "Nõudmine, et keegi tõestaks millegi olematust, selle asemel et esitada piisavaid tõendeid selle millegi olemasolu kohta. Kuigi teatud erijuhtudel võib olematust olla võimalik tõestada, näiteks näidates, et mahutis ei ole teatud esemeid, ei saa tõestada universaalset ega absoluutset olematust.",
+  "logical_form": "Ma ei saa tõestada, et X on olemas, nii et tõesta sina, et seda ei ole.\n\nKui sa ei suuda, on X olemas.",
+  "examples": [
+    {
+      "example": "Jumal on olemas. Kuni sa ei suuda vastupidist tõestada, jään ma uskuma, et ta on olemas.",
+      "explanation": "Jumala olemasolusse uskumiseks on arvestatavaid põhjusi, kuid „sest Jumala olemasolu ei saa ümber lükata“ ei ole üks neist."
+    },
+    {
+      "example": "Sheila: Ma tean, et Elvise vaim külastab mind mu unenägudes.\n\nRon: Jah, ma ei usu, et see on tegelikult tema vaim.\n\nSheila: Tõesta, et see pole tema!",
+      "explanation": "Jällegi on tegemist tõenäosuse ja võimalikkuse segiajamisega. Nõue „tõestada“ ükskõik millises sõna tähenduses, et Elvise vaim ei külasta Sheilat tema unenägudes, on võimatu, sest puudub test, mis tõestaks vaimu olemasolu ja kohalolu, seega pole võimalik tõestada eitust ehk olematust. Sheila ülesanne on esitada sellele väitele tõestus või vähemalt tunnistada, et Elvise vaimu külaskäik on vaid *võimalus*, ükskõik kui väike see võimalus ka poleks."
+    }
+  ],
+  "exceptions": "Kui Ron ütleks: „See on võimatu“, „pole mingit võimalust, et sind külastatakse“, või esitaks mõne muu väite, mis välistab igasuguse võimaluse, ükskõik kui kauge (või hullumeelse), oleks Sheilal õigus küsida temalt tõestust – kui ta tahab sellega näidata, et Ron ei saa seda kindlalt teada, ega oota tegelikult, et Ron tõestuse esitaks.",
+  "tips": "Kui arvad, et sind külastavad tulnukad, jumalad, vaimud, kummitused või mis tahes muud maagilised olendid, küsi neilt lihtsalt infot, mida saad kontrollida, eriti neutraalse kolmanda osapoole abil, mis tõestaks nende olemasolu. See oleks lihtne igale arenenud tulnukate rassile, igale jumalale või taevasele olendile. Mõned ideed, mida küsida:\n\ntulevased lotonumbrid (muidugi annad kogu võidu heategevuseks);\n\nvastused teaduslikele probleemidele, millel on teaduslikud vastused, kuid mis ei ole veel teada;\n\ntulevaste suursündmuste täpsed üksikasjad.\n\nKui need olendid aga ütlevad sulle selliseid asju nagu:\n\nlõigud/ideed Piiblist;\n\nkas sa peaksid selle uue töö vastu võtma või mitte;\n\nkuhu sa oma autovõtmed jätsid;\n\net nad on tõesti olemas ja teised kahtlevad sinus edasi;\n\net sa ei tohiks kunagi nende olemasolu kahtluse alla seada;\n\n…või mis tahes muud, mis võib sama tõenäoliselt pärineda sinu kujutlusvõimest ning on testimatu ja *[falsifitseerimatu](https://www.logicallyfallacious.com/logicalfallacies/Unfalsifiability)*, siis võiksid uuesti kaaluda, kas sinu valitud olend sind tõesti külastab."
+}

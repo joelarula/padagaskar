@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "Similar to the* *[conjunction fallacy](https://www.logicallyfallacious.com/logicalfallacies/Conjunction-Fallacy)**, the *disjunction fallacy* occurs when one estimates a disjunctive statement (this *or* that) to be less probable than at least one of its component statements.",
-  "logical_form": "",
+  "logical_form": "Disjunction X or Y (both taken together) is less likely than a constituent Y.",
   "examples": [
     {
       "number": 1,

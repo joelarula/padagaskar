@@ -1,0 +1,24 @@
+{
+  "file": "samaste-lubamatu-asendamine.md",
+  "replaces": "identsete-ebaseaduslik-asendamine.md",
+  "title": "Samaste lubamatu asendamine",
+  "aka": [
+    "kapuutsiga mehe eksitus",
+    "maskis mehe eksitus",
+    "intensionaalne eksitus"
+  ],
+  "description": "Formaalne eksitus, mis tuleneb asja teadmise (*ekstensioon*) segiajamisest selle teadmisega kõigi selle eri nimede või kirjelduste all (*intensioon*).\n\nSelle eksituse täielikuks mõistmiseks peame defineerima kaks mõistet: *intensionaalne* ja *ekstensionaalne*. Loogikas ja matemaatikas annab *intensionaalne* definitsioon mõiste tähenduse, määrates kõik selle definitsioonini jõudmiseks vajalikud omadused ehk defineeritavasse hulka kuulumise tarvilikud ja piisavad tingimused. *Ekstensionaalne* definitsioon seevastu defineeritakse kõige selle loetlemise kaudu, mis selle definitsiooni alla kuulub. Segaduses? Peaksidki olema, aga rahune, ma pole veel lõpetanud.\n\nKujuta ette, et Superman, kes on ühtlasi Clark Kent, lendas Itaaliasse pitsat sööma. Kui ütleksime „Clark Kent lendas pitsa pärast Itaaliasse“, oleks meil õigus selle väite *ekstensionaalse konteksti* tõttu. Seevastu kui ütleksime „Lois Lane arvab, et Superman lendas pitsa pärast Itaaliasse“, esitaksime ikkagi tõese väite, kuigi kontekst on nüüd *intensionaalne*, nagu näitab sõna „arvab“. Kui aga ütleksime „Lois Lane arvab, et Clark Kent lendas pitsa pärast Itaaliasse“, eksiksime ja teeksime selle eksituse, sest Lois *ei usu seda*, kuigi *ekstensionaalselt* on see nii (see on pärast suudlust, mis kustutas tema mälust teadmise, et Clark on Superman).",
+  "logical_form": "X on Y.\n\nIsik 1 arvab, et X teeb Z-i.\n\nSeega arvab isik 1, et Y tegi Z-i.\n\nX on Y.\n\nIsik 1 arvab, et Y teeb Z-i.\n\nSeega arvab isik 1, et X tegi Z-i.",
+  "examples": [
+    {
+      "example": "Roosas kleidis daam on Julia Roberts.\n\nReporter arvab, et roosas kleidis daam sõidab Priusega.\n\nSeega arvab reporter, et Julia Roberts sõidab Priusega.",
+      "explanation": ""
+    },
+    {
+      "example": "Roosas kleidis daam on Julia Roberts.\n\nReporter arvab, et Julia Roberts sõidab Priusega.\n\nSeega arvab reporter, et roosas kleidis daam sõidab Priusega.",
+      "explanation": "Kasutatud näited on lihtsalt sama eksituse kaks erinevat loogilist vormi. Kuna reporter „arvab“, on väide esitatud intensionaalses kontekstis ja me ei saa termineid vahetada. Kui aga jätaksime eeldused ekstensionaalsesse konteksti, võiksime termineid vahetada. See oleks kehtiv loogiline argumendivorm, mida tuntakse *Leibnizi seadusena*."
+    }
+  ],
+  "exceptions": "Tehniliselt erandeid ei ole, kuid siin on ülaltoodud näide 1, kasutades *Leibnizi seadust*, ilma eksituseta:\n\nRoosas kleidis daam on Julia Roberts.\n\nRoosas kleidis daam sõidab Priusega.\n\nSeega sõidab Julia Roberts Priusega.\n\n**Lõbus fakt:** Julia Robertsil tõepoolest on Prius (selle teksti kirjutamise ajal).",
+  "tips": ""
+}

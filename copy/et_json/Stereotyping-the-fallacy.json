@@ -1,0 +1,20 @@
+{
+  "file": "stereotupiseerimine-eksitus.md",
+  "replaces": "stereotuupimine-eksitus.md",
+  "title": "Stereotüpiseerimine (eksitus)",
+  "aka": [],
+  "description": "Üldised uskumused, mida kasutame inimeste, objektide ja sündmuste kategoriseerimiseks, eeldades samal ajal, et need uskumused on kogu rühma täpsed üldistused.",
+  "logical_form": "Kõigil X-idel on omadus Y (see on iseloomustus, mitte fakt).\n\nZ on X.\n\nSeega on Z-l omadus Y.",
+  "examples": [
+    {
+      "example": "Prantslased on suurepärased suudlejad. Julie on prantslanna. Korralda mulle kohting!",
+      "explanation": "„Prantslased on suurepärased suudlejad“ on stereotüüp ja selle uskumine on eksitus. Kuigi võib olla nii, et *mõned* või isegi *enamik* on suurepärased suudlejad, ei saa me seda ilma kehtivate põhjusteta eeldada."
+    },
+    {
+      "example": "Ateistid on moraalselt pankrotis.",
+      "explanation": "See ei ole argument, vaid lihtsalt väide, mis ei põhine isegi mingisugustel faktidel. Sellised stereotüübid tekivad tavaliselt eelarvamustest, teadmatusest, kadedusest või isegi vihast."
+    }
+  ],
+  "exceptions": "Statistilised andmed võivad paljastada rühma omadusi, mis on sagedasemad kui teistes rühmades, mis võib mõjutada tõenäosust, et rühma mis tahes üksikliikmel on see omadus, kuid me ei saa kunagi eeldada, et kõigil rühma liikmetel on see omadus.",
+  "tips": "Pea meeles, et inimesed on eelkõige üksikisikud ja alles siis rühmade või kategooriate liikmed."
+}

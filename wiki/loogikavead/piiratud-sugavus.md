@@ -8,32 +8,34 @@ keel: "eesti"
 
 # Piiratud sügavus
 
+*Ingliskeelne nimetus: Limited Depth*
+
 **Kirjeldus:**
-Suutmatus apelleerida algpõhjusele ja selle asemel apelleerida lihtsalt kategooria kuulumisele.  Teisisõnu, lihtsalt kinnitades seda, mida proovite selgitada, ilma tegelikult midagi selgitamata.
+Aluseks olevale põhjusele viitamata jätmine ja selle asemel lihtsalt kategooriasse kuulumisele viitamine. Teisisõnu lihtsalt selle väitmine, mida püüad seletada, ilma tegelikult midagi seletamata.
 
 **Loogiline vorm:**
 
-* Väide X on tehtud Y kohta.*
-* Väide X on tõene, kuna Y on Z-kategooria liige.*
+Y kohta esitatakse väide X.
+
+Väide X on tõene, sest Y kuulub kategooriasse Z.
 
 **Näide 1:**
 
-> *Minu koer läheb meie prügist läbi, sest ta on koer.*
+> Mu koer sorib meie prügi, sest ta on koer.
 
-**Selgitus:** Me teame, et teie koer on koer, aga mis siis, kui ta on koer, sunnib ta prügist läbi minema?  Viidates oma koerale kui kategooria "koer" liikmele, ei selgita see midagi.
+**Selgitus:** Me teame, et su koer on koer, aga mis selles koeraks olemises paneb teda prügi sorima? Viidates su koerale kui kategooria „koer“ liikmele, ei seletata midagi.
 
 **Näide 2:**
 
-> *Mormoonid on tõesti väga toredad, sest nad käivad mormoonide kirikus.*
+> Mormoonid on tõesti-tõesti toredad, sest nad käivad mormoonide kirikus.
 
-**Selgitus:** *[Küsimuste kerjamine](https://www.logicallyfallacious.com/logicalfallacies/Begging-the-Question)*, öeldes lihtsalt, et mormoonid on grupi liikmed, ei selgita „mormoonide kirikuskäijad”, miks nad on toredad.  Mõistlik selgitus peaks sisaldama kehtivat põhjuslikku seost kenaduse ja mormoonide kirikus käimise vahel.
+**Selgitus:** Kui jätta kõrvale *[küsimuse eeldamine](kusimuse-eeldamine.md)*, siis lihtsalt väide, et mormoonid kuuluvad rühma „mormoonide kirikus käijad“, ei seleta, miks nad toredad on. Mõistlik seletus peaks sisaldama kehtivat põhjuslikku seost toreduse ja mormoonide kirikus käimise vahel.
 
-**Erand:** Mõnikord võib piiratud sügavust kasutada stenogrammina, kui eeldatakse, et põhjalikumat selgitust pole vaja.
+**Erand:** Mõnikord võib piiratud sügavust kasutada lühendina, kui eeldatakse, et sügavamat seletust ei ole vaja.
 
-*Ma vajan hapnikku, sest olen inimene!*
+*Ma vajan hapnikku, sest ma olen inimene!*
 
-**Lõbus fakt:** Mormoonide oma planeedi saamine mormoonide hauataguses elus on tegelikult eksiarvamus, mitte ametlik mormoonide õpetus.
+**Lõbus fakt:** See, et mormoonid saavad mormoonide hauataguses elus oma planeedi, on tegelikult väärarusaam, mitte mormoonide ametlik õpetus.
 
 **Viited:**
 - Farha, B. (2013). *Pseudoscience and Deception: The Smoke and Mirrors of Paranormal Claims*. University Press of America.
-

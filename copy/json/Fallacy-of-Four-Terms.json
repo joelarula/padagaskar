@@ -6,7 +6,7 @@
     "ambiguous middle term"
   ],
   "description": "This fallacy occurs in a categorical syllogism when the syllogism has four terms rather than the requisite three (in a sense, it cannot be a categorical syllogism to begin with!)  If it takes on this form, it is invalid.  The *[equivocation](https://www.logicallyfallacious.com/logicalfallacies/Equivocation)* fallacy can also fit this fallacy because the same term is used in two different ways, making four distinct terms, although only appearing to be three.",
-  "logical_form": "",
+  "logical_form": "There are many possible forms, this is one example:\n\nAll X are Y.\n\nAll A are B.\n\nTherefore, all X are B.",
   "examples": [
     {
       "number": 1,

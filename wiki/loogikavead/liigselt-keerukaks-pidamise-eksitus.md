@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Complexity"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Complexity"
 loogikavea_nimi: "Liigselt keerukaks pidamise eksitus"
 ingliskeelne_nimi: "Appeal to Complexity"
 keel: "eesti"
@@ -7,32 +8,34 @@ keel: "eesti"
 
 # Liigselt keerukaks pidamise eksitus
 
-Järeldamine, et kuna argument või nähtus on keeruline või raskesti mõistetav, siis peab see olema vale, vigane või ebatõenäoline. See on **teadmatusele rõhumise** (*argument from ignorance*) erivorm.
+*Ingliskeelne nimetus: Appeal to Complexity*
 
-Inimesed eelistavad sageli lihtsaid vastuseid ja must-valget mõtlemist. Kui nad põrkuvad kokku teemaga, mis nõuab süvitsi minemist või spetsiifilisi teadmisi, on neil kiusatus lükata see tagasi kui "liiga keeruline, et olla tõsi".
+**Kirjeldus:**
+Järeldamine, et kuna sa millestki aru ei saa, ei saa see olla tõene, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* spetsiifiline vorm.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Ma ei mõista argumenti X.
-Seega on argument X vale, vigane või ebatõenäoline.
+Ma ei saa argumendist X aru.
 
-### Näide #1
-**Bioloog:** "Silma areng on monofüleetiline ja kestis sadu miljoneid aastaid, kusjuures paralleelselt arenesid välja erinevad alatüübid vastavalt loomade vajadustele."
-**Kuulaja:** "See kõlab täieliku väljamõeldisena. Ma ei usu, et nii keeruline organ nagu silm saaks iseenesest 'evolutsioneeruda'. See on liiga keeruline protsess."
+Seega ei saa argument X olla tõene / on vigane / ebatõenäoline.
 
-**Selgitus:** Kuigi silma evolutsioon ongi äärmiselt keeruline protsess, ei muuda selle keerukus teaduslikke tõendeid valeks. Kuulaja lükkab tõese väite tagasi lihtsalt sellepärast, et ta ei soovi või ei oska süveneda evolutsiooniteooria detailidesse.
+**Näide 1:**
 
-### Näide #2
-"Riiklik tervishoiureform on 1000 lehekülge pikk ja täis keerulist juriidilist keelt. See on selge märk sellest, et see on halb plaan ja tegelikult see ei toimi. Õige lahendus peaks olema lihtne ja kõigile kohe arusaadav."
+> Silmamees Bill: Silma areng on monofüleetiline, mis tähendab, et silmad pärinevad algsilmast, mis arenes umbes 540 miljonit aastat tagasi. Paralleelselt arenesid mitmed silmatüübid ja -alatüübid. Me teame seda osaliselt sellepärast, et eri loomade silmad näitavad kohastumist nende vajadustega.
+>
+> Toby: Ee, see kõlab väljamõelduna. Ma ei usu, et silm oleks saanud areneda.
 
-**Selgitus:** Suured ühiskondlikud süsteemid (nt tervishoid, maksundus) ongi loomuomaselt keerulised, kuna need peavad arvestama tuhandete erinevate detailide ja huvigruppidega. Keerukus iseenesest ei ole tõend süsteemi halva kvaliteedi kohta, kuigi see muudab reformi raskemini seletatavaks.
+**Selgitus:** Jah, silma evolutsioon on segane mittebioloogidele ja neile, kes ei tunne evolutsiooniteooriat ja looduslikku valikut. Kuid selle argumendi keerukus ei ole põhjus seda tagasi lükata või pidada seda vähem usaldusväärseks kui lihtsamat väidet (nt Zeus lõi silmad savist).
 
-### Erand
-Kui argumendi esitaja kasutab teadlikult segast keelt ja žargooni, et varjata sisu puudumist, siis on tegemist **segase jutu eksitusega** (*argument by gibberish*). Sellisel juhul on kriitika õigustatud, kuid mitte seetõttu, et teema on keeruline, vaid seetõttu, et esitus on ebakvaliteetne.
+**Näide 2:**
 
-### Nõuanne
-See loogikaviga on tihedalt seotud "teadmiste needusega" (argumendi esitaja eeldab, et kuulaja teab sama palju kui tema). Kui sa esitad keerulist argumenti, on sinu ülesanne muuta see võimalikult selgeks. Kui kuulajad ei mõista sind, siis ära süüdista neid, vaid proovi selgitada teistmoodi. Samas kuulajana hoidu keeruliste teemade kergekäelisest hüljamisest.
+> Kui võhik kritiseerib keerukat poliitikat, millest ta ei tea midagi või teab väga vähe, *viitab ta tõenäoliselt liigsele keerukusele*.
+
+**Selgitus:** Mustvalget mõtlemist leidub seal, kus inimesel puuduvad teemast teadmised. Sellised poliitikad nagu riiklik tervishoid on uskumatult keerukad, kus igal muudatusel on oma eelised ja puudused. Mitteeksperdid lükkavad sageli 1000-leheküljelise dokumendi kõrvale ja ütlevad midagi sellist nagu: „Vaata, see on lihtne. Tee seda, seda ja seda. Probleem lahendatud.“ Ei, see ei ole lihtne ja see ei lahendaks probleemi.
+
+**Erand:** Kui argumendi esitaja ise ei saa aru, mida ta tegelikult ütleb, paneb ta toime *[segase jutu eksituse](segase-jutu-eksitus.md)*.
+
+**Nipp:** Argumenteerija ülesanne on teha argument võimalikult selgeks ning kasutada keelt ja termineid, millest kuulajaskond aru saab. See on teaduskommunikatsioonis suur probleem. *Teadmiste needus* viib sageli selleni, et keerukat teemat selgitada püüdjad eeldavad, et kuulajatel on valdkonnas sama palju teadmisi kui neil endil. Kui kuulajad sinu argumendist aru ei saa, ära süüdista kuulajaid; selgita oma argumenti teisiti.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Complexity." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Complexity
+- This is a logical fallacy frequently used on the Internet. No academic sources could be found.

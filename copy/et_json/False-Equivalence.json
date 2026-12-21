@@ -1,0 +1,22 @@
+{
+  "file": "vale-samavaarsus.md",
+  "replaces": "vale-ekvivalentsus.md",
+  "title": "Vale samaväärsus",
+  "aka": [
+    "vale ekvivalentsus"
+  ],
+  "description": "Argument või väide, milles kaks täiesti vastandlikku argumenti näivad loogiliselt samaväärsed, kuigi tegelikult ei ole. Segadus tuleneb sageli ühest ühisest omadusest kahe või enama argumendis võrreldava asja vahel, mis on suurusjärgult väga erinev, liigselt lihtsustatud või mille puhul on lihtsalt jäetud tähelepanuta olulised lisategurid.",
+  "logical_form": "Asjal 1 ja asjal 2 on ühine omadus A.\n\nSeega on asjad 1 ja 2 võrdsed.",
+  "examples": [
+    {
+      "example": "President Petutti andis käsu sõjaliseks rünnakuks, milles hukkus palju tsiviilisikuid. Ta ei erine ühestki teisest massimõrvarist ja tema koht on vanglas!",
+      "explanation": "Nii presidendil Petuttil kui ka massimõrvaril on ühine omadus: midagi, mida nad tegid, põhjustas tsiviilisikute surma. Kuid asjaolud, vastutuse määr ja kavatsus on presidendi puhul oluliselt erinevad kui tüüpilise massimõrvari puhul ning nende tegurite eiramine on põhjendamatu, mis muudab argumendi ekslikuks."
+    },
+    {
+      "example": "USA põhiseaduse teise paranduse kasutamine õigustusena, et lubada tsiviilisikutel omada tuumaallveelaevu.",
+      "explanation": "Sel juhul on esimene „asi“ relv sellisena, nagu seda mõisteti teise paranduse vastuvõtmise ajal. Teine võrreldav „asi“ on tuumaallveelaev, samuti relv, kuid oluliselt teistsuguse suurusjärguga. See näide toob sisse ka erinevuse juriidilise ja argumentatiivse õigustuse vahel (vt *[seadusele viitamise eksitus](lf:Appeal-to-the-Law)*)."
+    }
+  ],
+  "exceptions": "Nagu enamiku eksituste puhul, on siin küsimus määras, mitte liigis. Suurusjärgu üle saab vaielda. Mõned võivad seda suurusjärku liialdada ja väita eksitust seal, kus see oleks põhjendamatu.",
+  "tips": "Kuula ja loe hoolikalt. Sageli toovad inimesed analoogiaid ja teised tõlgendavad neid samaväärsuse väidetena."
+}

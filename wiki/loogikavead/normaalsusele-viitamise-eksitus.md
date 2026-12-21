@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Normality"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Normality"
 loogikavea_nimi: "Normaalsusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Normality"
 keel: "eesti"
@@ -7,36 +8,44 @@ keel: "eesti"
 
 # Normaalsusele viitamise eksitus
 
-Loogikaviga, mis seisneb sotsiaalsete normide või tavapärase olukorra kasutamises headuse, õigsuse või soovitavuse mõõdupuuna. See tugineb uskumusele, et kui miski on "normaalne" (st enamlevinud või tavapärane), siis peab see olema ka automaatselt "hea".
+*Ingliskeelne nimetus: Appeal to Normality*
 
-See on ekslik, sest ühiskondlikud normid muutuvad ajas ja ruumis ning need ei pruugi ühtida loogika, moraalsete väärtuste või süsteemi optimaalse toimimisega. Järeldus "järelikult on see hea" jäetakse sageli välja ütlemata, kuid seda eeldatakse vaikimisi.
+**Kirjeldus:**
+Sotsiaalsete normide kasutamine selle kindlakstegemiseks, mis on hea või halb. See on idee, et normaalsus on headuse standard. See on ekslik, sest sotsiaalsed normid ei ole sama mis looduses leiduvad normid või normid, mis on sünonüümid loodud süsteemi ideaalse toimimisega. Järeldus „seega on see hea“ jääb sageli välja ütlemata, kuid on selgelt vihjatud.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-X-i peetakse normaalseks käitumiseks või olukorraks.
-Seega on X hea/õige.
+X-i peetakse normaalseks käitumiseks.
 
-VÕI
+Seega on X hea käitumine.
 
-X-i ei peeta normaalseks käitumiseks või olukorraks.
-Seega on X halb/vale.
+X-i ei peeta normaalseks käitumiseks.
 
-### Näide #1
-"Ma olen vaid veidi ülekaaluline. See on tänapäeval täiesti normaalne ja tavapärane nähtus."
+Seega on X halb käitumine.
 
-**Selgitus:** Kuigi väide ülekaalulisuse sageduse (normaalsuse) kohta võib olla statistiliselt tõene, ei muuda see ülekaalulisust tervislikuks või "heaks". Siin asendatakse tervislikud kriteeriumid sotsiaalse keskmisega.
+X-i peetakse normaalseks käitumiseks.
 
-### Näide #2
-"Miks Tim ei võiks leida endale 'päris tööd' nagu kõik normaalsed inimesed, selle asemel et keldris mingit internetiäri püsti panna?"
+Seega peaksime püüdlema X-i (normaalsuse) poole.
 
-**Selgitus:** See, et enamik inimesi käib palgatööl, ei tähenda, et ettevõtlus või kodust töötamine oleks kuidagi "halvem" või "vale". Timi käitumine hälbib normist, kuid see ei pruugi olla negatiivne – vastupidi, innovatsioon nõuabki sageli normidest eemaldumist.
+**Näide 1:**
 
-### Erand
-On olukordi, kus "normaalsusest" hälbimine ongi objektiivselt problemaatiline või ohtlik (nt eneseeksponeerimine lumetormis). Samuti võib "käitu normaalselt" olla lühivalem sotsiaalselt aktsepteeritud ja viisaka käitumise kohta, ilma et see tähendaks "normaalsust" kui kõrgeimat eetilist standardit.
+> Ma olen vaid veidi ülekaaluline. See on siin Ameerikas täiesti normaalne.
 
-### Nõuanne
-Ära sea "normaalsust" või "keskmist" oma eesmärgiks. Enamasti tähendab "normaalne" olemine vaid seda, et sa ei eristu massist. Püüdle pigem selle poole, mis on õige, tervislik või optimaalne, mitte selle poole, mida teevad "kõik teised".
+**Selgitus:** Inimesel on õigus selles, et kerget ülekaalulisust peetakse Ameerikas normaalseks. Kuid see ei ole praktiliselt ühegi headuse mõõdupuu järgi hea asi. Sportlased ja need, kes seavad oma tervise ja vormi esikohale, on kaugel normaalsest, kuid sellise tervise- ja vormitaseme halvaks pidamine on selgelt ekslik.
+
+**Näide 2:**
+
+> Miks Tim ei hangi endale päris tööd nagu normaalsed inimesed, selle asemel et püüda kodust internetiäri käivitada?
+
+**Selgitus:** Tim ei ole töö osas nagu normaalsed inimesed – ta kuulub vähemusse, kes unistab suurelt ja järgib oma unistusi. Tim võib suure läbimurde teha või mitte. Ilma maailma Timideta ei oleks normaalsetel inimestel kuskilt „päris tööd“ saada.
+
+**Erand:** On olukordi, kus ekstsentriline või ebatavaline käitumine on selgelt problemaatiline. Need on olukorrad, kus isegi väikestel kõrvalekalletel normist on näidatud olevat negatiivseid tagajärgi, ja käitumise vihjatud „halbus“ ei vaja õigustust.
+
+*Mu isa arreteeriti jälle, kui ta happepõhjas avalikus pargis alasti päevitas… lumetormi ajal. See ei ole normaalne.*
+
+Teine erand on see, kui „normaalset“ kasutatakse negatiivse sotsiaalse käitumise tasakaalustamiseks. Näiteks võib ema karjuda kooli lahtiste uste päeval oma sõnakuulmatule lapsele, et ta „käituks normaalselt“. Siin ei vihjata, et „normaalne“ olemine on ideaalne käitumine, vaid lihtsalt kohene ja realistlik paranemine praeguse käitumisega võrreldes.
+
+**Nipp:** Enamasti ei ole „normaalne“ või „keskmine“ olemine midagi, mille üle uhke olla. Ole keskmisest parem.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Normality." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Normality
+- This is an original logical fallacy named by the author.

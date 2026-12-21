@@ -1,0 +1,29 @@
+{
+  "file": "rahakoti-argument.md",
+  "title": "Rahakoti argument",
+  "aka": [
+    "vaesusele viitamine ehk argumentum ad lazarum",
+    "rikkusele viitamine",
+    "rahale viitamine"
+  ],
+  "description": "Järeldamine, et argumendi tõeväärtus on tõene või väär argumendi autori majandusliku seisu või tõega seotud rahalise väärtuse põhjal. *Vaesusele viitamine* on see, kui tõde eeldatakse rikkuse puudumise põhjal, samas kui *rikkusele viitamine* on see, kui tõde eeldatakse rikkuse külluse põhjal.",
+  "logical_form": "Isik 1 ütleb, et Y on tõene.\n\nIsik 1 on väga rikas.\n\nSeega peab Y olema tõene (rikkusele viitamine) / väär (vaesusele viitamine).",
+  "examples": [
+    {
+      "example": "Mike: Kas sa teadsid, et raamatu „Logically Fallacious“ autor tegi internetis varanduse?\n\nJon: Ja siis?\n\nMike: See tähendab, et see raamat peab olema vinge!",
+      "explanation": "Kuigi minu majanduslik seis võiks Amway konverentsi osalejatele muljet avaldada, on sellel vähe pistmist minu teadmistega eksitustest. Kuid pea meeles *[loogikaveale viitamise eksitust](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Fallacy)*; ainult sellepärast, et argument on ekslik, ei tähenda, et järeldus ei ole tõene, kurat võtaks."
+    },
+    {
+      "example": "Simon on väga vaene. Simon ütleb, et elu saladus on loobuda kogu oma materiaalsest varast ja elada valitsuse materiaalsest varast. Simon peab olema väga valgustunud.",
+      "explanation": "Nii nagu inimesed kipuvad seostama rikkust tarkusega, seostavad nad ka äärmist vaesust tarkusega. Rikkad inimesed on rikkad ja vaesed inimesed on vaesed – see, millistel nende rühmade liikmetel on tarkust, ei sõltu nende majanduslikust seisust."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "Kas sa tead, kui palju see investeerimisguru teenib? Tal on eralennuk ja kolm jahti! Järelikult peab tema nõuanne krüptoraha osas olema ainuõige.",
+      "explanation": "Guru rikkus võib viidata tema varasemale edule äris (või lihtsalt oskusele end müüa), kuid see ei taga, et tema praegune konkreetne väide on tõene."
+    }
+  ],
+  "exceptions": "Kui inimese rikkus või selle puudumine on argumendi tõeväärtusega otseselt seotud, ei ole see eksitus.\n\nMike: Kas sa teadsid, et selle raamatu autor, kes on äris majanduslikult väga edukas, kirjutas ka raamatu „[Year To Success](https://www.hostingauthors.com/bobennett/yeartosuccess)“, mida soovitas Arnold Schwarzenegger?\n\nJon: Seda ma ei teadnud.\n\nMike: See tähendab, et tema edu käsitlevat raamatut tasub ilmselt uurida!\n\nJon: Olen nõus ja olen kindel, et Bo tänab sind odava reklaami eest.",
+  "tips": "Väikeses enesereklaamis ei ole midagi halba."
+}

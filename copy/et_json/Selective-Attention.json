@@ -1,0 +1,19 @@
+{
+  "file": "valikuline-tahelepanu.md",
+  "title": "Valikuline tähelepanu",
+  "aka": [],
+  "description": "Tähelepanu koondamine argumendi teatud aspektidele, jättes teised osad täielikult tähelepanuta või märkamata. Selle tulemuseks on tavaliselt asjakohatud vastuväited, *[õlgmehe eksitus](https://www.logicallyfallacious.com/logicalfallacies/Strawman-Fallacy)* ja asjatult veninud vaidlused.",
+  "logical_form": "Esitatakse teave.\n\nVastus käsitleb ainult osa teabest, jättes ülejäänu täielikult tähelepanuta.",
+  "examples": [
+    {
+      "example": "Uudisteankur telerist: Dow Jones tõusis täna 200 punkti, NASDAQ sulgus 120 punkti kõrgemal, töötus on vähenenud ja väheneb jätkuvalt, kuid sundvõõrandamiste arv ei ole liikunud.\n\nJimbo: Kas sa kuulsid? Meie majandus on täiesti persses!",
+      "explanation": "Kuigi Jimbo arutluses on palju probleeme, ei lasknud ta oma *valikulise tähelepanu* ja võimaliku majanduspessimismi tõttu häid uudiseid endani jõuda ja/või ei võtnud seda teavet arvesse, enne kui järeldas selle ühe sundvõõrandamisi puudutava uudise põhjal, et meie majandus on endiselt „persses“."
+    },
+    {
+      "example": "Enamik meist on süüdi *valikulises tähelepanus*, kui teave puudutab meid endid. Me kipume omaks võtma teavet, mis paneb meid end hästi tundma, ja eirama teavet, mis seda ei tee.",
+      "explanation": ""
+    }
+  ],
+  "exceptions": "Ebaolulise teabe eiramine on argumentide hindamisel hea asi. Võti on teada, mis on ebaoluline.\n\n**Lõbus fakt:** *Valikuline tähelepanu* on enamasti kognitiivne kalduvus selles mõttes, et see toimub alateadlikult. Eksituseks muutub see siis, kui see ilmneb argumenteerimisel.",
+  "tips": ""
+}

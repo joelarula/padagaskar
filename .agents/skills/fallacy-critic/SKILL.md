@@ -24,6 +24,11 @@ When presented with an argument, text, political speech, or debate transcript:
   - `get_fallacy(identifier, lang)`: Retrieve complete dossier (logical form, numbered examples with explanations, exceptions, tips, citations).
   - `list_logical_forms(lang)`: Inspect canonical formal logic templates across the database.
   - `get_fallacy_index(lang)`: Browse full catalog of 238 fallacies with summaries and backlinks.
+- Analytics & Statistics Recording:
+  - `record_analysis(...)`: Saves analyzed articles, speakers, target actors, and detected fallacies to `mcp/analytics.db`.
+  - `get_fallacy_statistics()`: Aggregated counts of most frequent fallacies across all media.
+  - `get_actor_statistics(actor_name)`: Detailed breakdown of fallacies used by a specific politician.
+  - `list_analyzed_articles()`: Browse the archive of analyzed articles.
 - Test whether the argument's inference commits a specific formal or informal fallacy from the 238 cataloged fallacies.
 - Differentiate between **genuine fallacies** and **legitimate argumentation** (e.g., distinguishing a fallacious *Ad Hominem* from relevant credibility scrutiny, or a *Slippery Slope* from an evidence-based probability forecast).
 

@@ -1,0 +1,20 @@
+{
+  "file": "reeturliku-kriitiku-eksitus.md",
+  "replaces": "reeturlik-kriitiku-eksitus.md",
+  "title": "Reeturliku kriitiku eksitus",
+  "aka": [],
+  "description": "Kriitikale reageerimine, rünnates inimese oletatavat poolehoidu välisrühma vastu või vastumeelsust siserühma vastu kui kriitika tegelikku põhjust, selle asemel et kriitikat ennast käsitleda, ja soovitades tal teemast eemale hoida ja/või siserühmast lahkuda. Tavaliselt tehakse seda öeldes midagi sellist nagu: „Noh, kui sulle ei meeldi, siis kao minema!“",
+  "logical_form": "Isik 1 esitab rühma 1 vastu kriitikat.\n\nIsik 2 vastab kriitikale, küsides silmakirjalikult, miks ta rühmast 1 ei lahku.",
+  "examples": [
+    {
+      "example": "Gertrude: Ma olen tüdinud nende vormide täitmisest terve päeva. Kas me ei võiks leida tõhusamat süsteemi?\n\nCindy-Lou: Kui sa ei ole rahul sellega, kuidas me asju teeme, leiame kellegi, kes on!",
+      "explanation": "Cindy-Lou ei käsitlenud muret, vaid sisuliselt ähvardas Gertrude'i: ole vait või kaotad töö. Seda näidet võib vaadelda ka kui *[jõule viitamise eksitust](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Force)*."
+    },
+    {
+      "example": "Steve: Rootsis on kõrgharidus kodanikele tasuta. Miks me seda siin teha ei saa?\n\nEd: Kui sulle Rootsi nii väga meeldib, koli sinna. USA oleks rõõmus sinu liberaalsest tagumikust lahti saama!",
+      "explanation": "Lisaks *[küsimuse eeldamisele](https://www.logicallyfallacious.com/logicalfallacies/Begging-the-Question)* (Steve ei öelnud, et talle Rootsi meeldib) keeldus Ed esitatud küsimust käsitlemast ja põikles kõrvale silmakirjaliku küsimusega, miks Steve Rootsi ei koli."
+    }
+  ],
+  "exceptions": "Korduvad poolehoiu avaldused välisrühma vastu ja vastumeelsuse avaldused siserühma vastu võivad õigustada vastust stiilis „miks sa siis välisrühmaga ei liitu“.",
+  "tips": "Pea meeles vana ütlust, et rohi on aia taga alati rohelisem."
+}

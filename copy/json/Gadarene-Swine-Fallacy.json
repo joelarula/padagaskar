@@ -10,6 +10,11 @@
       "number": 1,
       "example": "Why can't your daughter fall in line like the other girls?",
       "explanation": "The assumption here is that the \"other girls\" are doing the right thing. This needs to be established or demonstrated through reason and evidence."
+    },
+    {
+      "number": 2,
+      "example": "Many people throughout history started revolutions by taking the morally right action when it was considered morally wrong or even illegal at the time. Consider Rosa Parks.",
+      "explanation": ""
     }
   ],
   "exceptions": "It is just as wrong to assume that the one is \"out of formation\" as it is to assume that all the rest must be \"out of formation.\" While it might be statistically more probable that the one is out of formation, evidence should be sought before making any definitive claim.",

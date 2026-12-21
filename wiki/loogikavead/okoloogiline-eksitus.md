@@ -8,35 +8,36 @@ keel: "eesti"
 
 # Ökoloogiline eksitus
 
-(tuntud ka kui: ökoloogilised järeldused)
+(tuntud ka kui: ökoloogilise järeldamise eksitus)
 
-inglise (also known as: ecological inference fallacy)
+*Ingliskeelsed nimetused: Ecological Fallacy, ecological inference fallacy*
 
 **Kirjeldus:**
-Statistiliste andmete tõlgendamine, kus järeldused indiviidide olemuse kohta tuletatakse järeldustest selle rühma kohta, kuhu need indiviidid kuuluvad.
+Statistiliste andmete selline tõlgendamine, kus üksikisikute kohta tehakse järeldusi selle rühma põhjal, kuhu need isikud kuuluvad.
 
 **Loogiline vorm:**
 
-* Rühmal X on iseloomulik Y.
-* Isik 1 on rühmas X.
-* Seetõttu on isikul 1 iseloomulik Y.
+Rühmal X on omadus Y.
+
+Isik 1 kuulub rühma X.
+
+Seega on isikul 1 omadus Y.
 
 **Näide 1:**
 
-> Mehed saavutavad matemaatikas paremaid tulemusi kui naised. Jerry on mees. Seetõttu on Jerry matemaatikas parem kui Sylvia, kes on naine.
+> Mehed saavad matemaatikas paremaid tulemusi kui naised. Jerry on mees. Seega on Jerry matemaatikas parem kui Sylvia, kes on naine.
 
-**Selgitus:** Asjaolu, et mehed saavutavad matemaatikas paremad tulemused kui naised, on grupi üldistus. See ei tähenda, et ükski mees saavutaks matemaatikas parema tulemuse kui mõni üksik naine. Haritud oletusi saaks teha, kui teaksime statistikast rohkem. Näiteks kui me lihtsalt teaksime, et mehed saavutasid keskmiselt 8% kõrgemaid tulemusi kui naised, ei saaks me isegi öelda, et ükski mees on matemaatikas tõenäoliselt parem kui mõni naine. Selle põhjuseks on asjaolu, et seal võib esineda nn ebaühtlane jaotus, st võib olla väike rühm naisi, kes on matemaatikas väga halvad, või väike rühm mehi, kes on matemaatikas väga head, ja see viskab kõvera.
+**Selgitus:** Asjaolu, et mehed saavad matemaatikas paremaid tulemusi kui naised, on rühmaüldistus. See ei tähenda, et iga üksik mees saab matemaatikas parema tulemuse kui iga üksik naine. Kui teaksime statistika kohta rohkem, saaksime teha haritud oletusi. Näiteks kui teaksime ainult seda, et mehed said keskmiselt 8% kõrgema tulemuse kui naised, ei saaks me isegi öelda, et suvaline mees on tõenäoliselt matemaatikas parem kui suvaline naine. Põhjus on selles, et jaotus võib olla ebaühtlane: võib olla väike rühm naisi, kes on matemaatikas väga kehvad, või väike rühm mehi, kes on väga head, ja see moonutab kõverat.
 
 **Näide 2:**
 
-> Hiljuti viidi läbi uuring, mis näitas, et kirikuskäimine oli positiivses korrelatsioonis abielu pikaealisusega, st need paarid, kes käisid sagedamini koos kirikus, jäid suurema tõenäosusega abielusse. See ei tohiks olla üllatav, arvestades üldist arvamust lahutusest religioonis. **See ei tähenda, et iga paar, kes kirikus ei käi, lahutab tõenäolisemalt kui iga paar, kes kirikus käib.**
+> Hiljuti tehtud uuring näitas, et kirikus käimine on positiivses korrelatsioonis abielu kestusega ehk paarid, kes käisid koos sagedamini kirikus, jäid tõenäolisemalt abielu. See ei tohiks tegelikult üllatada, arvestades religioonide üldist suhtumist lahutusse. **See ei tähenda, et suvaline paar, kes kirikus ei käi, lahutab tõenäolisemalt kui suvaline paar, kes kirikus käib.**
 
-**Selgitus:** Selle väite esitamiseks vajaksime rohkem teavet kasutatud algandmete kohta. Võib-olla on lihtsalt usufanaatikutel, kes käivad iga päev kirikus, praktiliselt olematu lahutusmäär, näiteks 2%. Siis on võimalik, et neil, kes kunagi kirikus ei käi, on lahutuste protsent väiksem kui neil, kes käivad kirikus igal pühapäeval, kuid fanaatikute tõttu pole jaotus ühtlaselt jaotunud.
+**Selgitus:** Sellise väite esitamiseks oleks meil vaja rohkem infot kasutatud algandmete kohta. Võib-olla on ainult igapäevaselt kirikus käivatel usufanaatikutel praktiliselt olematu lahutuste määr, näiteks 2%. Siis on võimalik, et neil, kes kunagi kirikus ei käi, on madalam lahutuste määr kui neil, kes käivad kirikus igal pühapäeval, kuid fanaatikute tõttu ei ole jaotus ühtlane.
 
-**Erand:** Kui andmed seda nõuet õigustavad, ei ole ebamõistlik esitada tõenäosuslik väide mõne konkreetse grupi liikme kohta. Näiteks kui 999 tarretist purgis on punased ja üks on roheline, võime öelda, et iga konkreetne tarretis on 99,9% tõenäosusega punane.
+**Erand:** Ei ole põhjendamatu esitada tõenäosuslikku väidet rühma suvalise liikme kohta, kui andmed seda õigustavad. Näiteks kui purgis on 999 punast ja üks roheline želeekomm, võime öelda, et suvaline purgis olev komm on 99,9% tõenäosusega punane.
 
-**Lõbus fakt:** kuigi see on statistiline eksitus, laiendatakse seda tavaliselt igapäevastele olukordadele. Kui te ei pahanda natuke statistikasse süveneda, võib statistiliste vigade mõistmine parandada inimese üldist arutlusvõimet.
+**Lõbus fakt:** Kuigi see on statistiline eksitus, laiendatakse seda sageli igapäevastele olukordadele. Kui sul pole midagi selle vastu, et statistikasse pisut süveneda, võib statistiliste eksituste mõistmine parandada su üldist arutlusvõimet.
 
 **Viited:**
 - Babbie, E. R. (2016). *The Basics of Social Research*. Cengage Learning.
-

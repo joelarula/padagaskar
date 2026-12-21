@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Faith"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Faith"
 loogikavea_nimi: "Usule viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Faith"
 keel: "eesti"
@@ -7,40 +8,48 @@ keel: "eesti"
 
 # Usule viitamise eksitus
 
-Loogikaviga, mis seisneb ratsionaalsest arutlemisest loobumises ja selle asendamises üleskutsega usule. See tekib tavaliselt siis, kui loogika ja tõendid viivad järelduse ümberlükkamiseni, ning väidetakse, et tõe mõistmiseks on vaja lihtsalt "õiget tüüpi" usku.
+*Ingliskeelne nimetus: Appeal to Faith*
 
-See on katse muuta väide kriitikavabaks, asetades selle väljapoole mõistuse ja tõendite piire. Kui aga aktsepteerida usku kui piisavat tõestust, saab õigustada mis tahes väidet, ilma et seda peaks tegelikult selgitama või tõestama.
+**Kirjeldus:**
+See on argumendis mõistusest loobumine ja üleskutse usule, tavaliselt siis, kui mõistus viib selgelt argumendi järelduse ümberlükkamiseni. See on väide, et argumendi mõistmiseks peab olema (õiget tüüpi) usk.
 
-Tuntud ka kui: *pimesi uskumise nõue*, *ratsionaalsuse hülgame*.
+Isegi argumendid, mis toetuvad tugevalt mõistusele, kuid nõuavad lõppkokkuvõttes usku, loobuvad mõistusest.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
 X on tõene.
-Kui sul on piisavalt usku, siis sa mõistad, et X on tõene.
-Seetõttu on X tõene.
 
-### Näide #1
-"Joseph Smith oli Jumala hääl maa peal. Ma ei vaja selle tõestamiseks arheoloogilisi leide ega ajaloolisi ürikuid – mul on vaja ainult usku ja ma tean, et see on tõsi."
+Kui sul on usku, näed sa seda.
 
-**Selgitus:** See lähenemine väldib igasugust objektiivset kontrolli. Kui usk on ainus kriteerium, siis ei ole võimalik vahet teha tõelisel prohvetil ja petturil, kuna mõlemat saab "uskuda".
+**Näide 1:**
 
-### Näide #2
-"Ian: Miks sa arvad, et me kõik oleme tegelikult kosmiliste olendite reinkarnatsioonid ja meid valitses kunagi galaktiline türant Xenu?
-Wallace: Ma tean seda oma usu kaudu. Kas sa tõesti arvad, et teadus suudab kõike seletada? Sinu usk on lihtsalt nõrk."
+> Jimmie: Joseph Smith, see läbinisti ameerika prohvet, oli blondide juuste ja siniste silmadega Jumala hääl.
+>
+> Hollie: Mis tõendid sul selle kohta on?
+>
+> Jimmie: Mul pole tõendeid vaja – mul on vaja ainult *usku*.
 
-**Selgitus:** Wallace ei esita ühtegi kehtivat põhjust oma väite toetuseks, vaid kasutab usku kui kilpi küsimuste eest. See on tegelikult kõrvalepõige, mis ei vasta küsimusele "kuidas sa seda tead?".
+**Selgitus:** Mõned usuvad, et on asju, mis on väljaspool mõistust ja loogikat. Olgu pealegi, kuid hetkel, mil me selle omaks võtame, ilma ühegi objektiivse meetodita, mis ütleks, mis on väljaspool mõistust ja miks, *on kõik lubatud* – kõike saab ära seletada, ilma et peaks midagi selgitama.
 
-### Näide #3
-"Lapsuke, sa pead minu jalgu masseerima. Sa näed selle tegevuse sügavat ja õiget tähendust ainult läbi usu silmade."
+**Näide 2:**
 
-**Selgitus:** See on ekstreemne näide sellest, kuidas usule viitamist saab kasutada mis tahes isikliku soovi või manipulatsiooni õigustamiseks, vältides igasugust ratsionaalset põhjendust.
+> Tom: Kas sa teadsid, et hinged („teetanid“) kehastuvad uuesti ja on elanud teistel planeetidel enne Maal elamist ning et Xenu oli Galaktilise Konföderatsiooni türannist valitseja?
+>
+> Mike: Ei, ma ei teadnud seda. Kust sa seda tead?
+>
+> Tom: Ma tean seda oma *usu* kaudu. Kas sa arvad, et kõike saab teada ainult teaduse abil? Sinu usk on nõrk, mu sõber.
 
-### Erand
-Sellel eksitusel puuduvad loogilised erandid. Usule viitamine on alati loogikaviga, kui seda kasutatakse faktiväite või järelduse õigustamiseks olukorras, kus puuduvad ratsionaalsed tõendid. See võib olla isiklik veendumus, kuid see ei ole kehtiv argument arutelus.
+**Selgitus:** Peaks olema ilmne, et siin ei kasutata mõistust ja loogikat, vaid „usku“. Kuigi Tomil võib õigus olla, ei esitata ikkagi ühtegi kehtivat põhjust. Probleem tekib ka *usule viitamise* ebamäärasusest. Tomi vastusega saab vastata praktiliselt igale mõeldavale küsimusele, kuid tegelikult on vastus kõrvalepõige.
 
-### Nõuanne
-Religioossetes või filosoofilistes vaidlustes jõutakse sageli punktini, kus üks pool viitab usule. Sellisel juhul on kasulik küsida: "Kas usk on usaldusväärne meetod millegi tõesuse kindlakstegemiseks?" Kui usk suudab "tõestada" kahte vastandlikku väidet (eri religioonides), siis ei saa see olla usaldusväärne tõe kriteerium.
+Püha Bingo: Sa pead mu jalgu masseerima.
+
+Tina: Miks?
+
+Püha Bingo: Mu laps, sa näed seda vastust selgelt vaid usu silmade läbi.
+
+**Erand:** Erandeid pole – *usule viitamine* on alati eksitus, kui seda kasutatakse järelduse õigustamiseks mõistuse puudumisel.
+
+**Nipp:** Ateistide ja teistide vaidlus taandub sageli usu mõistele, mõnikord alles pärast mitut tundi. Sageli on hea mõte alustada küsimusega: „Kas usk on usaldusväärne meetod asjade teadmiseks?“
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Faith." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Faith
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

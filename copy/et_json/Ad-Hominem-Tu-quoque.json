@@ -1,0 +1,24 @@
+{
+  "file": "ad-hominem-sina-ise-ka.md",
+  "title": "Ad hominem (sina ise ka)",
+  "aka": [
+    "silmakirjalikkusele viitamine",
+    "„sina ise ka“ eksitus",
+    "silmakirjalikkus",
+    "isiklik vastuolu"
+  ],
+  "description": "Väitmine, et argument on vigane, osutades sellele, et argumendi esitaja ei käitu argumendi väidetega kooskõlas.",
+  "logical_form": "Isik 1 väidab, et Y on tõene, kuid isik 1 käitub nii, nagu Y ei oleks tõene.\n\nSeega ei saa Y olla tõene.",
+  "examples": [
+    {
+      "example": "Helga: Sa ei peaks seda sööma… on teaduslikult tõestatud, et rasvased burgerid on tervisele kahjulikud.\n\nHugh: Sa sööd ise kogu aeg rasvaseid burgereid, nii et see ei saa tõsi olla.",
+      "explanation": "Ei ole oluline (vähemalt argumendi tõesusväite jaoks), kas Helga järgib oma nõuannet või mitte. Kuigi võib tunduda, et ta ei järgi oma nõuannet sellepärast, et ei usu selle tõesusse, võib asi olla ka selles, et need rasvased burgerid on lihtsalt neetult vastupandamatud."
+    },
+    {
+      "example": "Jimmy Swaggart võttis seksuaalse ebamoraalsuse vastu jõuliselt sõna, kuid abielus olles on tal olnud mitu suhet prostituutidega; seega on seksuaalne ebamoraalsus vastuvõetav.",
+      "explanation": "Tõsiasi, et Jimmy Swaggartile meeldib mõne kohaliku ettevõtliku daamiga magamistoagolfi mängida, ei ole tõend seksuaalse ebamoraalsuse kohta *üldiselt*, vaid ainult selle kohta, et *tema* on seksuaalselt ebamoraalne."
+    }
+  ],
+  "exceptions": "Kui Jimbo väidaks, et tema teod on kooskõlas seksuaalmoraaliga, oleks see argumendi väga asjakohane osa.",
+  "tips": "Jällegi, tunnista, kui sinu enesekontrolli või tahtejõu puudumine ei ole väite tõesusega kuidagi seotud. Järgnev on see, mida ma mäletan isa mulle suitsetamise kohta ütlemas (ta suitsetas alates 14. eluaastast umbes neli pakki päevas).\n\nBo, ära kunagi ole selline loll t–ra nagu mina ja ära hakka suitsetama. See on vastik harjumus, mis ma tean, et lõpuks mu tapab. Kui sa kunagi ei alusta, ei hakka sa sellest kunagi puudust tundma.\n\nMinu isa suri 69-aastaselt – kopsuvähki. Ma ei ole elus kordagi sigaretti puudutanud ega kavatse seda kunagi teha."
+}

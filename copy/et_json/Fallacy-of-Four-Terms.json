@@ -1,0 +1,21 @@
+{
+  "file": "nelja-termini-eksitus.md",
+  "title": "Nelja termini eksitus",
+  "aka": [
+    "mitmetähenduslik keskmine termin"
+  ],
+  "description": "See eksitus tekib kategoorilises süllogismis, kui süllogismil on nõutava kolme termini asemel neli (teatud mõttes ei saagi see üldse olla kategooriline süllogism!). Kui argument on sellisel kujul, on see kehtetu. Selle eksituse alla sobib ka *[mitmetähenduslikkuse eksitus](lf:Equivocation)*, sest sama terminit kasutatakse kahel eri viisil, mis teeb neli eri terminit, kuigi näib, et neid on kolm.",
+  "logical_form": "Võimalikke vorme on palju, see on üks näide:\n\nKõik X on Y.\n\nKõik A on B.\n\nSeega kõik X on B.",
+  "examples": [
+    {
+      "example": "Kõik kassid on kaslased.\n\nKõik koerad on koerlased.\n\nSeega kõik kassid on koerlased.",
+      "explanation": "Kui lisame neljanda termini kategoorilisse süllogismi, millel võib loogiliselt kehtiv olemiseks olla ainult kolm terminit, saame mõttetuse – või vähemalt kehtetu argumendi."
+    },
+    {
+      "example": "Kõik Kreeka jumalad on müütilised.\n\nKõik tänapäeva jumalad on päris.\n\nSeega kõik Kreeka jumalad on päris.",
+      "explanation": "Jällegi mõttetus. Kui eemaldame ühe termini, saame kehtiva süllogismi:\n\nKõik Kreeka jumalad on müütilised.\n\nÜkski müütiline jumal ei ole tegelikult olemas.\n\nSeega ükski Kreeka jumal ei ole tegelikult olemas."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.\n\n**Lõbus fakt:** Kreeka jumalaid ei pruugi olla olemas, aga Kreeka jogurt on küll.",
+  "tips": ""
+}

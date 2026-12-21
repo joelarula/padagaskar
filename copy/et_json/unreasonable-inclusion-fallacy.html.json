@@ -1,0 +1,24 @@
+{
+  "file": "pohjendamatu-holmamise-eksitus.md",
+  "replaces": "ebamoistlik-kaasamisviga.md",
+  "title": "Põhjendamatu hõlmamise eksitus",
+  "aka": [],
+  "description": "Katse laiendada halva mainega rühma kuulumise või negatiivse sildiga seostamise kriteeriume nii kaugele, et termini definitsioon muutub oluliselt, et hukka mõista või kriminaliseerida palju vähem pahatahtlikku või kahjulikku käitumist.",
+  "logical_form": "Isikut A süüdistatakse halvas käitumises X.\n\nRühm Y ei hõlma traditsiooniliselt halva käitumisega X isikuid.\n\nIsiku A kohta öeldakse, et ta kuulub halva käitumise X tõttu rühma Y.\n\nIsikut A süüdistatakse halvas käitumises X.\n\nSilt Y ei hõlma traditsiooniliselt halba käitumist X.\n\nIsikule A antakse halva käitumise X eest silt Y.",
+  "examples": [
+    {
+      "example": "Tony ei nõustu, et iga mustanahalist Ameerikas tuleks orjanduse ajaloo eest rahaliselt hüvitada. Seega on Tony rassist.",
+      "explanation": "Termin „rassist“ on äärmiselt halvustav termin, mida on traditsiooniliselt seostatud rassilise üleoleku uskumuste kandjatega – uskumusega, et inimese rass on teistest rassidest parem. Laiendades definitsiooni nii, et see hõlmaks „neid, kes ei nõustu teisele rassile kasulike poliitikatega“, samastame selle käitumise ekslikult sildi või rühma palju pahatahtlikumate juurtega. See mitte ainult ei iseloomusta poliitika vastast inimest põhjendamatult, vaid lahjendab ka sõna „rassist“ tähendust sinnamaani, et traditsioonilisi rassiste nähakse põhjendamatult soodsamas valguses, sest mõistet „rassism“ on laiendatud hõlmama palju vähem pahatahtlike käitumisviiside spektrit."
+    },
+    {
+      "example": "Suzie ja Patty läksid kohtingule. Patty ütles endale ja oma sõpradele, et ta ei kavatse esimesel kohtingul seksida, kuid tegi seda siiski, sest hetk haaras ta kaasa. Järgmisel päeval ütles Patty, et Suzie oli väga võrgutav ja Patty ei suutnud tema lähenemistele vastu panna. Patty sõbrad veenavad teda, et teda vägistati.",
+      "explanation": "Patty sõprade eesmärk oli Pattyle kaasa tunda. Nad tegid seda, andes talle ohvri staatuse ja kriminaliseerides Suzie käitumise, pidades Suzie't põhjendamatult „vägistajaks“. Kui Suzie käitumist aktsepteeritaks üldiselt „vägistamisena“, oleks definitsioon radikaalselt muutunud, mis mitte ainult ei alanda „traditsioonilise“ vägistamise ohvreid, seostades neid nendega, keda nende kohtingukaaslane võrgutas, vaid ajab ka tegelikud vägistajad segi nendega, kes on lihtsalt võrgutavad."
+    },
+    {
+      "example": "Ricardo sõi lõunaks hamburgeri. Antonio, Ricardo vegaanist sõber, väidab, et ta on mõrvar.",
+      "explanation": "„Mõrv“ on traditsiooniliselt defineeritud kui teise inimese ebaseaduslik tapmine. Lehm ei ole inimene, lehma tapmine ei ole ebaseaduslik ja Ricardo ei tapnud lehma, keda ta sõi. On põhjendamatu panna Ricardo, mees, kes sõi hamburgeri, samasse kategooriasse Jeffrey Dahmeriga, mehega, kes sõi oma tapetud inimohvreid. Antonio kasutab terminit „mõrvar“ eksliku katsena seostada Ricardo käitumisega sarnast pahatahtlikkuse taset."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

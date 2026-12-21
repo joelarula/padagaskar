@@ -8,34 +8,34 @@ keel: "eesti"
 
 # Ebaoluline põhjus
 
-(tuntud ka kui: ebaoluline eksitus, tõeline, kuid tähtsusetu põhjus, ebapiisav põhjus)
+(tuntud ka kui: ebaolulise eksitus, tõeline, kuid ebaoluline põhjus, ebapiisav põhjus)
 
-inglise (also known as: fallacy of insignificant, genuine but insignificant cause, insufficient cause)
+*Ingliskeelsed nimetused: Insignificant Cause, fallacy of insignificant, genuine but insignificant cause, insufficient cause*
 
 **Kirjeldus:**
-Seletus, mis toob ainsa põhjusena esile ühe väiksema teguri mitmest, mis aitasid kaasa. See eksitus esineb ka siis, kui soovitakse selgitust ja antud selgitus ei ole juhtumi täielikuks selgitamiseks piisav, kuid see edastatakse justkui piisavaks.
+Seletus, mis esitab ühe väikese teguri mitme kaasa aidanud teguri seast ainsa põhjusena. See eksitus esineb ka siis, kui palutakse seletust ja antud seletus ei ole piisav, et juhtunut täielikult seletada, kuid seda esitatakse nii, nagu oleks see piisav.
 
 **Loogiline vorm:**
 
-* Faktorid A, B ja C põhjustasid X.
-* Väidetavalt põhjustas X-i faktor A, kõige vähem oluline tegur.
+Tegurid A, B ja C põhjustasid X-i.
+
+Väidetakse, et X-i põhjustas tegur A, kõige vähem oluline tegur.
 
 **Näide 1:**
 
-> Billy mõrvas kõik need inimesed, sest ma peksasin teda, kui ta oli laps.
+> Billy mõrvas kõik need inimesed, sest ma andsin talle lapsena kere peale.
 
-**Selgitus:** Eeldades, et löömine aitas kaasa Billy mõrvarlikule käitumisele täiskasvanuna (mis on väga nõrk eeldus), on selle müümine põhjusena äärmiselt ekslik.
+**Selgitus:** Isegi kui eeldada, et kerepeksmine aitas kaasa Billy mõrvarlikule käitumisele täiskasvanuna (mis on väga nõrk eeldus), on selle põhjusena esitamine äärmiselt ekslik.
 
 **Näide 2:**
 
-> Põhjus, miks Donald Trump valituks osutus, oli see, et liberaalid viisid poliitilise korrektsuse liiga kaugele.
+> Donald Trump valiti sellepärast, et liberaalid viisid poliitilise korrektsuse liiale.
 
-**Selgitus:** Eeldades, et liberaalid viisid poliitilise korrektsuse liiga kaugele ja see avaldas valijatele Donald Trumpi kasuks teatud mõju, on alusetu väita, et see oli tema võidu "põhjus".
+**Selgitus:** Isegi kui eeldada, et liberaalid viisid poliitilise korrektsuse liiale ja see mõjutas valijaid mõnevõrra Donald Trumpi kasuks, on põhjendamatu väita, et see oli tema võidu „põhjus“.
 
-**Erand:** Väga sageli võivad põhjused olla "ebaolulised", kuna need ei tundu põhjuse tähendust arvestades piisavalt tähendusrikkad. See on * *[vandenõuteooria](https://www.logicallyfallacious.com/logicalfallacies/Conspiracy-Theory)* eksituse* üks peamisi tõukejõude. Näiteks üksik püssimees tundub John F. Kennedy surma tähtsusetu põhjusena. See on meie eelarvamus tööl, kus soovime olulisi põhjusi oluliste tagajärgede jaoks. "Ebaoluline" viitab selle eksituse kontekstis pigem "ebaolulisele, et põhjust piisavalt arvesse võtta" kui "tähenduslikult ebaolulisele".
+**Erand:** Väga sageli võivad põhjused olla „ebaolulised“ selles mõttes, et need ei tundu tagajärje tähendust arvestades piisavalt tähenduslikud. See on üks *[vandenõuteooria](vandenouteooria.md)* eksituse peamisi tõukejõude. Näiteks üksik relvamees tundub John F. Kennedy surma ebaolulise põhjusena. See on meie kallutatus, mis tahab oluliste tagajärgede jaoks olulisi põhjusi. „Ebaoluline“ tähendab selle eksituse kontekstis „ebapiisav, et põhjust adekvaatselt seletada“, mitte „tähenduselt ebaoluline“.
 
-**Nipp:** Põhjusliku seose tuvastamine on väga raske. Olge juhusliku vestluse põhjuslikkuse väidetest väga väsinud.
+**Nipp:** Põhjuslikkuse kindlakstegemine on väga raske. Ole igapäevavestluses esitatud põhjuslikkuse väidete suhtes väga ettevaatlik.
 
 **Viited:**
 - This a logical fallacy frequently used on the Internet. No academic sources could be found.
-

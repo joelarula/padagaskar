@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Emotion"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Emotion"
 loogikavea_nimi: "Emotsioonidele rõhumise eksitus"
 ingliskeelne_nimi: "Appeal to Emotion"
 keel: "eesti"
@@ -7,33 +8,36 @@ keel: "eesti"
 
 # Emotsioonidele rõhumise eksitus
 
-(tuntud ka kui: patosele viitamine, argument emotsiooniga, mängimine tunnetel, emotsionaalne apellatsioon, "laste nimel")
+(tuntud ka kui: paatosele viitamine, kirglikkusega argumenteerimine, tunnetel mängimine, emotsionaalne üleskutse, „laste nimel“)
+
+*Ingliskeelsed nimetused: Appeal to Emotion, appeal to pathos, argument by vehemence, playing on emotions, emotional appeal, for the children*
 
 **Kirjeldus:**
-See on üldine kategooria loogikavigu, kus emotsiooni kasutatakse loogika asemel, et püüda vaidlus võita. Tegemist on manipulatsiooniga, mis asendab kehtiva loogika emotsiooniga.
+See on paljude eksituste üldkategooria, mis kasutavad vaidluse võitmise katses mõistuse asemel emotsioone. See on manipuleerimise liik, mida kasutatakse kehtiva loogika asemel.
 
-On mitmeid spetsiifilisi emotsionaalseid eksitusi, mis on laialt levinud ja käsitletud eraldi. Kuid pea meeles: igast emotsioonist saab teha eksituse, kui sellele eelneb "viitamine" ja seda kasutatakse põhjenduse asemel.
+On mitmeid spetsiifiliselt emotsionaalseid eksitusi, mida ma nende laia leviku tõttu käsitlen selles raamatus eraldi. Kuid pea meeles, et võid võtta mis tahes emotsiooni, panna selle ette „viitamine“ ja oledki loonud uue eksituse – kuid definitsiooni järgi peab emotsiooni kasutama järelduse toetamiseks kehtiva põhjuse asemel.
 
 **Loogiline vorm:**
 
-* Väide X esitatakse ilma tõenditeta.
-* Tõendite asemel kasutatakse emotsiooni, et veenda kuulajat, et X on tõene.
+Väide X esitatakse ilma tõenditeta.
+
+Tõendite asemel kasutatakse emotsiooni, et veenda vestluskaaslast, et X on tõene.
 
 **Näide 1:**
 
-> Elektriliinid põhjustavad vähki. Ma kohtasin väikest poissi, kes elas elektriliinist 20 miili kaugusel ja kellel oli vähk. Ta vaatas mulle otsa ja ütles nõrga häälega: "Palun tee kõik, et teised lapsed ei peaks seda läbi elama, mida mina." Seetõttu kutsun teid üles hääletama selle seaduse poolt, mis nõuab kõigi elektriliinide asendamist ahvidega, kes jooksevad ratastel.
+> Elektriliinid põhjustavad vähki. Ma kohtasin väikest vähihaiget poissi, kes elas elektriliinist vaid 20 miili kaugusel, ja ta vaatas mulle silma ning ütles nõrga häälega: „Palun tee kõik, mis suudad, et teised lapsed ei peaks läbi elama seda, mida mina läbi elan.“ Ma kutsun teid üles hääletama selle eelnõu poolt, millega kõik elektriliinid maha võetakse ja asendatakse jooksulintidel jooksvate ahvidega.
 
-**Selgitus:** Näites on väide, emotsionaalne apellatsioon ja üleskutse tegutsemiseks – kuid tõendeid pole. Lugu väikesest poisist võib liigutada, kuid see ei tõesta väidet ega õigusta järeldust.
+**Selgitus:** Pane tähele näite vormi: väide, emotsionaalne üleskutse, tegutsemisnõue (järeldus) – mitte kusagil ei esitata mingeid tõendeid. Me kõik võime pisaraid valada vähihaige väikese poisi kujutluspildi üle, kes muretseb teiste pärast, selle asemel et iseennast haletseda, kuid sellel pole väite ega järeldusega mingit pistmist.
 
 **Näide 2:**
 
-> Peavad olema objektiivsed õigused ja valed universumis. Kui ei oleks, kuidas saaks keegi öelda, et beebide piinamine lõbu pärast võiks kunagi olla õige?
+> Universumis peavad olema objektiivne õige ja väär. Kui ei ole, kuidas saad sa siis üldse öelda, et beebide lõbu pärast piinamine võiks kunagi õige olla?
 
-**Selgitus:** Mõte beebide piinamisest tekitab tugevaid negatiivseid tundeid. Argument seob järelduse (et on olemas objektiivne moraal) emotsionaalse reaktsiooniga, kuid tunded ei asenda objektiivset põhjendust.
+**Selgitus:** Mõte inimestest, kes piinavad beebisid lõbu pärast, toob kohe esile ebameeldivaid kujutluspilte (terve mõistusega inimestel). Tegelik (vihjatud) argument on, et on olemas objektiivne (universaalne) õige ja väär (moraal). Argument on sõnastatud nii, et see seob argumendi järelduse (et on olemas objektiivne moraal) ideega, et beebide lõbu pärast piinamine on väär (see on ka *[non sequitur](non-sequitur.md)*-eksitus). Ükskõik mida me isiklikult mingist kohutavast teost arvame, ei ole meie tunded kehtiv asendus objektiivsele põhjusele, *miks* see tegu on kohutav.
 
-**Erandid:** Emotsioonidele viitamine on veenmise seisukohalt võimas ja vajalik tehnika. Oleme emotsionaalsed olendid ning sageli teeme otsuseid ja kujundame uskumusi emotsioonide põhjal, kuigi loogika ja mõistus võiksid viia teistsuguse tulemuseni. Kui emotsioonidele viitamine toetab ratsionaalset argumenti, on see täiesti kehtiv ja oskuslik suhtlemisvõte.
+**Erand:** Emotsioonidele rõhumine on veenmisel väga võimas ja vajalik võte. Me oleme emotsionaalsed olendid; seetõttu teeme sageli otsuseid ja kujundame uskumusi ekslikult emotsioonide põhjal, kuigi mõistus ja loogika ütlevad meile muud. Kuid emotsioonidele rõhumise kasutamine ratsionaalsete ja loogiliste argumentide toetuseks ei ole mitte ainult kehtiv, vaid ka oskus, mis on praktiliselt igal suurel suhtlejal.
 
-**Nipp:** Kõnetades nii mõistust kui südant, veenad kõige rohkem inimesi.
+**Nipp:** Pöördudes nii aju kui ka südame poole, veenad kõige suuremat hulka inimesi.
 
 **Viited:**
-- Brinton, A. (1988). Pathos and the “Appeal to Emotion”: An Aristotelian Analysis. History of Philosophy Quarterly, 5(3), 207–219.
+- Brinton, A. (1988). Pathos and the “Appeal to Emotion”: An Aristotelian Analysis. *History of Philosophy Quarterly*, *5*(3), 207–219.

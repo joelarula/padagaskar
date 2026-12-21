@@ -1,0 +1,25 @@
+{
+  "file": "emotsioonidele-rohumise-eksitus.md",
+  "title": "Emotsioonidele rõhumise eksitus",
+  "aka": [
+    "paatosele viitamine",
+    "kirglikkusega argumenteerimine",
+    "tunnetel mängimine",
+    "emotsionaalne üleskutse",
+    "„laste nimel“"
+  ],
+  "description": "See on paljude eksituste üldkategooria, mis kasutavad vaidluse võitmise katses mõistuse asemel emotsioone. See on manipuleerimise liik, mida kasutatakse kehtiva loogika asemel.\n\nOn mitmeid spetsiifiliselt emotsionaalseid eksitusi, mida ma nende laia leviku tõttu käsitlen selles raamatus eraldi. Kuid pea meeles, et võid võtta mis tahes emotsiooni, panna selle ette „viitamine“ ja oledki loonud uue eksituse – kuid definitsiooni järgi peab emotsiooni kasutama järelduse toetamiseks kehtiva põhjuse asemel.",
+  "logical_form": "Väide X esitatakse ilma tõenditeta.\n\nTõendite asemel kasutatakse emotsiooni, et veenda vestluskaaslast, et X on tõene.",
+  "examples": [
+    {
+      "example": "Elektriliinid põhjustavad vähki. Ma kohtasin väikest vähihaiget poissi, kes elas elektriliinist vaid 20 miili kaugusel, ja ta vaatas mulle silma ning ütles nõrga häälega: „Palun tee kõik, mis suudad, et teised lapsed ei peaks läbi elama seda, mida mina läbi elan.“ Ma kutsun teid üles hääletama selle eelnõu poolt, millega kõik elektriliinid maha võetakse ja asendatakse jooksulintidel jooksvate ahvidega.",
+      "explanation": "Pane tähele näite vormi: väide, emotsionaalne üleskutse, tegutsemisnõue (järeldus) – mitte kusagil ei esitata mingeid tõendeid. Me kõik võime pisaraid valada vähihaige väikese poisi kujutluspildi üle, kes muretseb teiste pärast, selle asemel et iseennast haletseda, kuid sellel pole väite ega järeldusega mingit pistmist."
+    },
+    {
+      "example": "Universumis peavad olema objektiivne õige ja väär. Kui ei ole, kuidas saad sa siis üldse öelda, et beebide lõbu pärast piinamine võiks kunagi õige olla?",
+      "explanation": "Mõte inimestest, kes piinavad beebisid lõbu pärast, toob kohe esile ebameeldivaid kujutluspilte (terve mõistusega inimestel). Tegelik (vihjatud) argument on, et on olemas objektiivne (universaalne) õige ja väär (moraal). Argument on sõnastatud nii, et see seob argumendi järelduse (et on olemas objektiivne moraal) ideega, et beebide lõbu pärast piinamine on väär (see on ka *[non sequitur](https://www.logicallyfallacious.com/logicalfallacies/Non-Sequitur)*-eksitus). Ükskõik mida me isiklikult mingist kohutavast teost arvame, ei ole meie tunded kehtiv asendus objektiivsele põhjusele, *miks* see tegu on kohutav."
+    }
+  ],
+  "exceptions": "Emotsioonidele rõhumine on veenmisel väga võimas ja vajalik võte. Me oleme emotsionaalsed olendid; seetõttu teeme sageli otsuseid ja kujundame uskumusi ekslikult emotsioonide põhjal, kuigi mõistus ja loogika ütlevad meile muud. Kuid emotsioonidele rõhumise kasutamine ratsionaalsete ja loogiliste argumentide toetuseks ei ole mitte ainult kehtiv, vaid ka oskus, mis on praktiliselt igal suurel suhtlejal.",
+  "tips": "Pöördudes nii aju kui ka südame poole, veenad kõige suuremat hulka inimesi."
+}

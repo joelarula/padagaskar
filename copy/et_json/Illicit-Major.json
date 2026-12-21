@@ -1,0 +1,23 @@
+{
+  "file": "suurema-termini-lubamatu-jaotus.md",
+  "replaces": "ebaseaduslik-major.md",
+  "title": "Suurema termini lubamatu jaotus",
+  "aka": [
+    "suurema termini lubamatu protsess",
+    "lubamatu suurem termin"
+  ],
+  "description": "Mis tahes *kategoorilise süllogismi* vorm, milles suurem termin on järelduses jaotatud, kuid suuremas eelduses mitte.",
+  "logical_form": "Kõik A on B.\n\nÜkski C ei ole A.\n\nSeega ükski C ei ole B.",
+  "examples": [
+    {
+      "example": "Kõik hot-dogid on kiirtoit.\n\nÜkski hamburger ei ole hot-dog.\n\nSeega ükski hamburger ei ole kiirtoit.",
+      "explanation": "Meie näites on suurem termin „kiirtoit“, sest see termin esineb suuremas eelduses (esimeses eelduses) predikaadina ja järelduses. Sellel positsioonil on see „jaotamata“."
+    },
+    {
+      "example": "Kõik Jim Carrey filmid on naljakad.\n\nÜkski õudusfilm ei ole Jim Carrey film.\n\nSeega ükski õudusfilm ei ole naljakas.",
+      "explanation": "Meie näites on suurem termin „naljakas“, sest see termin esineb suuremas eelduses (esimeses eelduses) predikaadina ja järelduses. Sellel positsioonil on see „jaotamata“."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.",
+  "tips": "Kui sa pole kindel, kas süllogism on ekslik või mitte, asenda süllogismi elemente järjest teistega. Kui süllogism vastab vormile, kuid ei ole ilmselgelt mõttekas, tead, et see on ekslik."
+}

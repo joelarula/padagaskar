@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-False-Authority"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-from-False-Authority"
 loogikavea_nimi: "Vale autoriteedi eksitus"
 ingliskeelne_nimi: "Argument from False Authority"
 keel: "eesti"
@@ -7,34 +8,40 @@ keel: "eesti"
 
 # Vale autoriteedi eksitus
 
-Loogikaviga, mis tekib siis, kui väite toetuseks tuuakse autoriteet või ekspert, kelle pädevusvaldkond ei kattu arutatava teemaga. See on katse jätta muljet väite usaldusväärsusest, kasutades ära inimese üldist mainet või tiitlit vales kontekstis.
+*Ingliskeelne nimetus: Argument from False Authority*
 
-See erineb [autoriteedile viitamise eksitusest](autoriteedile-viitamise-eksitus.md) selle poolest, et siin on autoriteet ise "vale" ehk asjakohatu antud küsimuses.
+**Kirjeldus:**
+Kui väite esitajat esitletakse eksperdina, keda tuleks usaldada, kuigi tema asjatundlikkus ei ole arutatavas valdkonnas.
 
-Tuntud ka kui: *väärautoriteedi argument*, *asjakohatu autoriteet*.
+**Loogiline vorm:**
 
-### Loogiline vorm
+Ekspert A avaldab oma seisukoha küsimuses B.
 
-Ekspert A avaldab arvamust teema B kohta.
-Eksperdi A eriala ja pädevus on teemast B kaugel või sellega mitteseotud.
-Eksperdi A arvamus mõjutab inimeste suhtumist teemasse B ja seda peetakse tõeseks.
+Eksperdi A asjatundlikkuse valdkonnal on küsimusega B vähe või üldse mitte midagi pistmist.
 
-### Näide #1
-"Dr. Tamm, kes on tuntud ja tunnustatud psühholoog, väidab oma uues telesaates, et kohviklistiir on tõeline 'nooruse allikas'. Järelikult peab see tervisele kasulik olema!"
+Eksperdi A arvamus mõjutab seda, mida inimesed küsimusest B arvavad.
 
-**Selgitus:** Isegi kui Dr. Tamm on suurepärane psühholoog, ei tähenda see, et tal on meditsiiniline pädevus anda nõu soolestiku tervise või füsioloogia kohta. Tema autoriteedi laiendamine psühholoogiast kaugeleulatuvale meditsiinilisele protseduurile on loogiliselt vigane.
+**Näide 1:**
 
-### Näide #2
-"Minu raamatupidaja ütles, et järgmise kolme kuu jooksul vahetub riigi valitsus ja peaminister astub tagasi. Me peaksime seda prognoosi väga tõsiselt võtma!"
+> Dr Dean, teleri kuumim uus psühholoog, ütleb, et kohviklistiirid on „nooruse allikas“. Too mulle see kohviklistiir!
 
-**Selgitus:** Raamatupidaja on ekspert finantsküsimustes, kuid see ei tähenda, et tal on siseinfot poliitiliste protsesside kohta või asjatundlikkust riigiõiguses. Tema arvamus poliitika kohta ei ole autoriteetsem kui kellegi teise oma, välja arvatud juhul, kui tal on selleks eraldiseisev pädevus.
+**Selgitus:** Isegi kui eeldada, et dr Dean on tõepoolest litsentseeritud psühholoog, ei anna see talle pädevust anda nõu psühholoogiaga mitteseotud küsimustes, nagu kohviklistiirid. Tema asjatundlikkuse laiendamine psühholoogialt jämesoole küsimustele on eksitus.
 
-### Erand
-Inimesed võivad olla eksperdid mitmes valdkonnas korraga. See, et keegi on tunnustatud ühel alal, ei välista automaatselt tema asjatundlikkust teisel alal. Viga tekib siis, kui eeldame tõesust *ainult* ühe valdkonna tiitli põhjal teises valdkonnas. Samuti võib patentiametnik olla teoreetilise füüsika geenius (nagu Albert Einstein), kuid tema väiteid peab saama kontrollida sõltumatult.
+**Näide 2:**
 
-### Nõuanne
-Kontrolli alati, kas viidatud autoriteedi pädevus on arutatava teemaga otseselt seotud. Ole eriti tähelepanelik kuulsuste (näitlejad, lauljad, sotsiaalmeedia suunamudijad) soovituste suhtes – nende tuntus ei tähenda asjatundlikkust teaduses, meditsiinis ega poliitikas.
+> Minu raamatupidaja ütleb, et järgmise 90 päeva jooksul pannakse president ametist tagandamise menetluse alla! Seega peaksime seda väidet tõsiselt võtma!
+
+**Selgitus:** Kui raamatupidajal pole presidendiameti kohta mingit siseinfot, on tema raamatupidamisalasel asjatundlikkusel vähe pistmist praeguse administratsiooni, poliitika ja konstitutsioonilise õigusega.
+
+**Näide (Eesti):**
+
+> „Minu raamatupidaja ütles, et järgmise kolme kuu jooksul vahetub riigi valitsus ja peaminister astub tagasi. Me peaksime seda prognoosi väga tõsiselt võtma!“
+
+**Selgitus:** Näite 2 eestipärane variant: raamatupidaja on ekspert finantsküsimustes, kuid see ei tähenda, et tal on siseinfot poliitiliste protsesside kohta või asjatundlikkust riigiõiguses.
+
+**Erand:** Ära suru inimesi kindlate asjatundlikkuse valdkondade lahtritesse. Arst võib olla ka õmblemise ekspert. Lendõngitseja võib olla ka õigusekspert. Ja patendiametnik võib olla ka kvantmehaanika ekspert.
+
+**Nipp:** Saa millegi eksperdiks.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument from False Authority." https://www.logicallyfallacious.com/logicalfallacies/Argument-from-False-Authority
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -1,0 +1,25 @@
+{
+  "file": "vale-autoriteedi-eksitus.md",
+  "title": "Vale autoriteedi eksitus",
+  "aka": [],
+  "description": "Kui väite esitajat esitletakse eksperdina, keda tuleks usaldada, kuigi tema asjatundlikkus ei ole arutatavas valdkonnas.",
+  "logical_form": "Ekspert A avaldab oma seisukoha küsimuses B.\n\nEksperdi A asjatundlikkuse valdkonnal on küsimusega B vähe või üldse mitte midagi pistmist.\n\nEksperdi A arvamus mõjutab seda, mida inimesed küsimusest B arvavad.",
+  "examples": [
+    {
+      "example": "Dr Dean, teleri kuumim uus psühholoog, ütleb, et kohviklistiirid on „nooruse allikas“. Too mulle see kohviklistiir!",
+      "explanation": "Isegi kui eeldada, et dr Dean on tõepoolest litsentseeritud psühholoog, ei anna see talle pädevust anda nõu psühholoogiaga mitteseotud küsimustes, nagu kohviklistiirid. Tema asjatundlikkuse laiendamine psühholoogialt jämesoole küsimustele on eksitus."
+    },
+    {
+      "example": "Minu raamatupidaja ütleb, et järgmise 90 päeva jooksul pannakse president ametist tagandamise menetluse alla! Seega peaksime seda väidet tõsiselt võtma!",
+      "explanation": "Kui raamatupidajal pole presidendiameti kohta mingit siseinfot, on tema raamatupidamisalasel asjatundlikkusel vähe pistmist praeguse administratsiooni, poliitika ja konstitutsioonilise õigusega."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "„Minu raamatupidaja ütles, et järgmise kolme kuu jooksul vahetub riigi valitsus ja peaminister astub tagasi. Me peaksime seda prognoosi väga tõsiselt võtma!“",
+      "explanation": "Näite 2 eestipärane variant: raamatupidaja on ekspert finantsküsimustes, kuid see ei tähenda, et tal on siseinfot poliitiliste protsesside kohta või asjatundlikkust riigiõiguses."
+    }
+  ],
+  "exceptions": "Ära suru inimesi kindlate asjatundlikkuse valdkondade lahtritesse. Arst võib olla ka õmblemise ekspert. Lendõngitseja võib olla ka õigusekspert. Ja patendiametnik võib olla ka kvantmehaanika ekspert.",
+  "tips": "Saa millegi eksperdiks."
+}

@@ -1,0 +1,22 @@
+{
+  "file": "puuduvate-andmete-eksitus.md",
+  "replaces": "puuduvad-andmevead.md",
+  "title": "Puuduvate andmete eksitus",
+  "aka": [
+    "puuduva info eksitus"
+  ],
+  "description": "Keeldumine tunnistamast oma teadmatust hüpoteesi ja/või järelduse suhtes ning selle asemel kindel nõudmine, et su teadmatus on seotud puuduvate andmetega, mis kinnitavad nii hüpoteesi kui ka järeldust.",
+  "logical_form": "Esitatakse hüpotees H.\n\nTuuakse välja saatuslik viga F.\n\nSelle asemel et hüpoteesi andmetega vastavusse viia, eeldatakse lihtsalt, et peavad puuduma andmed, mis vea F kõrvaldavad.",
+  "examples": [
+    {
+      "example": "Jeremy: Diet Cosie Cola joomine pöörab meestüüpi kiilaspäisuse tagasi.\n\nRick: Seda pole kunagi teaduslikult kindlaks tehtud.\n\nJeremy: Sellepärast, et seda tuleb segada veel ühe koostisosaga.\n\nRick: Milline see on…?\n\nJeremy: Seda pole veel leitud.",
+      "explanation": "Jeremy eeldab, et teooria on õige, tuginedes mingitele tundmatutele puuduvatele andmetele (salajane koostisosa), selle asemel et tunnistada, et kogu teooria on kehtetu."
+    },
+    {
+      "example": "Gil: Teadlastel pole aimugi, milleks pimesool on, sest nad keelduvad tunnistamast, et selle funktsioon on olla inimeste selgeltnägemisvõime allikas, mida me oleme unustanud kasutada.\n\nJohn: Tegelikult teavad teadlased nüüd, et pimesool täidab olulist rolli lootel ja noortel täiskasvanutel. See on hästi dokumenteeritud ja empiiriliselt testitud.\n\nGil: See ei tähenda, et see ei ole endiselt selgeltnägemisvõime allikas – seda lihtsalt ei ole veel testitud.",
+      "explanation": "Hüpoteesi vea eest kaitsmiseks eeldatakse ilma tõenditeta, et vastus on olemas, kuid jääb väljapoole praegust teaduslikku mõistmist."
+    }
+  ],
+  "exceptions": "Kui andmed on olemas, eriti kui need on empiiriliselt kinnitatud, kuid sa lihtsalt ei tea, mis need on, on vastuvõetav jääda oma hüpoteesi juurde ja tunnistada, et sa ei tea puuduvaid andmeid peast, kuid saad need hankida. Näiteks:\n\n*John: Torino surilina leiti palju aastaid tagasi. See on füüsiline tõend, et Jeesus oli olemas.*\n\n*Gil: Tead, John, selle autentsuse vastu on palju tõendeid.*\n\n*John: Jah? Mis täpsemalt?*\n\n*Gil: Ausalt öeldes ei mäleta ma üksikasju peast, aga ma saan sulle koju jõudes e-kirja saata.*",
+  "tips": "Mõtle *puuduvate andmete eksitusele* nagu sellele, kui sul on neli kuningliku mastirea kaarti ja teise masti seitse. Sul ei ole kuninglikku mastirida; tegelikult on sul sisuliselt väärtusetu käsi. Erinevus on selles, et täieliku kaardipaki puhul me teame, et kuningliku mastirea lõpetav kaart on olemas."
+}

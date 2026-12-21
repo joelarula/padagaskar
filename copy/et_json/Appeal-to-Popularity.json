@@ -1,0 +1,20 @@
+{
+  "file": "populaarsusele-viitamise-eksitus.md",
+  "replaces": "populaarsuse-poole-poordumine.md",
+  "title": "Populaarsusele viitamise eksitus",
+  "aka": [],
+  "description": "Väite või seisukoha populaarsuse kasutamine tõendina selle tõesuse kohta. Seda eksitust on väga raske märgata, sest „terve mõistus“ ütleb meile, et kui miski on populaarne, peab see olema hea, tõene või kehtiv. Nii see aga ei ole – eriti ühiskonnas, kus populaarsust saab osta nutika turunduse, sotsiaalse ja poliitilise mõjuvõimu ning rahaga.",
+  "logical_form": "Kõik teevad X-i.\n\nSeega peab X olema õige tegu.",
+  "examples": [
+    {
+      "example": "Mormonism on tänapäeval üks kiiremini kasvavaid kristluse harusid, nii et kogu see lugu Joseph Smithist, kes sai kuldplaadid, mis kahjuks taevasse tagasi kadusid, peab olema tõsi!",
+      "explanation": "Mormonism tõepoolest kasvab kiiresti, kuid see fakt ei tõesta kuidagi mormoonide usuväiteid."
+    },
+    {
+      "example": "2005. aasta Gallupi küsitluse kohaselt usub hinnanguliselt 25% üle 18-aastastest ameeriklastest astroloogiasse ehk sellesse, et tähtede ja planeetide asend võib mõjutada inimeste elu. See on umbes 75 000 000 inimest. Järelikult peab astroloogias olema mingi tõetera!",
+      "explanation": "Ei, astroloogiausu populaarsus ei ole seotud astroloogiliste väidete tõesusega. Uskumused on sageli *kultuurimeemid*, mis kanduvad inimeselt inimesele edasi paljude muude tegurite kui tõe tõttu."
+    }
+  ],
+  "exceptions": "Kui väide puudutab populaarsust ennast või mõnda omadust, mis tuleneb otseselt populaarsusest.\n\nInimestele näib film *Shawshanki lunastus* väga meeldivat. Tegelikult on see vaatajate hinnangute põhjal praegu IMDB.com-is 1. kohal.",
+  "tips": "Väldi seda eksitust nii, nagu väldiksid suudlust vanatädilt, kelle huulel on suur herpesevill."
+}

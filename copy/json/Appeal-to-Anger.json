@@ -9,7 +9,7 @@
     "etc."
   ],
   "description": "When the emotions of anger, hatred, or rage are substituted for evidence in an argument.",
-  "logical_form": "",
+  "logical_form": "Person 1 claims that X is true.\n\nPerson 1 is outraged.\n\nTherefore, X is true.\n\nClaim A is made.\n\nYou are outraged by claim A.\n\nTherefore, claim A is true/false.",
   "examples": [
     {
       "number": 1,

@@ -1,0 +1,27 @@
+{
+  "file": "eitavate-eelduste-eksitus.md",
+  "replaces": "eksklusiivsed-ruumid.md",
+  "title": "Eitavate eelduste eksitus",
+  "aka": [
+    "välistavate eelduste eksitus",
+    "kahe eitava eelduse eksitus"
+  ],
+  "description": "Standardkujul kategooriline süllogism, millel on kaks eitavat eeldust kas kujul „ükski X ei ole Y“ või „mõned X ei ole Y“.",
+  "logical_form": "Ükski X ei ole Y.\n\nMõned Y ei ole Z.\n\nSeega mõned Z ei ole X.\n\nÜkski X ei ole Y.\n\nÜkski Y ei ole Z.\n\nSeega ükski Z ei ole X.",
+  "examples": [
+    {
+      "example": "Ükski känguru ei ole MMA-võitleja.\n\nMõned MMA-võitlejad ei ole mormoonid.\n\nSeega mõned mormoonid ei ole kängurud.",
+      "explanation": ""
+    },
+    {
+      "example": "Ükski loom ei ole putukas.\n\nMõned putukad ei ole koerad.\n\nSeega mõned koerad ei ole loomad.",
+      "explanation": ""
+    },
+    {
+      "example": "Ükski loom ei ole putukas.\n\nÜkski putukas ei ole koer.\n\nSeega ükski koer ei ole loom.",
+      "explanation": "Pea meeles, miks eksitused on nii ohtlikud: sest nad näivad hea arutlusena. Näite 1 järeldus on mõistlik, kuid see ei järeldu loogiliselt – argument on kehtetu. Kahe esimese eelduse põhjal ei ole mingit loogilist võimalust seda järeldust tuletada. Vaata nüüd näiteid 2 ja 3. Kasutame argumendi sama loogilist vormi ja teeme sama eksituse, kuid termineid muutes on palju selgem, et kusagil läks midagi valesti – ja nii see ka oli. Seda tüüpi argumendil, *kategoorilisel süllogismil*, ei saa olla kahte eitavat eeldust, kui ta peab jääma kehtivaks.\n\nAinuüksi see, et järeldus näib tõene, ei tähenda, et argument on kehtiv (või mitteformaalse argumendi puhul tugev)."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.",
+  "tips": "Õpi formaalsete eksituste vorme ära tundma ja sa märkad kehtetuid formaalseid argumente kergesti."
+}

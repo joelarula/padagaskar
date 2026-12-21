@@ -1,0 +1,23 @@
+{
+  "file": "vaiksema-termini-lubamatu-jaotus.md",
+  "replaces": "ebaseaduslik-alaealine.md",
+  "title": "Väiksema termini lubamatu jaotus",
+  "aka": [
+    "väiksema termini lubamatu protsess",
+    "lubamatu väiksem termin"
+  ],
+  "description": "Mis tahes *kategoorilise süllogismi* vorm, milles väiksem termin on järelduses jaotatud, kuid väiksemas eelduses mitte.",
+  "logical_form": "Kõik A on B.\n\nKõik B on C.\n\nSeega kõik C on A.",
+  "examples": [
+    {
+      "example": "Kõik katoliiklased on kristlased.\n\nKõik kristlased on Jeesuse armastajad.\n\nSeega kõik Jeesuse armastajad on katoliiklased.",
+      "explanation": "Meie näites on väiksem termin „Jeesuse armastajad“, sest see termin esineb väiksemas eelduses (teises eelduses) predikaadina ja järelduses. Sellel positsioonil on see „jaotamata“."
+    },
+    {
+      "example": "Kõik Paul Newmani filmid on suurepärased.\n\nKõik suurepärased filmid on Oscari võitjad.\n\nSeega kõik Oscari võitjad on Paul Newmani filmid.",
+      "explanation": "Meie näites on väiksem termin „Oscari võitjad“, sest see termin esineb väiksemas eelduses (teises eelduses) predikaadina ja järelduses. Sellel positsioonil on see „jaotamata“."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.\n\n**Lõbus fakt:** Katoliku piiblis on 73 raamatut, protestantlikus piiblis ainult 66.",
+  "tips": ""
+}

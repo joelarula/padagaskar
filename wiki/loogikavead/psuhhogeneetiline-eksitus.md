@@ -8,39 +8,42 @@ keel: "eesti"
 
 # Psühhogeneetiline eksitus
 
+*Ingliskeelne nimetus: Psychogenetic Fallacy*
+
 **Kirjeldus:**
-Järeldades mõnda psühholoogilist põhjust, miks argument esitatakse, siis eeldades, et see on kehtetu.
+Mingi psühholoogilise põhjuse tuletamine, miks argument esitatakse, ja selle tulemusel eeldamine, et argument on kehtetu.
 
 **Loogiline vorm:**
 
-* Isik 1 esitab argumendi X.
-* Isik 1 väitis X psühholoogilise põhjuse Y tõttu.
-* Seega X ei vasta tõele.
+Isik 1 esitab argumendi X.
+
+Isik 1 esitas argumendi X psühholoogilise põhjuse Y tõttu.
+
+Seega ei ole X tõene.
 
 **Näide 1:**
 
-> George: Mees, need tüdrukud suitsetavad kuumalt!
-> 
-> Derek: Ei, nad ei ole. Olete cheerleader-efekti ohver. Kui tüdrukud on rühmas koos, näeb iga tüdruk palju parem välja kui siis, kui näeksite teda ilma teiste tüdrukuteta.
+> George: Mees, need tüdrukud on ikka tulikuumad!
+>
+> Derek: Ei ole. Sa oled ergutustüdruku efekti ohver. Kui tüdrukud on koos rühmas, näeb iga tüdruk välja palju parem, kui siis, kui näeksid teda ilma teiste tüdrukuteta.
 
-**Selgitus:** Lisaks asjaolule, et "kuum suitsetamine" on subjektiivne hinnang, mis tähendab, et tüdrukud võivad George'i, kuid mitte Dereki jaoks kuumad olla, oletab Derek, et George'i hinnang on vale psühholoogilise efekti tõttu, mida tuntakse *[cheerleader-efektina](https://en.wikipedia.org/wiki/Cheerleader_effect)*.
+**Selgitus:** Lisaks sellele, et „tulikuum“ on subjektiivne hinnang, mis tähendab, et tüdrukud võivad olla George'i jaoks kuumad, kuid mitte Dereki jaoks, eeldab Derek, et George'i hinnang on vale psühholoogilise efekti tõttu, mida tuntakse *[ergutustüdruku efektina](https://en.wikipedia.org/wiki/Cheerleader_effect)*.
 
 **Näide 2:**
 
-> Lucas: Mäletan, et kui ma olin umbes kolmeaastane, päästis mu ema mind sellest, et hai oleks peaaegu ära söönud.
-> 
-> Katie: Ma kahtlen selles. See, mida te kogete, on see, mida kognitiivpsühholoogid nimetavad "valemäluks".
+> Lucas: Ma mäletan, et kui olin umbes kolmeaastane, päästis ema mind sellest, et hai mind peaaegu ära sõi.
+>
+> Katie: Ma kahtlen selles. See, mida sa koged, on see, mida kognitiivpsühholoogid nimetavad „valemäluks“.
 
-**Selgitus:** Siin on kaks probleemi, mis panevad Katie süüdi ekslikes arutlustes. Esiteks eeldab ta, et Lucase jutt ei vasta valemälestuse tõttu tõele. Teiseks sõnastab ta selle vastuväite põhjendamatu enesekindlusega.
+**Selgitus:** Siin on kaks probleemi, mis teevad Katie süüdi ekslikus arutluses. Esiteks eeldab ta, et Lucase lugu ei ole tõsi valemälu tõttu. Teiseks sõnastab ta selle vastuväite põhjendamatu enesekindlusega.
 
-**Erand:** Mida erakordsem on argument või väide, seda mõistlikum on eeldada, et tegemist on psühholoogilise mõjuga. Kuid isegi kõige erakordsemate väidete puhul tuleks mõju ainult välja pakkuda, mitte eeldada.
+**Erand:** Mida erakordsem on argument või väide, seda mõistlikum on eeldada, et mängus on psühholoogiline efekt. Kuid isegi kõige erakordsemate väidete puhul tuleks efekti ainult välja pakkuda, mitte eeldada.
 
-Marge: Eile õhtul voodis külastasid mind tulnukad. Nad halvasid mind umbes 30 sekundit, kui nad minu kohal seisid, siis kadusid otse mu silme eest, samal ajal kui sain tagasi liikumis- ja kõnevõime.
+Marge: Eile öösel voodis külastasid mind tulnukad. Nad halvasid mu umbes 30 sekundiks, seistes minu kohal, ja kadusid siis otse mu silme eest, samal ajal kui ma sain tagasi liikumis- ja kõnevõime.
 
-Kristine: See kõlab nagu klassikaline juhtum, mida nimetatakse hüpnogoogilisteks hallutsinatsioonideks koos unehalvatusega. See on unenäolaadne seisund, kus te ei maga ega ärkvel. Teie aju lülitab teie võime liikuda ja rääkida, kui olete tavalise unetsükli ajal teadvuseta, kuid unehalvatuse korral säilitate teadvuse, kuid ainult lühikeseks ajaks. Tõenäoliselt ei külastanud teid tegelikult tulnukad.
+Kristine: See kõlab nagu klassikaline hüpnagoogiline hallutsinatsioon koos unehalvatusega. See on unenäolaadne seisund, kus sa ei ole päris magamas ega ärkvel. Tavalise unetsükli ajal lülitab aju teadvuseta olles välja su liikumis- ja kõnevõime, kuid unehalvatuse korral säilib teadvus – kuid ainult lühikeseks ajaks. Nii et tõenäosus on, et tulnukad sind tegelikult ei külastanud.
 
-**Lõbus tõsiasi: **Mobiiltelefonide videosalvestite leviku tõttu on teated tulnukate kohtumistest märkimisväärselt vähenenud.
+**Lõbus fakt:** Kui mobiiltelefonide videokaamerad muutusid üha levinumaks, vähenesid teated tulnukatega kohtumistest märkimisväärselt.
 
 **Viited:**
 - Segal, R. A. (1980). The social sciences and the truth of religious belief. *Journal of the American Academy of Religion*, 403–413.
-

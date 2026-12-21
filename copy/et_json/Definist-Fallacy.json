@@ -1,0 +1,24 @@
+{
+  "file": "definitsiooniga-manipuleerimise-eksitus.md",
+  "replaces": "definistlik-eksitus.md",
+  "title": "Definitsiooniga manipuleerimise eksitus",
+  "aka": [
+    "veenva definitsiooni eksitus",
+    "ümberdefineerimine",
+    "definistlik eksitus"
+  ],
+  "description": "Mõiste defineerimine nii, et enda seisukohta on palju lihtsam kaitsta.",
+  "logical_form": "A definitsioon on X.\n\nX kahjustab minu argumenti.\n\nSeega on A definitsioon Y.",
+  "examples": [
+    {
+      "example": "Enne kui hakkame kreatsionismi tõesuse üle vaidlema, defineerime kreatsionismi kui „uskumuste kogumi omaksvõtu, mis on veelgi naeruväärsem kui lamemaalaste omad“.",
+      "explanation": ""
+    },
+    {
+      "example": "Enne kui hakkame kreatsionismi tõesuse üle vaidlema, defineerime evolutsiooni kui „usu ogarasse teooriasse, mida on võimatu kindlalt tõestada“.",
+      "explanation": "Kahest näitest peaks olema selge, kes millist seisukohta kaitseb. Mõlemad vaidlejad kasutavad võimalust defineerida mõiste nii, et vastasele odav hoop anda. Mõnel juhul võivad nad tegelikult loota, et nende definitsioon võetakse omaks, sest siis oleks seda tegeliku definitsiooniga võrreldes väga lihtne kaitsta."
+    }
+  ],
+  "exceptions": "Kui kasutatud definitsioon on tõepoolest usaldusväärsetest allikatest pärit täpne definitsioon, sõltumata sellest, kui palju see mõnda seisukohta kahjustab.",
+  "tips": "Ära nõustu vastase pakutud definitsioonidega, kui sa pole definitsiooni ise uurinud ja sellega nõus."
+}

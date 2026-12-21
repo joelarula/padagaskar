@@ -8,31 +8,34 @@ keel: "eesti"
 
 # Vale omistamine
 
+*Ingliskeelne nimetus: False Attribution*
+
 **Kirjeldus:**
-Apelleerimine ebaolulisele, täpsustamata, tuvastamata, kallutatud või väljamõeldud allikale argumendi toetuseks (kaasaegne kasutus). Selle eksituse ajalooline kasutamine seisnes pigem "religioossete" või "vaimsete" kogemuste omistamises välistele "kõrgematele" allikatele, mitte sisemistele psühholoogilistele protsessidele (vt *[fantasiaprojektsioon](https://www.logicallyfallacious.com/logicalfallacies/Fantasy-Projection)*).
+Argumendi toetuseks ebaolulisele, ebapädevale, tundmatule, kallutatud või väljamõeldud allikale viitamine (tänapäevane kasutus). Ajalooliselt kasutati seda eksitust „religioossete“ või „vaimsete“ kogemuste omistamisel välistele „kõrgematele“ allikatele, mitte sisemistele psühholoogilistele protsessidele (vt *[fantaasia projitseerimine](fantaasia-projitseerimine.md)*).
 
 **Loogiline vorm:**
 
-* Väide X on esitatud.
-* Väite X kinnitamiseks kasutatakse allikat Y, võlts- või kontrollimatut allikat.
-* Seetõttu on väide X tõene.
+Esitatakse väide X.
+
+Väite X kinnitamiseks kasutatakse allikat Y, mis on võlts või kontrollimatu.
+
+Seega on väide X tõene.
 
 **Näide 1:**
 
-> Aga professor, ma sain kõik need faktid ühest saatest, mida ma kunagi televiisorist nägin... Ma ei mäleta selle nime aga.
+> Aga professor, ma sain kõik need faktid ühest saatest, mida ma kord telekast nägin… ainult et ma ei mäleta selle nime.
 
-**Selgitus:** Ilma usaldusväärse ja kontrollitava allikata on väide või väide väga nõrk.
+**Selgitus:** Ilma usaldusväärse ja kontrollitava allikata on esitatav argument või väide väga nõrk.
 
 **Näide 2:**
 
-> Mul oli see raamat, mis tõestas, et leprechaunid on tõelised ja teadlased on neid empiiriliselt kontrollinud, kuid ma kaotasin selle.  Ma unustasin ka selle nime - ja selle, kes oli autor.
+> Mul oli üks raamat, mis tõestas, et leprechaunid on päriselt olemas ja teadlased on seda empiiriliselt kinnitanud, aga ma kaotasin selle ära. Ma unustasin ka selle pealkirja – ja selle, kes oli autor.
 
-**Selgitus:** Vaevalt saab "selle raamatu" lugu olla tõestuseks nii potentsiaalselt olulise sündmuse kohta kui leprechaunide avastamine, mida teadlased on empiiriliselt kontrollinud.  Kuigi võib juhtuda, et inimene, kes seda lugu räägib, tõesti mäletab, et luges veenvat argumenti, võib väga hästi juhtuda, et see inimene valmistab selle raamatu välja – see kõlab kindlasti nii.  Mõlemal juhul on ekslik nõustuda väitega, et leprechaunid on tõelised ja teadlased on selle argumendi põhjal empiiriliselt kontrollinud.
+**Selgitus:** Jutt „sellest raamatust“ ei saa kuidagi olla tõend nii potentsiaalselt olulise sündmuse kohta nagu teadlaste poolt empiiriliselt kinnitatud leprechaunide avastamine. Kuigi võib olla, et lugu rääkiv inimene tõesti mäletab, et luges veenvat argumenti, võib väga hästi olla ka nii, et ta mõtleb selle raamatu välja – nii see igatahes kõlab. Igal juhul on ekslik võtta selle argumendi põhjal omaks väide, et leprechaunid on päriselt olemas ja teadlased on seda empiiriliselt kinnitanud.
 
-**Erand:** Erandeid pole.
+**Erand:** Erandeid ei ole.
 
-**Nipp:** Ärge võltsige fakte.  Kui jääte valetamisega vahele, kaotate peaaegu kindlasti vaidluse, isegi kui teil on õigus.
+**Nipp:** Ära võltsi fakte. Kui jääd valetamiselt vahele, kaotad vaidluse peaaegu kindlasti, isegi kui sul on õigus.
 
 **Viited:**
 - The Journal of Philosophy*. (1918). Journal of Philosophy, Incorporated.
-

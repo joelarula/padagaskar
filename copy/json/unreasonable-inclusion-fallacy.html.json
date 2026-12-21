@@ -13,7 +13,12 @@
     },
     {
       "number": 2,
-      "example": "Suzie and Patty went on a date. Patty told herself and her friends that she was not going to have sex on the first date, but she did anyway because she was caught up in the moment. The next day, Patty said that Suzie was very seductive, and Patty couldn't resist her advances. Patty's friends convince her that she was raped.\n\n**Explanation: **Patty's friends' goal was to show sympathy to Patty. They did this by giving her victim status and criminalizing Suzie's behavior by unreasonably viewing Suzie as a \"rapist.\" Universally, if Suzie's behavior is accepted as \"rape,\" the definition has radically changed, which not only demeans victims of \"traditional\" rape by associating them with those who were seduced by their date but conflates actual rapists with those who are just seductive.\n\n**Example #3: **Ricardo had a hamburger for lunch. Antonio, Ricardo's vegan friend, argues that he is a murderer.",
+      "example": "Suzie and Patty went on a date. Patty told herself and her friends that she was not going to have sex on the first date, but she did anyway because she was caught up in the moment. The next day, Patty said that Suzie was very seductive, and Patty couldn't resist her advances. Patty's friends convince her that she was raped.",
+      "explanation": "Patty's friends' goal was to show sympathy to Patty. They did this by giving her victim status and criminalizing Suzie's behavior by unreasonably viewing Suzie as a \"rapist.\" Universally, if Suzie's behavior is accepted as \"rape,\" the definition has radically changed, which not only demeans victims of \"traditional\" rape by associating them with those who were seduced by their date but conflates actual rapists with those who are just seductive."
+    },
+    {
+      "number": 3,
+      "example": "Ricardo had a hamburger for lunch. Antonio, Ricardo's vegan friend, argues that he is a murderer.",
       "explanation": "\"Murder\" is traditionally defined as the unlawful killing of another human being. A cow isn't a human being, killing a cow isn't unlawful, and Ricardo didn't kill the cow he ate. It is unreasonable to put Ricardo, a guy who at a hamburger, in the same category as Jeffrey Dahmer, a guy who ate his human victims he killed. Antonio is using the term \"murderer\" in a fallacious attempt to associate a similar level of malice with Ricardo's behavior."
     }
   ],

@@ -1,6 +1,6 @@
 ---
 allikad:
- - "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Circumstantial"
+  - "https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Circumstantial"
 loogikavea_nimi: "Ad hominem olukorrast tingitud"
 ingliskeelne_nimi: "Ad Hominem (Circumstantial)"
 ladinakeelne_nimi: "argumentum ad hominem"
@@ -9,38 +9,62 @@ keel: "eesti"
 
 # Ad hominem olukorrast tingitud
 
-(tuntud ka kui: motiivile viitamine, huvide konflikt, isikliku kasu argument, kahtlaste motiivide argument, naiivne küünilisus)
+*argumentum ad hominem*
+
+(tuntud ka kui: kallutatusele viitamine, motiivile viitamine, isiklikule huvile viitamine, motiividel põhinev argument, huvide konflikt, vigased motiivid, naiivne küünilisus, motiivide kahtluse alla seadmine, omakasu)
+
+*Ingliskeelsed nimetused: Ad Hominem (Circumstantial), appeal to bias, appeal to motive, appeal to personal interest, argument from motives, conflict of interest, faulty motives, naïve cynicism, questioning motives, vested interest*
 
 **Kirjeldus:**
-See loogikaviga seisneb selles, et väidetakse: kuna argumendi esitaja on mingil moel kallutatud või tal on isiklik huvi, siis on tema argument tingimata väär.
+Vihjamine, et argumendi esitaja on kallutatud või eelsoodumusega võtma teatud seisukohta ja seetõttu on argument *tingimata* kehtetu.
 
 **Loogiline vorm:**
 
-* Isik 1 väidab Y.
-* Isikul 1 on isiklik huvi, et Y oleks tõene.
-* Järelikult on Y väär.
+Isik 1 väidab Y-it.
+
+Isikul 1 on omakasu selles, et Y oleks tõene.
+
+Seega on Y väär.
 
 **Näide 1:**
 
-Müüja: See auto on keskmisest ökonoomsem ja väga töökindel, seda kinnitab ka Consumer Reports.
+> Müüja: See auto on keskmisest ökonoomsem ja Consumer Reportsi andmetel üks töökindlamaid autosid.
+>
+> Will: Ma kahtlen selles – sa tahad ju ilmselgelt lihtsalt mulle seda autot müüa.
 
-Will: Ma kahtlen selles – sa tahad ju lihtsalt mulle autot müüa.
-
-**Selgitus:** Tõsiasi, et müüjal on isiklik huvi autot müüa, ei tähenda, et ta valetab. Võib-olla valetab, aga seda ei saa järeldada ainult tema huvi põhjal. On mõistlik eeldada, et müüjad usuvad oma toodetesse.
+**Selgitus:** Tõsiasi, et müüjal on omakasu Willile auto müümisest, ei tähenda, et ta valetab. Võib-olla valetab, kuid seda ei saa järeldada üksnes tema huvide põhjal. On mõistlik eeldada, et müüjad müüvad oma tooteid ja teenuseid sellepärast, et nad usuvad neisse.
 
 **Näide 2:**
 
-> "Muidugi ütleb sinu vaimulik, et ta usub Jumalasse. Muidu oleks ta tööta."
+> Muidugi ütleb sinu vaimulik, et ta usub Jumalasse. Muidu oleks ta töötu.
 
-**Selgitus:** See, et ateistidest vaimulikud pole eriti nõutud, ei tähenda, et vaimulikud usuvad Jumalasse ainult töö pärast.
+**Selgitus:** Tõsiasi, et ateistlikud vaimulikud on umbes sama nõutud kui prostituudid, kes „tahavad lihtsalt sõbrad olla“, ei tähenda, et vaimulikud usuvad Jumalasse ainult sellepärast, et neil on tööd vaja.
 
-**Erand:** Mida asjakohasem on huvi või konflikt argumendi sisuga (ja mida vähem muid tõendeid), seda vähem on tegemist loogikaveaga ja seda enam võib see olla legitiimne motiiv.
+**Erand:** Mida asjakohasemaks muutub kallutatus või huvide konflikt argumendi jaoks – millele viitab tavaliselt muude tõendite puudumine –, seda vähem nähakse argumenti eksitusena ja seda enam õigustatud motiivina. Näiteks Meat Loafi vahendusel…
 
-**Nipp:** Kui tead, et sul on mingi huvi oma seisukoha suhtes (ja eeldades, et sa pole selle tõttu loogikaviga tegemas), tasub see ise kohe välja öelda, enne kui keegi teine sellele viitab.
+Tüdruk: Kas sa armastad mind igavesti?
 
-"Selle eesmärgi toetamine on õige. Jah, treenerina saan ma uuest staadionist kasu, aga minu kasu on tühine võrreldes sellega, mida saavad selle linna lapsed. Nemad on siin kõige olulisemad."
+Poiss: Las ma magan selle üle!!!
+
+Tüdruk: Kas sa armastad mind igavesti!!!
+
+Poiss: Ma ei suutnud seda enam taluda
+
+Issand, ma olin hull
+
+Ja kui see tunne mind tabas
+
+nagu hiidlaine,
+
+hakkasin ma vanduma oma jumala ja oma ema haua juures,
+
+et armastan sind aegade lõpuni.
+
+Ma vandusin, et armastan sind aegade lõpuni!
+
+**Nipp:** Kui tead, et sul on oma seisukohast midagi võita (eeldades muidugi, et sa ei ole seda seisukohta hoides selles eksituses süüdi), ole selles avameelne ja too see ise välja enne, kui keegi teine seda teeb.
+
+Selle eesmärgi toetamine on õige asi. Jah, pesapallitreenerina saan ma uuest väljakust kasu, kuid minu kasu on tühine võrreldes kasuga, mida saavad selle linna lapsed. Lõppude lõpuks on just nemad siin need, kes tegelikult loevad.
 
 **Viited:**
-- Walton, D. (1998). Ad hominem arguments. University of Alabama Press.
-
-[← Tagasi loogikavigade loendisse](sisukord.md)
+- Walton, D. (1998). *Ad hominem arguments*. University of Alabama Press.

@@ -8,28 +8,34 @@ keel: "eesti"
 
 # Kuuma käe eksitus
 
-(tuntud ka kui: kuumakäe fenomen)
+(tuntud ka kui: kuuma käe fenomen)
 
-inglise (also known as: hot hand phenomenon)
+*Ingliskeelsed nimetused: Hot Hand Fallacy, hot hand phenomenon*
 
 **Kirjeldus:**
-Kuuma käe eksitus on irratsionaalne usk, et kui võidate või kaotate mitu õnnemängu järjest, on teil vastavalt kas "kuum" või "külm", mis tähendab, et seeria tõenäoliselt jätkub ja see on seotud millegi muuga kui puhta tõenäosusega.  Kuna me oleme selle mõistmisel üldiselt rumalad ja selle faktiga nõustumisel põdurad, teenivad kasiinod üle maailma palju raha. See sarnaneb * [hasartmängija eksitusega](https://www.logicallyfallacious.com/logicalfallacies/Gamblers-Fallacy)*.
+Kuuma käe eksitus on irratsionaalne uskumus, et kui võidad või kaotad mitu õnnemängu järjest, oled vastavalt kas „kuum“ või „külm“, mis tähendab, et seeria jätkub tõenäoliselt ja on seotud millegi muuga kui puhas tõenäosus. Kuna me oleme selle mõistmisel üldiselt rumalad ja selle fakti omaksvõtmisel jäärapäised, teenivad kasiinod üle kogu maailma palju raha. See on sarnane *[mänguri eksitusega](manguri-eksitus.md)*.
 
 **Loogiline vorm:**
 
-* Isik 1 on võitnud tõenäosusmängu X korda järjest.
-* Seetõttu on isik 1 "kuum" ja tõenäoliselt võidab järgmise mängu uuesti.
+Isik 1 on võitnud tõenäosusmängu X korda järjest.
+
+Seega on isik 1 „kuum“ ja võidab tõenäoliselt ka järgmise mängu.
 
 **Näide 1:**
 
-> Marta: (tulistab jama) Paneme nüüd raha sisse. Saime suurepäraselt hakkama, aga lõpetame, kui oleme ees.
-> 
-> Carlos: Unusta see! Meil on palav! Vaatame, kaua see jada kestab!
+> Marta: (mängib kraps-täringumängu) Võtame raha nüüd välja. Meil läks suurepäraselt, aga lõpetame, kuni oleme plussis.
+>
+> Carlos: Unusta ära! Meil on kuum käsi! Vaatame, kui kaua see seeria kestab!
 
-**Selgitus:** Statistiliselt kaotavad Carlos ja Marta järgmise mängu suurema tõenäosusega, kuna a) nende "seeria" on tõenäosuspõhine, mitte talendipõhine ja b) jamade mängus on koefitsiendid nende vastu. Carlos peab võitude jada valesti jadaks, mis tõenäolisemalt jätkub kui mitte.
+**Selgitus:** Statistiliselt kaotavad Carlos ja Marta järgmise mängu tõenäolisemalt, sest a) nende „seeria“ põhineb tõenäosusel, mitte andel, ja b) kraps-mängus on tõenäosused nende vastu. Carlos peab võitude jada ekslikult seeriaks, mis pigem jätkub kui mitte.
 
-**Erand:** Nagu mainitud, võib positiivsete talendipõhiste tegude jada olla parema füüsilise ja vaimse jõudluse tulemus.
+**Näide 2:**
+
+> On näiteid, mis põhinevad sündmustel, mis ei ole puhtalt tõenäosuslikud, näiteks korvpallis korvi viskamine. Need näited on vastuolulised, sest kuigi osa edust võib osa ajast omistada ainult tõenäosusele, ei ole kahtlust, et anne ja usk võivad tulemust mõjutada.
+>
+> **Lõbus fakt:** Uskumus, et oled „hoos“ (s.t esined erakordselt hästi), võib *isetäituva ennustuse* kaudu viia parema soorituseni. On olukordi, kus liiga kriitiline mõtlemine võib sooritust negatiivselt mõjutada.
+
+**Erand:** Nagu mainitud, võib soodsate andel põhinevate tegevuste seeria olla üleoleva füüsilise ja vaimse soorituse tulemus.
 
 **Viited:**
 - The Hot Hand Fallacy: Cognitive Mistakes or Equilibrium Adjustments? Evidence from Baseball. (n.d.). Retrieved from https://www.gsb.stanford.edu/faculty-research/working-papers/hot-hand-fallacy-cognitive-mistakes-or-equilibrium-adjustments
-

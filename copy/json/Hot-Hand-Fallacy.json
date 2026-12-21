@@ -12,6 +12,11 @@
       "number": 1,
       "example": "Marta: (shooting craps) Let's just cash in now. We did great, but let's quit while we're ahead.\n\nCarlos: Forget it! We are hot! Let's see how long this streak will last!",
       "explanation": "Statistically, Carlos and Marta are more likely to lose the next game since a) their \"streak\" is probability-based, not talent-based and b) the odds are against them in the game of craps. Carlos is incorrectly viewing the string of wins as a streak that is more likely to continue than not."
+    },
+    {
+      "number": 2,
+      "example": "There are examples based on events that are not purely probabilistic, such as shooting baskets in the game of basketball. These examples are controversial because although some of the success, some of the time can be attributed to probability alone, there is no question that talent and belief can affect the outcome.\n\n**Fun Fact:** The belief that you are \"on fire\" (i.e., performing exceptionally well) can lead to better performance, via the *self-fulfilling prophecy*. There are times when thinking too critically can negatively affect performance.",
+      "explanation": ""
     }
   ],
   "exceptions": "As mentioned, a streak of favorable talent-based actions can be the result of superior physical and mental performance.",

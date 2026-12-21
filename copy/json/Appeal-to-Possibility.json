@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "When a conclusion is assumed not because it is probably true, but because it is possible that it is true, no matter how improbable.",
-  "logical_form": "",
+  "logical_form": "X is possible.\n\nTherefore, X is true.\n\nX is possible.\n\nTherefore, X is probably true.",
   "examples": [
     {
       "number": 1,

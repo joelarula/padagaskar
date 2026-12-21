@@ -1,0 +1,20 @@
+{
+  "file": "tuubi-ja-eksemplari-eksitus.md",
+  "replaces": "type-token-fallacy.md",
+  "title": "Tüübi ja eksemplari eksitus",
+  "aka": [],
+  "description": "Tüübi ja eksemplari eksitus pannakse toime, kui sõna võib viidata kas tüübile (abstraktsele kirjeldavale mõistele) või eksemplarile (objektile, mis mõistet kehastab) ja seda kasutatakse viisil, mis jätab ebaselgeks, kumba see tähistab. See on *[mitmetähenduslikkuse eksituse](https://www.logicallyfallacious.com/logicalfallacies/Ambiguity-Fallacy)* spetsiifilisem vorm.",
+  "logical_form": "Viidatakse tüübile.\n\nVastus viitab eksemplarile.\n\nViidatakse eksemplarile.\n\nVastus viitab tüübile.",
+  "examples": [
+    {
+      "example": "Müügimees: Toyota toodab umbes neli tosinat autot, nii et kui see sulle ei meeldi, võid teisi vaadata.\n\nHuviline: Ma oleksin arvanud, et nad toodavad pigem miljoneid autosid.",
+      "explanation": "Müügimees pidas silmas erinevaid autotüüpe (mudeleid), mida Toyota toodab, mitte seda, mitu eksemplari igast autost toodeti. Kuna ta ei öelnud konkreetselt „autotüüpi“ või „mudelit“, oli väide mitmetähenduslik ja asjatult segadusttekitav."
+    },
+    {
+      "example": "Greg: Mul on sama ülikond nagu George Clooneyl.\n\nTim: Kas te kannate seda kordamööda?",
+      "explanation": "Greg mõtleb, et tal oli sama tüüpi ülikond nagu George Clooneyl. Tim oli oma vastusega ilmselt targutaja, kuid kui mitte, siis ajas ta tüübi segi eksemplariga (selle ainulaadse ülikonnaga)."
+    }
+  ],
+  "exceptions": "",
+  "tips": "Nagu alati, ole oma suhtluses võimalikult selge ja väldi asjatut segadust."
+}

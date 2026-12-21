@@ -8,61 +8,55 @@ keel: "eesti"
 
 # Definitsioonile viitamise eksitus
 
-(tuntud ka kui: sõnaraamatule viitamine, võit definitsiooni kaudu)
+(tuntud ka kui: sõnaraamatule viitamine, võit definitsiooni abil)
 
-inglise (also known as: appeal to the dictionary, victory by definition)
+*Ingliskeelsed nimetused: Appeal to Definition, appeal to the dictionary, victory by definition*
 
 **Kirjeldus:**
-See eksitus seisneb selles, et sõnaraamatu piiratud definitsiooni kasutatakse tõendina, et mõistel ei saa olla teisi, laiendatud või isegi vastuolulisi tähendusi. See on loogikaviga, sest sõnaraamatud ei arutle ega tee filosoofilisi otsuseid; need on vaid lühike kokkuvõte sõna aktsepteeritud kasutusest kirjutamise hetkel. Sõnaraamat ütleb, mida sõna tähendas selle koostajate arvates tol ajal, mitte mida see tähendas varem, hiljem või mida see peaks tähendama.
+Sõnaraamatu piiratud definitsiooni kasutamine tõendina, et mõistel ei saa olla muud, laiendatud või isegi vastukäivat tähendust. See on eksitus, sest sõnaraamatud ei arutle; need peegeldavad lihtsalt mõiste praeguse aktsepteeritud kasutuse lühendatud versiooni, nagu see on kujunenud argumenteerimise ja lõpliku aktsepteerimise kaudu. Lühidalt öeldes ütlevad sõnaraamatud sulle, mida sõna autorite arvates kirjutamise ajal tähendas, mitte seda, mida see tähendas enne seda või pärast seda või mida see peaks tähendama.
 
-Sõnaraamatu definitsioonid on tavaliselt lühikesed ja neil puudub entsüklopeediline sügavus, mistõttu võivad need olla puudulikud, kui soovitakse mõista mõiste kogu ulatust.
+Sõnaraamatu tähendused on tavaliselt lühikesed ja neil puudub entsüklopeediale omane sügavus; seetõttu on sõnaraamatutes leiduvad mõisted sageli puudulikud, kui on vaja aidata inimestel mõistest täielikult aru saada.
 
 **Loogiline vorm:**
 
-* Sõnaraamatu definitsioonis X ei mainita Y-d.
-* Järelikult ei tohi Y olla osa X-ist.
+X-i sõnaraamatudefinitsioon ei maini Y-it.
+
+Seega ei saa Y olla X-i osa.
 
 **Näide 1:**
 
-> Ken: Kas sa arvad, et samasooliste abielu peaks seadustama?
-> 
-> Paul: Kindlasti mitte! Abielu on defineeritud kui mehe ja naise vaheline liit – mitte kahe mehe või kahe naise vahel!
-> 
-> Ken: Kas sa teadsid, et 1828. aasta sõnaraamatus sisaldas abielu definitsioon lauset "laste ülalpidamise ja hariduse tagamiseks"? Kas see tähendab, et kõik abielupaarid, kes ei saa või ei soovi lapsi, pole tegelikult abielus?
-> 
-> Paul: Ei, see tähendab lihtsalt, et nad peavad ostma uuema sõnaraamatu.
-> 
-> Ken: Täpselt nagu sinagi. Praegune Merriam-Websteri sõnaraamat sisaldab teisese definitsioonina: "samasoolise isikuga liidus olemise seisundit sarnaselt traditsioonilisele abielule."
+> Ken: Kas sinu arvates peaks samasooliste abielu seadustama?
+>
+> Paul: Kindlasti mitte! Abielu on defineeritud kui mehe ja naise vaheline liit – mitte kahe mehe või kahe naise vaheline!
+>
+> Ken: Kas sa teadsid, et 1828. aastal sisaldas sõnaraamatu abielu definitsioon osa „laste ülalpidamise ja kasvatamise tagamiseks“? Kas see tähendab, et kõik abielupaarid, kes ei saa või otsustavad lapsi mitte saada, ei ole tegelikult abielus?
+>
+> Paul: Ei, see tähendab lihtsalt, et nad peavad ostma uuemad sõnaraamatud.
+>
+> Ken: Nagu sinagi. Praegune Merriam-Websteri sõnaraamat sisaldab teisese definitsioonina „samast soost isikuga traditsioonilise abieluga sarnases suhtes ühendatud olemise seisund“.
 
-**Selgitus:** Sõnaraamat ei lahenda ühiskondlikult vaidlusaluseid küsimusi, vaid pelgalt kajastab keelekasutuse hetkeseisu, püüdes jääda neutraalseks.
+**Selgitus:** Sõnaraamat ei lahenda vastuolulisi küsimusi, nagu samasooliste abielu – see lihtsalt annab teada mõiste enda kõige värskema aktsepteeritud definitsiooni, püüdes tavaliselt jääda selliste vastuoluliste küsimuste suhtes neutraalseks.
 
 **Näide 2:**
 
-> Armondo: Õpetaja Patterson tegi mulle liiga, võttes suulisel ettekandel 10 punkti maha, sest kasutasin hoone (*building*) asemel sõna *erection* (püstiasetus/erektsioon).
-> 
-> Felix: See oli naljakas, aga kas sa tõesti arvasid, et sa ei jää pahandustesse?
-> 
-> Armondo: Ei, minu sõnaraamat ütleb selgelt, et *erection* tähendab hoonet või ehitist.
+> Armondo: Proua Patterson tegi valesti, kui võttis mu suulise ettekande eest 10 punkti maha, sest ma kasutasin pidevalt hoone (*building*) asemel sõna „*erection*“ (püstitis, aga ka erektsioon).
+>
+> Felix: See oli naljakas, aga kas sa tõesti arvasid, et sa pahandustesse ei satu?
+>
+> Armondo: Ei, minu sõnaraamat ütleb, et *erection* on hoone.
 
-**Selgitus:** Armondol võib tehniliselt ja keeleajalooliselt olla õigus, kuid sõnaraamat ei ole lõplik autoriteet sotsiaalse ja kontekstuaalse käitumise osas.
+**Selgitus:** Armondol võib olla õigus, kuid sõnaraamat ei ole kõigis küsimustes, eriti sotsiaalses käitumises, lõplik autoriteet. Sel juhul on ülimuslik tänapäevasem kasutus, eriti keskkooli keskkonnas.
 
-**Erand:** Sõnaraamatust on abi siis, kui mõiste väärtõlgendamine tuleneb teadmatusest või lihtsast eksitusest. Näiteks:
+**Erand:** Sõnaraamat toimib hästi, kui kõnealune mõiste tuleneb arusaamatusest või teadmatusest. Näiteks:
 
-> Ken: Kas sa aktsepteerid evolutsiooniteooriat?
-> 
-> Paul: Ei, sest elusaine ei saa tekkida elutust ainest.
-> 
-> Ken: Vaata sõnaraamatust järele – evolutsiooni mõiste kirjeldab liikide muutumist, mitte elu esmast teket (*abiogeneesi*).
+Ken: Kas sa aktsepteerid evolutsiooni?
 
-**Nipp:** Ära karda vaielda autoriteediga, kui usud, et sul on õigus – isegi kui see autoriteet on sõnaraamat.
+Paul: Ei. Sest elu ei saa tekkida eluta ainest.
+
+Ken: Vaata järele sõna „evolutsioon“ ja sa näed, et see ei esita elu päritolu kohta mingeid väiteid.
+
+**Nipp:** Ära karda autoriteediga vaielda, kui usud, et sul on õigus – isegi kui see autoriteet on sõnaraamat.
 
 **Viited:**
+- This is an original logical fallacy named by the author, but the *victory by definition* form has the following source:
 - Govier, T. (2009). *A Practical Study of Argument*. Cengage Learning.
-
----
-
-## Eestikeelsed ja täiendavad lisanäited
-
-### Lisanäide 1
-> "Kui teda Jumala loomade nimekirjas ei ole, siis on ta saatanast!"
-*(Näide jäigast kataloogipõhisest definitsioonile viitamisest).*

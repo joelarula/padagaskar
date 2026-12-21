@@ -1,7 +1,11 @@
-# Loogikavigade Sisukord
+# Loogikavigade sisukord
 
-Kokku: **238** loogikaviga
+## Sissejuhatus
 
+- [Argumendid (sissejuhatus)](argumendid.md) *(Arguments)*
+- [Loogiliste vigade loend koos definitsioonide ja üksikasjalike näidetega](loogiliste-vigade-loend-koos-definitsioonide-ja-uksikasjalike-naidetega.md) *(Logical Fallacies Listing with Definitions and Detailed Examples)*
+
+Kokku: **236** loogikaviga
 
 ## A
 
@@ -11,10 +15,9 @@ Kokku: **238** loogikaviga
 - [Ad hominem olukorrast tingitud](ad-hominem-olukorrast-tingitud.md) *(Ad Hominem (Circumstantial))*
 - [Ajaloolase eksitus](ajaloolase-eksitus.md) *(Historian’s Fallacy)*
 - [Akronüümisupp](akronuumisupp.md) *(Alphabet Soup)*
-- [Allasurutud korrelatiivne](allasurutud-korrelatiivne.md) *(Suppressed Correlative)*
-- [Anonyümse autoriteedi eksitus](anonyymse-autoriteedi-eksitus.md) *(Anonymous Authority)*
-- [antropomorfism](antropomorfism.md)
-- [Argumendi olemuse vääriti mõistmine](vaidluse-eksitus.md) *(Arguments)*
+- [Allasurutud korrelatiiv](allasurutud-korrelatiiv.md) *(Suppressed Correlative)*
+- [Anonüümse autoriteedi eksitus](anonyymse-autoriteedi-eksitus.md) *(Anonymous Authority)*
+- [Antropomorfism](antropomorfism.md) *(Anthropomorphism)*
 - [Autoriteedile viitamise eksitus](autoriteedile-viitamise-eksitus.md) *(Appeal to Authority)*
 
 ## B
@@ -24,110 +27,110 @@ Kokku: **238** loogikaviga
 
 ## D
 
-- [Definistlik eksitus](definistlik-eksitus.md) *(Definist Fallacy)*
+- [Definitsiooniga manipuleerimise eksitus](definitsiooniga-manipuleerimise-eksitus.md) *(Definist Fallacy)*
 - [Definitsioonile viitamise eksitus](definitsioonile-viitamise-eksitus.md) *(Appeal to Definition)*
 - [Disjunktsiooni eksitus](disjunktsiooni-eksitus.md) *(Disjunction Fallacy)*
 
 ## E
 
 - [Ebajärjekindlus](ebajarjekindlus.md) *(Inconsistency)*
-- [Ebakindlusele rõhumine](ebakindusele-rõhumine.md) *(Ad Fidentia)*
-- [Ebamõistlik kaasamisviga](ebamoistlik-kaasamisviga.md) *(Unreasonable Inclusion Fallacy)*
+- [Ebakindlusele rõhumine](ebakindlusele-rohumine.md) *(Ad Fidentia)*
 - [Ebaoluline põhjus](ebaoluline-pohjus.md) *(Insignificant Cause)*
-- [Ebaseaduslik alaealine](ebaseaduslik-alaealine.md) *(Illicit Minor)*
-- [Ebaseaduslik major](ebaseaduslik-major.md) *(Illicit Major)*
-- [Ebaseaduslik vastuolu](ebaseaduslik-vastuolu.md) *(Illicit Contraposition)*
-- [Eelarvamuslik keel](eelarvamuslik-keel.md) *(Prejudicial Language)*
-- [Eelduse ja tagajärje eitamine](eelduse-ja-tagajarje-eitamine.md) *(Negating Antecedent and Consequent)*
-- [Eelneva eitamine](eelneva-eitamine.md) *(Denying the Antecedent)*
+- [Eesliikme eitamine](eesliikme-eitamine.md) *(Denying the Antecedent)*
+- [Eesliikme ja järelliikme eitamine](eesliikme-ja-jarelliikme-eitamine.md) *(Negating Antecedent and Consequent)*
+- [Eitav järeldus jaatavatest eeldustest](eitav-jareldus-jaatavatest-eeldustest.md) *(Negative Conclusion from Affirmative Premises)*
+- [Eitavate eelduste eksitus](eitavate-eelduste-eksitus.md) *(Exclusive Premises)*
 - [Eksistentsiaalne eksitus](eksistentsiaalne-eksitus.md) *(Existential Fallacy)*
-- [Eksitav erksus](eksitav-erksus.md) *(Misleading Vividness)*
+- [Eksitav eredus](eksitav-eredus.md) *(Misleading Vividness)*
 - [Eksitav jagamine](eksitav-jagamine.md) *(Deceptive Sharing)*
-- [Eksklusiivsed ruumid](eksklusiivsed-ruumid.md) *(Exclusive Premises)*
-- [Ellujäämise eksitus](ellujaamise-eksitus.md) *(Survivorship Fallacy)*
-- [Emotsionaalse keele argument](emotsionaalse-keele-argument.md) *(Argument by Emotive Language)*
+- [Ellujääja eksitus](ellujaaja-eksitus.md) *(Survivorship Fallacy)*
+- [Emotsionaalse keelega argumenteerimine](emotsionaalse-keelega-argumenteerimine.md) *(Argument by Emotive Language)*
 - [Emotsioonidele rõhumise eksitus](emotsioonidele-rohumise-eksitus.md) *(Appeal to Emotion)*
 - [Enamuse arvamusele viitamise eksitus](enamuse-arvamusele-viitamise-eksitus.md) *(Appeal to Common Belief)*
-- [Eneseõiguse eksitus](eneseoiguse-eksitus.md) *(Self-Righteousness Fallacy)*
+- [Enesekindla õigemeelsuse eksitus](enesekindla-oigemeelsuse-eksitus.md) *(Self-Righteousness Fallacy)*
+- [Erandi taotlemine](erandi-taotlemine.md) *(Special Pleading)*
 - [Erandipimedus](erandipimedus.md) *(Accident Fallacy)*
 - [Eriargument](eriargument.md) *(Ad Hoc Rescue)*
-- [Eriline palve](eriline-palve.md) *(Special Pleading)*
-- [Erinevus ilma erinevuseta](erinevus-ilma-erinevuseta.md) *(Distinction Without a Difference)*
+- [Erinevuseta eristamine](erinevuseta-eristamine.md) *(Distinction Without a Difference)*
 - [Etümoloogiline eksitus](etumoloogiline-eksitus.md) *(Etymological Fallacy)*
 
 ## F
 
-- [Faktidest väljamõeldiseks vale](faktidest-valjamoeldiseks-vale.md) *(Fact-to-fiction Fallacy)*
-- [Faktile vastandlik hüpotees](faktile-vastandlik-hupotees.md) *(Hypothesis Contrary to Fact)*
-- [Fantaasia projektsioon](fantaasia-projektsioon.md) *(Fantasy Projection)*
+- [Faktidest fiktsioonini eksitus](faktidest-fiktsioonini-eksitus.md) *(Fact-to-fiction Fallacy)*
+- [Faktivastane hüpotees](faktivastane-hupotees.md) *(Hypothesis Contrary to Fact)*
+- [Falsifitseerimatus](falsifitseerimatus.md) *(Unfalsifiability)*
+- [Fantaasia projitseerimine](fantaasia-projitseerimine.md) *(Fantasy Projection)*
 
 ## G
 
-- [Gadarene sigade eksitus](gadarene-sigade-eksitus.md) *(Gadarene Swine Fallacy)*
-- [Galileo eksitus](galileo-eksitus.md) *(Galileo Fallacy)*
+- [Gadara sigade eksitus](gadara-sigade-eksitus.md) *(Gadarene Swine Fallacy)*
+- [Galilei eksitus](galilei-eksitus.md) *(Galileo Fallacy)*
 - [Geneetiline eksitus](geneetiline-eksitus.md) *(Genetic Fallacy)*
-- [Gish Gallop](gish-gallop.md) *(Gish Gallop)*
+- [Gishi galopp](gishi-galopp.md) *(Gish Gallop)*
 
 ## H
 
 - [Habeme argument](habeme-argument.md) *(Argument of the Beard)*
 - [Hirmutamine](hirmutamine.md) *(Appeal to Fear)*
-- [Homunculus Fallacy](homunculus-fallacy.md) *(Homunculus Fallacy)*
-- [Hüpnootiline sööt ja lüliti](hupnootiline-soot-ja-luliti.md) *(Hypnotic Bait and Switch)*
+- [Hirmutamisega tõestamine](hirmutamisega-toestamine.md) *(Proof by Intimidation)*
+- [Homunkuluse eksitus](homunkuluse-eksitus.md) *(Homunculus Fallacy)*
+- [Hullude väljanoppimise eksitus](hullude-valjanoppimise-eksitus.md) *(Nutpicking Fallacy)*
+- [Hüpnootiline sööt ja vahetus](hupnootiline-soot-ja-vahetus.md) *(Hypnotic Bait and Switch)*
 
 ## I
 
 - [Identiteedi eksitus](identiteedi-eksitus.md) *(Identity Fallacy)*
-- [Identsete ebaseaduslik asendamine](identsete-ebaseaduslik-asendamine.md) *(Illicit Substitution of Identicals)*
+- [Iga ja kõigi eksitus](iga-ja-koigi-eksitus.md) *(Fallacy of Every and All)*
 - [Igaks juhuks eksitus](igaks-juhuks-eksitus.md) *(Just In Case Fallacy)*
 - [Imeline kõigeteadja](imeline-koigeteadja.md) *(Amazing Familiarity)*
 - [Intuitsioonile viitamise eksitus](intuitsioonile-viitamise-eksitus.md) *(Appeal to Intuition)*
 - [Iseenesestmõistetavusele viitamise eksitus](iseenesestmoistetavusele-viitamise-eksitus.md) *(Appeal to Self-evident Truth)*
-- [Isesulgev argument](isesulgev-argument.md) *(Self-Sealing Argument)*
+- [Isesulguv argument](isesulguv-argument.md) *(Self-Sealing Argument)*
 - [Isikliku sarmi eksitus](isikliku-sarmi-eksitus.md) *(Argument by Personal Charm)*
 
 ## J
 
 - [Jaatav järeldus eitavast eelväitest](jaatav-jareldus-eitavast-eelvaite.md) *(Affirmative Conclusion from a Negative Premise)*
-- [Jaatavate eelduste negatiivne järeldus](jaatavate-eelduste-negatiivne-jareldus.md) *(Negative Conclusion from Affirmative Premises)*
-- [Jaotamata keskpaiga eksitus](jaotamata-keskpaiga-eksitus.md) *(Fallacy of (the) Undistributed Middle)*
-- [Jaotuse eksitus](jaotuse-eksitus.md) *(Fallacy of Division)*
+- [Jagamise eksitus](jagamise-eksitus.md) *(Fallacy of Division)*
+- [Jaotamata keskmise termini eksitus](jaotamata-keskmise-termini-eksitus.md) *(Fallacy of (the) Undistributed Middle)*
 - [Jonnakuse eksitus](jonnakuse-eksitus.md) *(Argument by Pigheadedness)*
 - [Jõuga ähvardamise eksitus](jouga-ahvardamise-eksitus.md) *(Appeal to Force)*
-- [Järelduste juurde hüppamine](jarelduste-juurde-huppamine.md) *(Jumping to Conclusions)*
+- [Järeldustega kiirustamine](jareldustega-kiirustamine.md) *(Jumping to Conclusions)*
+- [Järelliikme jaatamine](jarelliikme-jaatamine.md) *(Affirming the Consequent)*
 
 ## K
 
 - [Kaastundele rõhumise eksitus](kaastundele-rohumise-eksitus.md) *(Appeal to Pity)*
 - [Kaevu mürgitamine](kaevu-murgitamine.md) *(Poisoning the Well)*
-- [Kahjustatud tugi](kahjustatud-tugi.md) *(Subverted Support)*
-- [Kahtlemine](kahtlemine.md) *(Equivocation)*
-- [Kaks viga teevad õiguse](kaks-viga-teevad-oiguse.md) *(Two Wrongs Make a Right)*
-- [Kas see või teine" eksitus](kas-see-voi-teine-eksitus.md) *(Affirming a Disjunct)*
-- [Kasutamise-mainimise viga](kasutamise-mainimise-viga.md) *(Use-Mention Error)*
+- [Kahel toolil istumine](kahel-toolil-istumine.md) *(Having Your Cake)*
+- [Kaks viga teevad ühe õige](kaks-viga-teevad-uhe-oige.md) *(Two Wrongs Make a Right)*
+- [Kallutav keelekasutus](kallutav-keelekasutus.md) *(Prejudicial Language)*
+- [„Kas see või teine“ eksitus](kas-see-voi-teine-eksitus.md) *(Affirming a Disjunct)*
+- [Kasutamise ja mainimise viga](kasutamise-ja-mainimise-viga.md) *(Use-Mention Error)*
 - [Katkise akna eksitus](katkise-akna-eksitus.md) *(Broken Window Fallacy)*
-- [Kaugele toodud hüpotees](kaugele-toodud-hupotees.md) *(Far-Fetched Hypothesis)*
+- [Katlaloogika](katlaloogika.md) *(Kettle Logic)*
+- [Kaugelt otsitud hüpotees](kaugelt-otsitud-hupotees.md) *(Far-Fetched Hypothesis)*
 - [Keeruka küsimuse eksitus](keeruka-kusimuse-eksitus.md) *(Complex Question Fallacy)*
 - [Kiire kõne eksitus](kiire-kone-eksitus.md) *(Argument by Fast Talking)*
-- [Kiire üldistus](kiire-uldistus.md) *(Hasty Generalization)*
+- [Kiirustav üldistus](kiirustav-uldistus.md) *(Hasty Generalization)*
 - [Kindluse teesklus](kindluse-teesklus.md) *(Alleged Certainty)*
+- [Kingalusikaga sissesurumine](kingalusikaga-sissesurumine.md) *(Shoehorning)*
 - [Kirsinoppimine](kirsinoppimine.md) *(Cherry Picking)*
 - [Kokkusattumusele viitamise eksitus](kokkusattumusele-viitamise-eksitus.md) *(Appeal to Coincidence)*
 - [Kompositsiooni eksitus](kompositsiooni-eksitus.md) *(Fallacy of Composition)*
-- [Konfliktide inflatsioon](konfliktide-inflatsioon.md) *(Inflation of Conflict)*
 - [Konjunkti eitamine](konjunkti-eitamine.md) *(Denying a Conjunct)*
 - [Konjunktsiooniviga](konjunktsiooniviga.md) *(Conjunction Fallacy)*
 - [Kontekstist väljarebimine](kontekstist-valjarebimine.md) *(Contextomy)*
 - [Kordamise eksitus](kordamise-eksitus.md) *(Argument by Repetition)*
 - [Korrelatiivi eitamine](korrelatiivi-eitamine.md) *(Denying the Correlative)*
-- [Kui-By-Whiskey](kui-by-whiskey.md) *(If-By-Whiskey)*
+- [Kui-viski-argument](kui-viski-argument.md) *(If-By-Whiskey)*
 - [Kuu-argument](kuu-argument.md) *(Appeal to the Moon)*
 - [Kuuldustele viitamise eksitus](kuuldustele-viitamise-eksitus.md) *(Argument from Hearsay)*
 - [Kuulsusele viitamise eksitus](kuulsusele-viitamise-eksitus.md) *(Appeal to Celebrity)*
 - [Kuuma käe eksitus](kuuma-kae-eksitus.md) *(Hot Hand Fallacy)*
 - [Kvantfüüsika eksitus](kvantfuusika-eksitus.md) *(Quantum Physics Fallacy)*
-- [Kõige vähem usutav hüpotees](koige-vahem-usutav-hupotees.md) *(Least Plausible Hypothesis)*
-- [Kõigi ja kõigi eksitus](koigi-ja-koigi-eksitus.md) *(Fallacy of Every and All)*
+- [Kvantorite nihutamise eksitus](kvantorite-nihutamise-eksitus.md) *(Quantifier-Shift Fallacy)*
+- [Kõige ebausutavam hüpotees](koige-ebausutavam-hupotees.md) *(Least Plausible Hypothesis)*
 - [Küsimuse eeldamine](kusimuse-eeldamine.md) *(Begging the Question)*
 - [Küsitav põhjus](kusitav-pohjus.md) *(Questionable Cause)*
 
@@ -135,88 +138,80 @@ Kokku: **238** loogikaviga
 
 - [Laiendatud analoogia](laiendatud-analoogia.md) *(Extended Analogy)*
 - [Libe nõlv](libe-nolv.md) *(Slippery Slope)*
-- [Lihtsalt sellepärast, et eksitus](lihtsalt-selleparast-et-eksitus.md) *(Just Because Fallacy)*
-- [Liiga lihtsustatud põhjuse vale](liiga-lihtsustatud-pohjuse-vale.md) *(Oversimplified Cause Fallacy)*
 - [Liigselt keerukaks pidamise eksitus](liigselt-keerukaks-pidamise-eksitus.md) *(Appeal to Complexity)*
-- [Lojalsusele viitamise eksitus](lojalsusele-viitamise-eksitus.md) *(Appeal to Loyalty)*
+- [Liigselt lihtsustatud põhjuse eksitus](liigselt-lihtsustatud-pohjuse-eksitus.md) *(Oversimplified Cause Fallacy)*
+- [Lojaalsusele viitamise eksitus](lojaalsusele-viitamise-eksitus.md) *(Appeal to Loyalty)*
 - [Looduslikkusele viitamise eksitus](looduslikkusele-viitamise-eksitus.md) *(Appeal to Nature)*
-- [Loogika tükeldamine](loogika-tukeldamine.md) *(Logic Chopping)*
 - [Loogikaveale viitamise eksitus](loogikaveale-viitamise-eksitus.md) *(Argument from Fallacy)*
-- [Loogiliste vigade loend koos definitsioonide ja üksikasjalike näidetega](loogiliste-vigade-loend-koos-definitsioonide-ja-uksikasjalike-naidetega.md) *(Logical Fallacies Listing with Definitions and Detailed Examples)*
-- [Ludic Fallacy](ludic-fallacy.md) *(Ludic Fallacy)*
+- [Lubamatu kontrapositsioon](lubamatu-kontrapositsioon.md) *(Illicit Contraposition)*
 
 ## M
 
 - [Maagiline mõtlemine](maagiline-motlemine.md) *(Magical Thinking)*
-- [Maandamine](maandamine.md) *(Hedging)*
 - [McNamara eksitus](mcnamara-eksitus.md) *(McNamara Fallacy)*
 - [Meeleheite eksitus](meeleheite-eksitus.md) *(Appeal to Desperation)*
 - [Meelitamise eksitus](meelitamise-eksitus.md) *(Appeal to Flattery)*
 - [Metoodika](metoodika.md) *(Methodology)*
-- [Mitme võrdluse eksitus](mitme-vordluse-eksitus.md) *(Multiple Comparisons Fallacy)*
-- [Mitte Sequitur](mitte-sequitur.md) *(Non Sequitur)*
+- [Mitmese võrdluse eksitus](mitmese-vordluse-eksitus.md) *(Multiple Comparisons Fallacy)*
+- [Mitmetähenduslikkuse eksitus](mitmetahenduslikkuse-eksitus.md) *(Equivocation)*
 - [Mittetäielik võrdlus](mittetaielik-vordlus.md) *(Incomplete Comparison)*
-- [Modaalne (ulatus) eksitus](modaalne-ulatus-eksitus.md) *(Modal (Scope) Fallacy)*
+- [Modaalse ulatuse eksitus](modaalse-ulatuse-eksitus.md) *(Modal (Scope) Fallacy)*
 - [Moralistlik eksitus](moralistlik-eksitus.md) *(Moralistic Fallacy)*
 - [Mõttetu küsimus](mottetu-kusimus.md) *(Meaningless Question)*
 - [Mõõdukuse eksitus](moodukuse-eksitus.md) *(Argument to Moderation)*
+- [Mängumudeli eksitus](mangumudeli-eksitus.md) *(Ludic Fallacy)*
 - [Mänguri eksitus](manguri-eksitus.md) *(Gambler’s Fallacy)*
-- [Märkimisväärne pingutus](markimisvaarne-pingutus.md) *(Notable Effort)*
-- [Määramise järgne](maaramise-jargne.md) *(Post-Designation)*
+- [Märkimisväärse pingutuse eksitus](markimisvaarse-pingutuse-eksitus.md) *(Notable Effort)*
 
 ## N
 
 - [Naeruvääristamise eksitus](naeruvaaristamise-eksitus.md) *(Appeal to Ridicule)*
 - [Naturalistlik eksitus](naturalistlik-eksitus.md) *(Naturalistic Fallacy)*
 - [Nelja termini eksitus](nelja-termini-eksitus.md) *(Fallacy of Four Terms)*
-- [Nirvana eksitus](nirvana-eksitus.md) *(Nirvana Fallacy)*
+- [Nirvaana eksitus](nirvaana-eksitus.md) *(Nirvana Fallacy)*
+- [Non sequitur](non-sequitur.md) *(Non Sequitur)*
 - [Normaalsusele viitamise eksitus](normaalsusele-viitamise-eksitus.md) *(Appeal to Normality)*
 - [Nõrk analoogia](nork-analoogia.md) *(Weak Analogy)*
+- [Näilise täpsuse eksitus](nailise-tapsuse-eksitus.md) *(Fake Precision)*
 
 ## O
 
-- [Olematuse tõestamine](olematuse-toestamine.md) *(Proving Non-Existence)*
+- [Olematuse tõestamise nõue](olematuse-toestamise-noue.md) *(Proving Non-Existence)*
 - [Otsad kokku argument](otsad-kokku-argument.md) *(Appeal to Closure)*
 
 ## P
 
 - [Pahameelele rõhumise eksitus](pahameelele-rohumise-eksitus.md) *(Appeal to Spite)*
-- [Pakettide eksitus](pakettide-eksitus.md) *(Package-Deal Fallacy)*
-- [Pealiskaudne argument](pealiskaudne-argument.md) *(Argument from Ignorance)*
-- [Petturlik eksitus](petturlik-eksitus.md) *(Imposter Fallacy)*
+- [Pakettlahenduse eksitus](pakettlahenduse-eksitus.md) *(Package-Deal Fallacy)*
+- [Patuoinaks tegemine](patuoinaks-tegemine.md) *(Scapegoating)*
+- [Petise eksitus](petise-eksitus.md) *(Imposter Fallacy)*
 - [Piiratud sügavus](piiratud-sugavus.md) *(Limited Depth)*
 - [Piiratud ulatus](piiratud-ulatus.md) *(Limited Scope)*
-- [Pime autoriteeti eksitus](pime-autoriteeti-eksitus.md) *(Blind Authority Fallacy)*
-- [Pole õiget šotlast](pole-oiget-sotlast.md) *(No True Scotsman)*
+- [Pimeda autoriteedi eksitus](pimeda-autoriteedi-eksitus.md) *(Blind Authority Fallacy)*
 - [Poliitilise korrektsuse eksitus](poliitilise-korrektsuse-eksitus.md) *(Political Correctness Fallacy)*
-- [Populaarsuse poole pöördumine](populaarsuse-poole-poordumine.md) *(Appeal to Popularity)*
-- [Post Hoc](post-hoc.md) *(Post Hoc)*
+- [Populaarsusele viitamise eksitus](populaarsusele-viitamise-eksitus.md) *(Appeal to Popularity)*
+- [Post hoc](post-hoc.md) *(Post Hoc)*
 - [Praegu selgitamatu ja selgitamatu segiaajamine](praegu-selgitamatu-ja-selgitamatu-segiaajamine.md) *(Confusing Currently Unexplained with Unexplainable)*
 - [Pragmaatiline eksitus](pragmaatiline-eksitus.md) *(Pragmatic Fallacy)*
-- [Pseudoloogilised eksimused](pseudoloogilised-eksimused.md) *(Pseudo-Logical Fallacies)*
+- [Prožektorivalguse eksitus](prozektorivalguse-eksitus.md) *(Spotlight Fallacy)*
+- [Pseudoloogilised eksitused](pseudoloogilised-eksitused.md) *(Pseudo-Logical Fallacies)*
 - [Psühhogeneetiline eksitus](psuhhogeneetiline-eksitus.md) *(Psychogenetic Fallacy)*
 - [Punane heeringas](punane-heeringas.md) *(Red Herring)*
-- [Puuduvad andmevead](puuduvad-andmevead.md) *(Missing Data Fallacy)*
+- [Puuduvate andmete eksitus](puuduvate-andmete-eksitus.md) *(Missing Data Fallacy)*
+- [Põhjendamatu hõlmamise eksitus](pohjendamatu-holmamise-eksitus.md) *(Unreasonable Inclusion Fallacy)*
 - [Põhjendamatu kontrast](pohjendamatu-kontrast.md) *(Unwarranted Contrast)*
-- [Põhjendamine](pohjendamine.md) *(Scapegoating)*
-- [Põhjus-tagajärje eksitus](pohjus-tagajärje-eksitus.md) *(Affirming the Consequent)*
 - [Põhjuslik reduktsionism](pohjuslik-reduktsionism.md) *(Causal Reductionism)*
-- [Pähklivale eksitus](pahklivale-eksitus.md) *(Nutpicking Fallacy)*
-
-## Q
-
-- [Quantifier-Shift Fallacy](quantifier-shift-fallacy.md) *(Quantifier-Shift Fallacy)*
+- [Pöördumisavaldus](poordumisavaldus.md) *(Statement of Conversion)*
 
 ## R
 
 - [Rahakoti argument](rahakoti-argument.md) *(Argument to the Purse)*
 - [Ratsionaliseerimine](ratsionaliseerimine.md) *(Rationalization)*
-- [Reductio ad Absurdum](reductio-ad-absurdum.md) *(Reductio ad Absurdum)*
+- [Reductio ad absurdum](reductio-ad-absurdum.md) *(Reductio ad Absurdum)*
 - [Reductio ad Hitlerum](reductio-ad-hitlerum.md) *(Reductio ad Hitlerum)*
-- [Reeturlik kriitiku eksitus](reeturlik-kriitiku-eksitus.md) *(Traitorous Critic Fallacy)*
-- [Regressiooniviga](regressiooniviga.md) *(Regression Fallacy)*
+- [Reeturliku kriitiku eksitus](reeturliku-kriitiku-eksitus.md) *(Traitorous Critic Fallacy)*
+- [Regressiooni eksitus](regressiooni-eksitus.md) *(Regression Fallacy)*
 - [Reifikatsioon](reifikatsioon.md) *(Reification)*
-- [Retrogressiivne põhjuslik seos](retrogressiivne-pohjuslik-seos.md) *(Retrogressive Causation)*
 - [Ringdefinitsioon](ringdefinitsioon.md) *(Circular Definition)*
 - [Ringtõestus](ringtoestus.md) *(Circular Reasoning)*
 - [Rumalusele rõhumise eksitus](rumalusele-rohumise-eksitus.md) *(Appeal to Stupidity)*
@@ -224,38 +219,40 @@ Kokku: **238** loogikaviga
 ## S
 
 - [Saavutustele viitamise eksitus](saavutustele-viitamise-eksitus.md) *(Appeal to Accomplishment)*
+- [Samaste lubamatu asendamine](samaste-lubamatu-asendamine.md) *(Illicit Substitution of Identicals)*
 - [Seadusele viitamise eksitus](seadusele-viitamise-eksitus.md) *(Appeal to the Law)*
 - [Segase jutu eksitus](segase-jutu-eksitus.md) *(Argument by Gibberish)*
 - [Selgitamata jätmine](selgitamata-jatmine.md) *(Failure to Elucidate)*
-- [Selgituse ja vabanduse segiaajamine](selgituse-ja-vabanduse-segiaajamine.md) *(Confusing an Explanation with an Excuse)*
-- [Shoeshorning](shoeshorning.md) *(Shoehorning)*
+- [Selgituse ja vabanduse segiajamine](selgituse-ja-vabanduse-segiaajamine.md) *(Confusing an Explanation with an Excuse)*
+- [Sellepärast-eksitus](selleparast-eksitus.md) *(Just Because Fallacy)*
 - [Soovmõtlemine](soovmotlemine.md) *(Wishful Thinking)*
-- [Spin Doctoring](spin-doctoring.md) *(Spin Doctoring)*
+- [Spinndoktorlus](spinndoktorlus.md) *(Spin Doctoring)*
 - [Statistikaga valetamine](statistikaga-valetamine.md) *(Lying with Statistics)*
-- [Stereotüüpimine (eksitus)](stereotuupimine-eksitus.md) *(Stereotyping (the fallacy))*
-- [Stiil aine üle](stiil-aine-ule.md) *(Style Over Substance)*
-- [Strawmani eksitus](strawmani-eksitus.md) *(Strawman Fallacy)*
+- [Stereotüpiseerimine (eksitus)](stereotupiseerimine-eksitus.md) *(Stereotyping (the fallacy))*
 - [Subjektivistlik eksitus](subjektivistlik-eksitus.md) *(Subjectivist Fallacy)*
-- [Suhteline privaatsus](suhteline-privaatsus.md) *(Relative Privation)*
+- [Suhteline puudus](suhteline-puudus.md) *(Relative Privation)*
+- [Suurema termini lubamatu jaotus](suurema-termini-lubamatu-jaotus.md) *(Illicit Major)*
 
 ## T
 
 - [Taevaga õigustamise eksitus](taevaga-oigustamise-eksitus.md) *(Appeal to Heaven)*
 - [Tagajärgedele viitamise eksitus](tagajargedele-viitamise-eksitus.md) *(Appeal to Consequences)*
-- [Tahtmatu teadmatus](tahtmatu-teadmatus.md) *(Willed Ignorance)*
-- [Tavalisele inimesele viitamise eksitus](tavalise-inimesele-viitamise-eksitus.md) *(Appeal to Common Folk)*
+- [Tagantjärele määramine](tagantjarele-maaramine.md) *(Post-Designation)*
+- [Tagasiulatuv põhjuslikkus](tagasiulatuv-pohjuslikkus.md) *(Retrogressive Causation)*
+- [Tahtlik teadmatus](tahtlik-teadmatus.md) *(Willed Ignorance)*
+- [Tavalisele inimesele viitamise eksitus](tavalisele-inimesele-viitamise-eksitus.md) *(Appeal to Common Folk)*
+- [Teadmatusel põhinev argument](teadmatusel-pohinev-argument.md) *(Argument from Ignorance)*
 - [Teemast möödarääkimise eksitus](teemast-moodaraakimise-eksitus.md) *(Avoiding the Issue)*
-- [Teie kook](teie-kook.md) *(Having Your Cake)*
 - [Tervele mõistusele viitamise eksitus](tervele-moistusele-viitamise-eksitus.md) *(Appeal to Common Sense)*
-- [Texas Sharpshooter Fallacy](texas-sharpshooter-fallacy.md) *(Texas Sharpshooter Fallacy)*
+- [Texase täpsuslaskuri eksitus](texase-tapsuslaskuri-eksitus.md) *(Texas Sharpshooter Fallacy)*
 - [Tingimuslausete äravahetamine](tingimuslausete-aravahetamine.md) *(Commutation of Conditionals)*
 - [Tokenism](tokenism.md) *(Tokenism)*
 - [Topeltstandard](topeltstandard.md) *(Double Standard)*
 - [Traditsioonile viitamise eksitus](traditsioonile-viitamise-eksitus.md) *(Appeal to Tradition)*
 - [Tõendamiskohustuse nihutamine](toendamiskohustuse-nihutamine.md) *(Shifting of the Burden of Proof)*
-- [Tõestus hirmutamisega](toestus-hirmutamisega.md) *(Proof by Intimidation)*
-- [Tõestus surrogaat](toestus-surrogaat.md) *(Proof Surrogate)*
-- [Type-Token Fallacy](type-token-fallacy.md) *(Type-Token Fallacy)*
+- [Tõestuse aseaine](toestuse-aseaine.md) *(Proof Surrogate)*
+- [Tähenärimine](tahenarimine.md) *(Logic Chopping)*
+- [Tüübi ja eksemplari eksitus](tuubi-ja-eksemplari-eksitus.md) *(Type-Token Fallacy)*
 
 ## U
 
@@ -270,38 +267,39 @@ Kokku: **238** loogikaviga
 
 - [Vaikuse eksitus](vaikuse-eksitus.md) *(Argument from Silence)*
 - [Vaimne eksitus](vaimne-eksitus.md) *(Spiritual Fallacy)*
-- [Valdav erand](valdav-erand.md) *(Overwhelming Exception)*
-- [Vale aksent](vale-aksent.md) *(Accent Fallacy)*
+- [Vale aktsent](vale-aksent.md) *(Accent Fallacy)*
 - [Vale autoriteedi eksitus](vale-autoriteedi-eksitus.md) *(Argument from False Authority)*
 - [Vale autoriteedile viitamise eksitus](vale-autoriteedile-viitamise-eksitus.md) *(Appeal to False Authority)*
 - [Vale dilemma](vale-dilemma.md) *(False Dilemma)*
-- [Vale efekt](vale-efekt.md) *(False Effect)*
-- [Vale ekvivalentsus](vale-ekvivalentsus.md) *(False Equivalence)*
 - [Vale omistamine](vale-omistamine.md) *(False Attribution)*
-- [Vale teisendus](vale-teisendus.md) *(False Conversion)*
-- [Vale tähelepanu keskpunktis](vale-tahelepanu-keskpunktis.md) *(Spotlight Fallacy)*
+- [Vale pööramine](vale-pooramine.md) *(False Conversion)*
+- [Vale samaväärsus](vale-samavaarsus.md) *(False Equivalence)*
+- [Vale tagajärg](vale-tagajarg.md) *(False Effect)*
 - [Valiku eksitus](valiku-eksitus.md) *(Alternative Advance)*
 - [Valikuline lugemine](valikuline-lugemine.md) *(Argument by Selective Reading)*
 - [Valikuline tähelepanu](valikuline-tahelepanu.md) *(Selective Attention)*
 - [Vandenõuteooria](vandenouteooria.md) *(Conspiracy Theory)*
 - [Vanusele viitamise eksitus](vanusele-viitamise-eksitus.md) *(Argument from Age)*
-- [Varastatud kontseptsiooni eksitus](varastatud-kontseptsiooni-eksitus.md) *(Stolen Concept Fallacy)*
+- [Varastatud mõiste eksitus](varastatud-moiste-eksitus.md) *(Stolen Concept Fallacy)*
 - [Vastandlikud tingimused](vastandlikud-tingimused.md) *(Conflicting Conditions)*
-- [Vastuseisu eksitus](vastuseisu-eksitus.md) *(Fallacy of Opposition)*
-- [Veekeetja loogika](veekeetja-loogika.md) *(Kettle Logic)*
+- [Vastaspoole eksitus](vastaspoole-eksitus.md) *(Fallacy of Opposition)*
+- [Vastuolu paisutamine](vastuolu-paisutamine.md) *(Inflation of Conflict)*
 - [Vigane võrdlus](vigane-vordlus.md) *(Faulty Comparison)*
 - [Viha peale mängimine](viha-peale-mangimine.md) *(Appeal to Anger)*
 - [Viltune valim](viltune-valim.md) *(Biased Sample Fallacy)*
+- [Vorm sisu üle](vorm-sisu-ule.md) *(Style Over Substance)*
 - [Võimalikkusele viitamise eksitus](voimalikkusele-viitamise-eksitus.md) *(Appeal to Possibility)*
-- [Võlts täpsus](volts-tapsus.md) *(Fake Precision)*
-- [Võltsimatus](voltsimatus.md) *(Unfalsifiability)*
 - [Võrdsusele viitamise eksitus](vordsusele-viitamise-eksitus.md) *(Appeal to Equality)*
+- [Väiksema termini lubamatu jaotus](vaiksema-termini-lubamatu-jaotus.md) *(Illicit Minor)*
+- [Väite vaikne kitsendamine](vaite-vaikne-kitsendamine.md) *(Hedging)*
 - [Väravapostide liigutamine](varavapostide-liigutamine.md) *(Moving the Goalposts)*
 
 ## Õ
 
 - [Õigemeelsuse eksitus](oigemeelsuse-eksitus.md) *(Righteousness Fallacy)*
-- [Õigused eksimisele](oigused-eksimisele.md) *(Rights To Ought Fallacy)*
+- [Õigusest kohustuseni eksitus](oigusest-kohustuseni-eksitus.md) *(Rights To Ought Fallacy)*
+- [Õlgmehe eksitus](olgmehe-eksitus.md) *(Strawman Fallacy)*
+- [Õõnestatud tugi](oonestatud-tugi.md) *(Subverted Support)*
 
 ## Ä
 
@@ -313,5 +311,6 @@ Kokku: **238** loogikaviga
 
 ## Ü
 
-- [Ülepikendatud nördimus](ulepikendatud-nordimus.md) *(Overextended Outrage)*
-- [Ümberarvestusavaldus](umberarvestusavaldus.md) *(Statement of Conversion)*
+- [Ükski tõeline šotlane](ukski-toeline-sotlane.md) *(No True Scotsman)*
+- [Ülekaalukas erand](ulekaalukas-erand.md) *(Overwhelming Exception)*
+- [Ülepaisutatud nördimus](ulepaisutatud-nordimus.md) *(Overextended Outrage)*

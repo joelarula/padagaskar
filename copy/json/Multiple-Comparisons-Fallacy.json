@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "Claiming that unexpected trends that occur through random chance alone in a data set with a large number of variables are meaningful.\n\nIn inductive arguments, there is always a chance that the conclusion might be false, despite the truth of the premises. This is often referred to as “confidence level.” In any given study or poll, there is a confidence level of less than 100%. If a confidence level is 95%, then one out of 20 similar studies will have a false conclusion. If you make multiple comparisons (either in the same study or compare multiple studies), say 20 or more where there is a 95% confidence level, you are likely to get a false conclusion. This becomes a fallacy when that false conclusion is seen as significant rather than a statistical probability.\n\nThis fallacy can be overcome by proper testing techniques and procedures that are outside the scope of this book.",
-  "logical_form": "",
+  "logical_form": "Out of N studies, A produced result X and B produced result Y.\n\nTomorrow’s headlines read, “Studies show Y”.\n\nThe study’s significance level was X.\n\nThe study compared multiple variables until some significant result was found.",
   "examples": [
     {
       "number": 1,

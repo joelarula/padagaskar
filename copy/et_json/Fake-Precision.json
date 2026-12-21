@@ -1,0 +1,25 @@
+{
+  "file": "nailise-tapsuse-eksitus.md",
+  "replaces": "volts-tapsus.md",
+  "title": "Näilise täpsuse eksitus",
+  "aka": [
+    "liigtäpsus",
+    "võlts täpsus",
+    "valesse kohta paigutatud täpsus",
+    "petlik täpsus"
+  ],
+  "description": "Ebausutavalt täpse statistika kasutamine, et jätta mulje tõest ja kindlusest, või andmetes esineva tühise erinevuse kasutamine valede järelduste tegemiseks.",
+  "logical_form": "Statistik X on põhjendamatult täpne ja selle tõesuse tõenäosus on A.\n\nStatistikut X tõlgendatakse nii, nagu oleks selle tõesuse tõenäosus A+B.\n\nStatistik X esindab seisukohta A.\n\nStatistik Y esindab seisukohta B.\n\nStatistik Y erineb statistikust X tühiselt.\n\nSeisukohta A peetakse seisukohast B oluliselt erinevaks.",
+  "examples": [
+    {
+      "example": "Giid: See fossiil siin on 120 000 003 aastat vana.\n\nKülastaja: Kust te seda teate?\n\nGiid: Sest kui ma kolm aastat tagasi siin tööle hakkasin, tegid eksperdid radiomeetrilise dateeringu ja ütlesid mulle, et see on 120 000 000 aastat vana.",
+      "explanation": "Kuigi see on pigem koomiline sketš kui midagi muud, näitab see giidi ekslikku arutlust: ta eeldas, et talle antud vanused olid aasta täpsusega."
+    },
+    {
+      "example": "Esimese ja teise koha vahe on paljudel juhtudel statistiliselt tühine, kuid me anname neile erinevustele kunstliku tähenduse. Kes oli *teine* inimene, kes Kuul kõndis… vaid mõni minut pärast Neil Armstrongi? Kas keegi mäletab, kes on maailma kiiruselt *teine* mees, kuigi ta võis jõuda finišisse vaid 0,01 sekundit pärast võitjat?",
+      "explanation": "Me omistame sageli tillukestele statistilistele erinevustele kunstlikult suure tähenduse. Eksitus on siis, kui järeldame, et esimese koha jooksja on teise koha jooksjast „palju kiirem“, kuigi vahe on 0,01 sekundit."
+    }
+  ],
+  "exceptions": "Tegelikkuses võivad tillukesed statistilised erinevused olla suure mõjuga, sõltumata meie tõlgendusest. Näiteks 0,01 sekundit liiga hilja auto eest kõrvale hüppamine võib tähendada vahet napi pääsemise ja surma vahel.",
+  "tips": "Ära aja näilist täpsust segi tegeliku sooritusega."
+}

@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "Using social norms to determine what is good or bad.  It is the idea that normality is the standard of goodness.  This is fallacious because social norms are not the same as norms found in nature or norms that are synonymous with the ideal function of a created system.  The conclusion, \"therefore, it is good\" is often unspoken, but clearly implied.",
-  "logical_form": "",
+  "logical_form": "*X is considered normal behavior.\n**Therefore, X is good behavior.*\n\n*X is not considered normal behavior.\n**Therefore, X is bad behavior.*\n\n*X is considered normal behavior.\n**Therefore, we should strive for X (normality).*",
   "examples": [
     {
       "number": 1,

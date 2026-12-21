@@ -1,0 +1,21 @@
+{
+  "file": "pohjendamatu-kontrast.md",
+  "title": "Põhjendamatu kontrast",
+  "aka": [
+    "mõned on / mõned ei ole"
+  ],
+  "description": "Eeldamine, et *implikatuur* tähendab *implikatsiooni*, kuigi loogiliselt see nii ei ole. *Implikatuur* on seos fakti, et keegi teeb väite, ja propositsiooni vahel. *Implikatsioon* on seos propositsioonide ehk väidete tähenduste vahel.",
+  "logical_form": "Mõned S on P.\n\nSeega mõned S ei ole P.\n\nMõned S ei ole P.\n\nSeega mõned S on P.",
+  "examples": [
+    {
+      "example": "Mõned ateistid on inimesed.\n\nSeega mõned ateistid ei ole inimesed.",
+      "explanation": "See võib nii olla, kuid me ei saa loogiliselt *implitseerida*, et see on nii, sest sõna „mõned“ kasutamine ei tähenda loogiliselt, et see ei tähenda „kõiki“. Igapäevakasutuses *implikeerib* „mõned“ küll „mitte kõiki“, mistõttu on see ekslik ja seda võiks kasutada petmiseks ilma tehniliselt valetamata."
+    },
+    {
+      "example": "Mõned kristlased ei ole juudid.\n\nSeega mõned kristlased on juudid.",
+      "explanation": "See, et me väitsime, et mõned kristlased ei ole juudid, ei tähenda, et saame loogiliselt järeldada, et mõned kristlased on juudid. Kuigi me võime seda *implikeerida*, väide seda ei *implitseeri*.\n\n**Lõbus fakt:** See on veel üks neist veidratest eksitustest, mis on lisatud täielikkuse huvides. Inimesed ei kasuta tavaliselt sõna „mõned“ sõnade „kõik“ või „mitte ükski“ asemel."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

@@ -1,0 +1,29 @@
+{
+  "file": "ad-hominem-solvav.md",
+  "title": "Ad hominem (solvav)",
+  "aka": [
+    "isiklik solvamine",
+    "isiklikud rünnakud",
+    "solvav eksitus",
+    "isikule viitamine",
+    "allika hukkamõistmine",
+    "sõimamine",
+    "karikatuuriga ümberlükkamine",
+    "isiku vastu",
+    "mehe vastu"
+  ],
+  "description": "Argumendi esitaja, mitte argumendi enda ründamine, kui rünnak isiku vastu on täiesti ebaoluline argumendi suhtes, mida isik esitab.",
+  "logical_form": "Isik 1 väidab Y-it.\n\nIsik 1 on idioot.\n\nSeega ei ole Y tõene.",
+  "examples": [
+    {
+      "example": "Minu vastane pakub, et maksude langetamine on hea mõte – ja seda ütleb naine, kes sööb igal õhtul pindi Ben & Jerry's jäätist!",
+      "explanation": "Tõsiasi, et naine armastab oma jäätist, ei ole maksude langetamisega kuidagi seotud ja on seega argumendi suhtes ebaoluline. *Ad hominem* rünnakud tehakse tavaliselt meeleheitest, kui inimene ei leia korralikku vastuargumenti."
+    },
+    {
+      "example": "Tony tahab, et me usuksime, et elu tekkimine oli „juhus“. Tony on jumalatu lurjus, kes on veetnud rohkem aega vanglas kui kirikus, nii et ainus teave, mida peaksime temalt arvesse võtma, on parim viis numbrimärkide valmistamiseks.",
+      "explanation": "Tony võib olla jumalatu lurjus. Võib-olla veetis ta tõesti rohkem aega kinni kui kirikus, kuid see kõik on ebaoluline tema argumendi või elu päritolu kohta esitatud väite tõesuse suhtes."
+    }
+  ],
+  "exceptions": "Kui rünnak isiku vastu on argumendi suhtes asjakohane, ei ole see eksitus. Meie esimeses näites, kui arutelu teemaks oleks maksude kaotamine ainult Ben & Jerry's jäätiselt, oleks tema söömisharjumustele osutamine tugev tõend huvide konflikti kohta.",
+  "tips": "Kui teised sind verbaalselt ründavad, võta seda komplimendina oma argumendi kvaliteedile. Tavaliselt on see märk nende meeleheitest."
+}

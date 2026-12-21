@@ -4,7 +4,7 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "Claiming that the cause is true or false based on what we know about the effect in a claim of causality that has not been properly established. The cause is often an implied claim, and it is this claim that is being deemed true or false, right or wrong.",
-  "logical_form": "",
+  "logical_form": "X apparently causes Y.\n\nY is wrong.\n\nTherefore, X is wrong.\n\nX apparently causes Y.\n\nY is right.\n\nTherefore, X is right.",
   "examples": [
     {
       "number": 1,
@@ -15,6 +15,11 @@
       "number": 2,
       "example": "The Church used to claim that giving 10% of your income to the Church will free a child’s soul from Limbo into Heaven, so clearly giving money to the Church is a scam!",
       "explanation": "Centuries ago, the Church did accept “contributions” to get loved ones out of “Limbo,” and it wasn’t until 2007 when the Church made it clear that Limbo was a theory and not an official doctrine of the Church, separating the Church from that belief. As for the argument, the false effect of “freeing a child’s soul from Limbo” does not warrant the conclusion that giving your money to the Church is a scam."
+    },
+    {
+      "number": 3,
+      "example": "*The presence of police at protests cause an escalation of violence. It was the case that at the protest last night attended by uniformed police, there was an escalation of violence. Therefore, police should not be at protests.*",
+      "explanation": "We begin with a causal claim: The presence of police at protests cause an escalation of violence (X apparently causes Y). This is just a claim at this point and has not been established, but because there was an escalation of violence (Y is right), it is concluded that the implied claim (police should not be at protests) is true (therefore, X is right). In reality, we don’t know what caused the escalation of violence, so we cannot conclude anything about the claim. In addition, we are assuming we have agreed to the condition:\n\n*If the presence of police at protests cause an escalation of violence, then there should be no presence of police at protests.*\n\nTo which we may not want to agree if we reason that the presence of police at protests results in a greater good."
     }
   ],
   "exceptions": "It can be difficult to parse the claim that is being said to be wrong or right, in which case the causal link might be what is really being rejected. In our first example, it is fallacious to conclude that there is no reason we shouldn’t watch TV close up. We parsed this from “Watching TV that close will make you go blind.” If one is claiming that the causal claim is what is false after showing the effect to be false, then there is no fallacy.\n\n*Mom: Watching TV that close will make you go blind, so move back!*\n*Jonny: That is B.S., Mom. Watching TV too close does NOT make someone go blind.*\n\n**Fun Fact:** This fallacy is different from the *false cause* fallacy (listed under *questionable cause*).",

@@ -1,0 +1,29 @@
+{
+  "file": "punane-heeringas.md",
+  "title": "Punane heeringas",
+  "aka": [
+    "teemast mööda",
+    "tähelepanu kõrvalejuhtimine [vorm]",
+    "teema vahetamine",
+    "vale rõhuasetus",
+    "Chewbacca kaitse",
+    "asjakohatu järeldus",
+    "asjakohatu tees",
+    "küsimuse hägustamine",
+    "ümberlükkamise eiramine"
+  ],
+  "description": "Püüd suunata argument teisele küsimusele, millele ümbersuunaja suudab paremini vastata. Kuigi see on sarnane *[küsimusest kõrvalehiilimise](https://www.logicallyfallacious.com/logicalfallacies/Avoiding-the-Issue)* eksitusega, on *punane heeringas* teadlik tähelepanu kõrvalejuhtimine eesmärgiga algsest argumendist loobuda.",
+  "logical_form": "Isik 1 esitab argumendi A.\n\nIsik 2 toob sisse argumendi B.\n\nArgumendist A loobutakse.",
+  "examples": [
+    {
+      "example": "Mike: Oma abikaasa petmine on moraalselt väär, miks sa küll seda tegid?\n\nKen: Aga mis on moraal täpsemalt?\n\nMike: See on kultuuride jagatud käitumiskoodeks.\n\nKen: Aga kes selle koodeksi loob?…",
+      "explanation": "Ken on edukalt juhtinud vestluse oma seksuaalsetelt eksirännakutelt sügavale eksistentsiaalsele arutelule moraali üle."
+    },
+    {
+      "example": "Billy: Kuidas saab universum olla 6000 aastat vana, kui me teame valguse kiirust, astronoomiliste objektide kaugust (üle 13 miljardi valgusaasta) ja fakti, et valgus on meieni jõudnud?\n\nMarty: 6000 aastat ei ole kindel arv. Universum võib olla kuni umbes 10 000 aastat vana.\n\nBilly: Kuidas sa selleni jõudsid?…",
+      "explanation": "Martyl on õnnestunud vältida laastavat küsimust, tuues sisse uue väitlusteema… nihutades noore Maa loomise ajajoont kohta, kus see ei pruugi Piibliga kokku langeda."
+    }
+  ],
+  "exceptions": "*Punase heeringa* kasutamine selleks, et juhtida tähelepanu eemale vastase *punaselt heeringalt*, võib toimida, kuid kas kahest veast saab õige?\n\n**Variatsioon:** *Tähelepanu kõrvalejuhtimine* on üldisem mõiste millegi eest tähelepanu kõrvalejuhtimise kohta. See võib olla meelelahutuse, piinlikkuse vältimise või mis tahes muul eesmärgil, sealhulgas argumenteerimisel.",
+  "tips": "Avalda oma sõpradele muljet, rääkides neile, et sellist kalaliiki nagu „punane heeringas“ ei olegi olemas; see viitab hoopis eriti terava lõhnaga kalale – tavaliselt heeringale, kuid mitte alati –, mis on tugevalt soolvees laagerdatud ja/või tugevalt suitsutatud."
+}

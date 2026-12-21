@@ -1,0 +1,22 @@
+{
+  "file": "eesliikme-ja-jarelliikme-eitamine.md",
+  "replaces": "eelduse-ja-tagajarje-eitamine.md",
+  "title": "Eesliikme ja järelliikme eitamine",
+  "aka": [
+    "väär transpositsioon"
+  ],
+  "description": "Formaalne eksitus, kus argumendi kehtivas transpositsioonivormis jäetakse eesliige ja järelliige omavahel vahetamata. Selle argumendi kehtiv vorm on järgmine:\n\nKui P, siis Q.\n\nSeega, kui mitte-Q, siis mitte-P.\n\nPane tähele, et vahetame (transponeerime) P ja Q ning seejärel eitame mõlemat. Eksituse teeme siis, kui jätame need transponeerimata (vahetamata).",
+  "logical_form": "Kui P, siis Q.\n\nSeega, kui mitte-P, siis mitte-Q.\n\nKui mitte-P, siis mitte-Q.\n\nSeega, kui P, siis Q.",
+  "examples": [
+    {
+      "example": "Kui Barry Manilow laulab armastuslaule, siis on ta gei.\n\nSeega, kui Barry Manilow ei laula armastuslaule, siis ta ei ole gei.",
+      "explanation": "Lisaks metsikult valele eeldusele, et kui Barry laulab armastuslaule, on ta gei, jätab järeldus eesliikme (Barry Manilow laulab armastuslaule) ja järelliikme (ta on gei) vahetamata; seega on see ekslik. Kui me aga järelduses eesliikme ja järelliikme transponeeriksime, oleks see täiesti kehtiv formaalne argument, isegi kui eeldus ei pruugi olla mõistlik oletus. Pea meeles, et kehtival, mitteekslikul formaalsel argumendil ei pea olema tõene järeldus – see peab lihtsalt säilitama tõesuse juhul, kui kõik eeldused on tõesed.\n\nKui Barry Manilow laulab armastuslaule, siis on ta gei.\n\nSeega, kui Barry Manilow ei ole gei, siis ta ei laula armastuslaule."
+    },
+    {
+      "example": "Kui Tom arvab, et kõik armastuslaule laulvad inimesed on geid, siis on ta idioot.\n\nSeega, kui Tom ei arva, et kõik armastuslaule laulvad inimesed on geid, siis ei ole ta idioot.",
+      "explanation": "Meil on sama probleem: järelduses jäetakse eesliige (Tom arvab, et kõik armastuslaule laulvad inimesed on geid) ja järelliige (ta on idioot) transponeerimata, kuigi eitasime mõlemat. Loodan, et näed, et sellest, et Tom ei arva, et kõik armastuslaule laulvad inimesed on geid, ei järeldu, et Tom ei ole mõnel muul põhjusel idioot. See argument on kehtetu ja seega ekslik.\n\n**Lõbus fakt:** Barry Manilow sündis nimega „Barry Alan Pincus“."
+    }
+  ],
+  "exceptions": "",
+  "tips": ""
+}

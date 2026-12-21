@@ -8,28 +8,42 @@ keel: "eesti"
 
 # Reifikatsioon
 
-(tuntud ka kui: abstraktsioon, konkretismist, ekslik konkreetsus, hüpostatisatsioon, haletsusväärne eksitus [vorm])
+(tuntud ka kui: abstraktsioon, konkretism, väärkonkreetsuse eksitus, hüpostaseerimine, pateetiline eksitus [vorm])
 
-inglise (also known as: abstraction, concretism, fallacy of misplaced concreteness, hypostatisation, pathetic fallacy [form of])
+*Ingliskeelsed nimetused: Reification, abstraction, concretism, fallacy of misplaced concreteness, hypostatisation, pathetic fallacy [form of]*
 
 **Kirjeldus:**
-Kui abstraktsiooni (abstraktset uskumust või hüpoteetilist konstruktsiooni) käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline üksus - kui ideed käsitletakse nii, nagu sellel oleks reaalne olemasolu.
+Kui abstraktsiooni (abstraktset uskumust või hüpoteetilist konstrukti) käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem – kui ideed käsitletakse nii, nagu oleks sel reaalne olemasolu.
 
 **Loogiline vorm:**
 
-* Abstraktsiooni X käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline üksus.
-* Kuna abstraktsiooni nähakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline üksus, on järeldus tõsi.*
+Abstraktsiooni X käsitletakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem.
 
-**Erand:** Enamikul juhtudel, isegi ülaltoodud näidetes, kasutatakse neid retooriliste vahenditena. Kui ümberkujundamine on tahtlik ja kahjutu ning seda ei kasutata väite või järelduse toetamiseks tõendina, ei ole see ekslik.
+Kuna abstraktsiooni nähakse nii, nagu oleks see konkreetne, reaalne sündmus või füüsiline olem, on järeldus tõene.
 
-*On aeg haarata oma tuleviku pallidest kinni.*
+**Näide 1:**
 
-Tulevik on abstraktsioon. Sellel puuduvad munandid. Kui see juhtuks, ei tahaks te tõenäoliselt neid haarata, sest teie tulevik võib teid seksuaalse väärkäitumise eest kohtusse kaevata.
+> Dr Simmons: Ma töötan selle kallal, kuidas pikendada inimese eluiga umbes 200 aastani.
+>
+> Misty: Sa kuulutad sõja Emakesele Loodusele ja Emake Loodus võidab alati!
 
-**Variatsioon:** *haletsusväärne eksitus* on elutute objektide käsitlemine nii, nagu neil oleks inimlikke tundeid, mõtteid või aistinguid.  Mõelge oma arvuti sõimamisele, kui see ei anna teile oodatud tulemusi.
+**Selgitus:** Siin kujutatakse „Emakest Loodust“ iseseisva olendina, kes on võimeline inimkonnaga sõdima. Kui see nii oleks, tunduks Emakese Loodusega jamamine mõttetu. Tegelikkuses oleme me osa loodusest ning saame loodust muuta ja oleme seda alati teinud – mõnikord halvemuse, kuid sageli paremuse poole.
 
-**Lõbus fakt:** *Reifikatsioon* sarnaneb *[antropomorfismiga](https://www.logicallyfallacious.com/logicalfallacies/Anthropomorphism)**, välja arvatud see, et *reifikatsioon* ei pea tegelema inimlike omadustega.
+**Näide 2:**
+
+> Kui oled sellele avatud, leiab armastus sinu üles.
+
+**Selgitus:** Armastus on abstraktsioon, mitte väike paks lendav vibu ja nooltega beebi, kes ohvreid otsib. Sellised armsad ütlused võivad olla halb nõuanne inimestele, kes muidu teeksid jõupingutusi romantilise partneri leidmiseks, kuid otsustavad seda mitte teha, uskudes, et see „armastuse olend“ on hõivatud nende ideaalse kaaslase otsimisega.
+
+**Erand:** Enamikul juhtudel, isegi ülaltoodud näidetes, kasutatakse neid retoorilise võttena. Kui reifikatsioon on teadlik ja kahjutu ega ole kasutusel väite või järelduse toetava tõendina, ei ole see ekslik.
+
+*On aeg oma tulevikul munadest kinni haarata.*
+
+Tulevik on abstraktsioon. Tal ei ole munandeid. Kui oleks, ei tahaks sa neist ilmselt kinni haarata, sest su tulevik võiks sind seksuaalse väärkäitumise eest kohtusse kaevata.
+
+**Variatsioon:** *Pateetiline eksitus* on elutute objektide käsitlemine nii, nagu oleks neil inimlikud tunded, mõtted või aistingud. Mõtle sellele, kuidas sa oma arvutit sõimad, kui see ei anna oodatud tulemusi.
+
+**Lõbus fakt:** *Reifikatsioon* sarnaneb *[antropomorfismiga](antropomorfism.md)*, välja arvatud see, et *reifikatsioon* ei pea olema seotud inimlike omadustega.
 
 **Viited:**
 - reification | literature | Britannica.com. (n.d.). Retrieved from https://www.britannica.com/topic/reification
-

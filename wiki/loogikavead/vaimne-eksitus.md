@@ -10,33 +10,32 @@ keel: "eesti"
 
 (tuntud ka kui: vaimne vabandus)
 
-inglise (also known as: spiritual excuse)
+*Ingliskeelsed nimetused: Spiritual Fallacy, spiritual excuse*
 
 **Kirjeldus:**
-Nõuda, et midagi, mis on mõeldud olema sõnasõnaline, on tegelikult "vaimne" kui selgitus või õigustus millelegi, mis muidu ei sobiks selgitusse.
+Nõudmine, et midagi, mis oli mõeldud sõna-sõnalt, on tegelikult „vaimne“, selgitusena või õigustusena millelegi, mis muidu selgitusse ei sobiks.
 
 **Loogiline vorm:**
 
-* X-l pole mõtet; seetõttu mõeldi X-i "vaimses" tähenduses.
+X ei ole mõistlik; seega oli X mõeldud „vaimses“ mõttes.
 
 **Näide 1:**
 
 > Muidugi ei ole Koraan ajaloo- ega teadusraamat, kuid iga selle lugu sisaldab vaimset tõde.
 
-**Selgitus:** Kuna me ei saa määratleda ega tõestada "vaimset tõde", võib kõik olla vaimne tõde.
+**Selgitus:** Kuna me ei saa „vaimset tõde“ defineerida ega tõestada, võib vaimne tõde olla ükskõik mis.
 
 **Näide 2:**
 
-> 2011. aastal ülestõusmist ennustanud jutlustaja Harold Camping ütles, et ülestõusmine tuli tegelikult, kuid see oli "vaimne" ülesvõtmine.  Loomulikult ei saa seda kuidagi demonstreerida.
+> Harold Camping, jutlustaja, kes ennustas ülesvõtmist 2011. aastal, ütles, et ülesvõtmine tegelikult toimus, kuid see oli „vaimne“ ülesvõtmine. Muidugi ei ole mingit võimalust seda näidata.
 
-**Selgitus:** Me ei saa kasutada "vaimset" kui vanglast vabanemise kaarti, et varjata ilmset vastuolu.
+**Selgitus:** Me ei saa kasutada „vaimset“ kui vanglast vabanemise kaarti, et varjata ilmset vastuolu.
 
-**Erand:** See ei ole eksitus, kui seda nimetatakse konkreetselt "vaimseks".
+**Erand:** See ei ole eksitus, kui sellele viidatakse konkreetselt kui „vaimsele“.
 
-"ja jõid sedasama vaimset jooki, sest nad jõid neid saatnud vaimsest kaljust ja see kalju oli Kristus." (1Kr 10:4)
+„ja jõid kõik sedasama vaimulikku jooki; sest nad jõid vaimulikust kaljust, mis neid saatis, ja see kalju oli Kristus.“ (1Kr 10:4)
 
-**Nipp:** Järgmine kord, kui teid kiiruseületamise eest kõrvale tõmmatakse, öelge politseinikule, et ületasite kiirust ainult "vaimselt". Vaadake, kas see töötab.
+**Nipp:** Järgmine kord, kui sind kiiruseületamise eest kinni peetakse, ütle politseinikule, et ületasid kiirust ainult „vaimselt“. Vaata, kas see toimib.
 
 **Viited:**
 - This is an original logical fallacy named by the author.
-

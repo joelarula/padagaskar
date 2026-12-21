@@ -1,0 +1,25 @@
+{
+  "file": "teemast-moodaraakimise-eksitus.md",
+  "title": "Teemast möödarääkimise eksitus",
+  "aka": [
+    "küsimusest kõrvalehiilimine [vorm]",
+    "asjast mööda panemine",
+    "teemast kõrvalekaldumine",
+    "kõrvalepõige",
+    "tähelepanu kõrvalejuhtimine [vorm]"
+  ],
+  "description": "Kui argumenteerija vastab argumendile, käsitlemata selle punkte. Erinevalt *[õlgmehe eksitusest](https://www.logicallyfallacious.com/logicalfallacies/Strawman-Fallacy)* ei loo teemast möödarääkimine tähelepanu kõrvalejuhtimiseks seosetut argumenti, vaid lihtsalt väldib argumenti.",
+  "logical_form": "Isik 1 esitab väite X.\n\nIsik 2 teeb asjasse mittepuutuva avalduse.\n\nPublik ja/või isik 1 unustab väite X.",
+  "examples": [
+    {
+      "example": "Daryl: Vasta ausalt – kas sa arvad, et kui me oleksime sündinud ja üles kasvanud Iraanis, Iraani vanemate juures, oleksime ikka kristlased või oleksime moslemid?\n\nRoss: Ma arvan, et need meist, kes on üles kasvanud kohas, kus õpetatakse kristlust, on õnnelikud.\n\nDaryl: Olen nõus, aga kas sa arvad, et kui me oleksime sündinud ja üles kasvanud Iraanis, Iraani vanemate juures, oleksime ikka kristlased või oleksime moslemid?\n\nRoss: Su usk on nõrk – sa pead Jumalat paluma, et ta selle tugevamaks teeks.\n\nDaryl: Küllap sul on õigus. Mida ma küll mõtlesin?",
+      "explanation": "Mõnele küsimusele pole lihtne vastata ja mõnda vastust pole lihtne omaks võtta. Kuigi sel hetkel võib tunduda, et küsimusest kõrvalehiilimine on parim tegutsemisviis, on see tegelikult mõistusest ja ausast uurimisest loobumine ning seega eksitus."
+    },
+    {
+      "example": "Molly: Kell on kolm öösel, sa oled purjus, huulepulgaga koos ja su särk on tagurpidi seljas! Kas sa sooviksid end selgitada?\n\nRick: Ma olin poistega väljas.\n\nMolly: Ja huulepulk?\n\nRick: Sa näed täna imeline välja, kullake!\n\nMolly: (pehmenedes) Arvad või? Ma käisin täna juuksuris!",
+      "explanation": "Küsitlust pole raske kõrvale juhtida, nii et ole selliste katsete suhtes valvas."
+    }
+  ],
+  "exceptions": "Mõnikord on kõrvalepõige hea viis väga emotsionaalse vaidluse pinget leevendada. Naljakas lugu, nali või mis tahes muu „paus“ võib kohati olla väga hea asi. Peaasi, et teema juurde hiljem tagasi tullakse.",
+  "tips": "Ära väldi küsimusi, mille vastused sulle ehk ei meeldi. Vaata neile otse näkku ja tegele tõega.\n\n**Variatsioon:** *Tähelepanu kõrvalejuhtimine* võib olla *[teemast möödarääkimise](https://www.logicallyfallacious.com/logicalfallacies/Avoiding-the-Issue)* vorm, kuid ei pea olema ainult verbaalne. Näiteks kui sulle esitatakse küsimus, millele sa ei oska vastata, ja sa teesklad, et su telefon heliseb, ütled, et pead tualetti minema, teesklad südamerabandust jne."
+}

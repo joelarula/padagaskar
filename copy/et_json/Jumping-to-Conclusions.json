@@ -1,0 +1,25 @@
+{
+  "file": "jareldustega-kiirustamine.md",
+  "replaces": "jarelduste-juurde-huppamine.md",
+  "title": "Järeldustega kiirustamine",
+  "aka": [
+    "kiirustav järeldus",
+    "kiirustav otsus",
+    "järeldustele hüppamine",
+    "spetsiifilisus"
+  ],
+  "description": "Järelduse tegemine ilma tõendite hindamiseks või argumendi läbimõtlemiseks vajalikku aega võtmata.",
+  "logical_form": "Tõendeid esitatakse või vaadatakse läbi vähe või üldse mitte.\n\nTehakse järeldus.",
+  "examples": [
+    {
+      "example": "Naine: Kas me peaksime maja ära ostma?\n\nMees: Maakler ei maininud mingeid probleeme, nii et olen kindel, et kõik on korras. Ostame ära!",
+      "explanation": "Mees teeb rutaka järelduse, et majal ei ole probleeme, lihtsalt sellepärast, et inimene, kellele makstakse maja müümise eest, ei maininud ühtegi probleemi. See on ekslik arutlus."
+    },
+    {
+      "example": "Kell on palju ja me peame ikka veel kooli eelarve üle otsustama. Mis te arvate, kui jätaksime selle nii, nagu on, ja läheksime koju?",
+      "explanation": "Ei ole mõistlik eeldada järeldust, et eelarve tuleks jätta nii, nagu on, lähtudes soovist koju minna."
+    }
+  ],
+  "exceptions": "On palju olukordi, kus on vaja kiireid otsuseid ja tõendeid ei saa täielikult uurida – sellistes olukordades peame jõudma parima võimaliku järelduseni olemasolevate ressurssidega.",
+  "tips": "Kui keegi annab sulle otsuse tegemiseks põhjendamatult lühikese aja, on see peaaegu alati katse sind kriitilisest mõtlemisest heidutada. Kui sul ei ole sinu arvates mõistlikku aega hästi põhjendatud järelduseni jõudmiseks – kõnni minema."
+}

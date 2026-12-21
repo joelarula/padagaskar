@@ -1,0 +1,21 @@
+{
+  "file": "vaimne-eksitus.md",
+  "title": "Vaimne eksitus",
+  "aka": [
+    "vaimne vabandus"
+  ],
+  "description": "Nõudmine, et midagi, mis oli mõeldud sõna-sõnalt, on tegelikult „vaimne“, selgitusena või õigustusena millelegi, mis muidu selgitusse ei sobiks.",
+  "logical_form": "X ei ole mõistlik; seega oli X mõeldud „vaimses“ mõttes.",
+  "examples": [
+    {
+      "example": "Muidugi ei ole Koraan ajaloo- ega teadusraamat, kuid iga selle lugu sisaldab vaimset tõde.",
+      "explanation": "Kuna me ei saa „vaimset tõde“ defineerida ega tõestada, võib vaimne tõde olla ükskõik mis."
+    },
+    {
+      "example": "Harold Camping, jutlustaja, kes ennustas ülesvõtmist 2011. aastal, ütles, et ülesvõtmine tegelikult toimus, kuid see oli „vaimne“ ülesvõtmine. Muidugi ei ole mingit võimalust seda näidata.",
+      "explanation": "Me ei saa kasutada „vaimset“ kui vanglast vabanemise kaarti, et varjata ilmset vastuolu."
+    }
+  ],
+  "exceptions": "See ei ole eksitus, kui sellele viidatakse konkreetselt kui „vaimsele“.\n\n„ja jõid kõik sedasama vaimulikku jooki; sest nad jõid vaimulikust kaljust, mis neid saatis, ja see kalju oli Kristus.“ (1Kr 10:4)",
+  "tips": "Järgmine kord, kui sind kiiruseületamise eest kinni peetakse, ütle politseinikule, et ületasid kiirust ainult „vaimselt“. Vaata, kas see toimib."
+}

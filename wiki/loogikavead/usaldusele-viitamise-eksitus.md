@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Trust"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Trust"
 loogikavea_nimi: "Usaldusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Trust"
 keel: "eesti"
@@ -7,39 +8,46 @@ keel: "eesti"
 
 # Usaldusele viitamise eksitus
 
-Loogikaviga, mis seisneb veendumuses, et kui allikas on usaldusväärne, siis peab kogu sealt pärinev info olema tõene, või vastupidi – kui allikas on ebausaldusväärne, siis on kogu sealt pärinev info automaatselt vale. See on ekslik, kuna iga väidet või argumenti tuleks hinnata selle enda sisu ja tõendusmaterjali põhjal, sõltumata allika üldisest mainest.
+(tuntud ka kui: umbusaldusele viitamine [vastand], usaldusväärsusele viitamine)
 
-Tuntud ka kui: *usaldusväärsuse eksitus*, *ebausalduse eksitus* (vastandina).
+*Ingliskeelsed nimetused: Appeal to Trust, appeal to distrust [opposite], appeal to trustworthiness*
 
-### Loogilised vormid
+**Kirjeldus:**
+Veendumus, et kui allikat peetakse usaldusväärseks või ebausaldusväärseks, siis peab igasugune sellest allikast pärinev teave olema vastavalt tõene või väär. See on problemaatiline, sest iga argumenti, väidet või seisukohta tuleks hinnata selle enda väärtuste põhjal.
 
-**Vorm A (positiivne):**
-Allikas X on usaldusväärne infoallikas.
-Allikas X esitas väite Y.
-Seetõttu peab väide Y olema tõene.
+Siia ei kuulu kellegi või millegi **peale** lootmine. Näiteks kui me usaldame oma lapsi, et nad teevad teatud olukorras õigeid otsuseid, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie turvavööd töötavad, kui neid vaja on, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie kutsikas jätab meile vaibale kingituse, kui me teda kella 7.00-ks hommikul välja ei lase, ei kasuta me eksitavat arutlust. Kui me väljendame kellegi vastu usaldust, väljendame sisuliselt teatud kindlusastet, **mitte ei esita absoluutset väidet millegi tõesuse või vääruse kohta**.
 
-**Vorm B (negatiivne):**
-Allikas X on ebausaldusväärne infoallikas.
-Allikas X esitas väite Y.
-Seetõttu peab väide Y olema vale.
+**Loogiline vorm:**
 
-### Näide #1
-"Ma lugesin ajalehest *Wall Street Journal*, et sealiha futuurid on praegu parim investeering. Seega ma vajan miljonit eurot, et see tehing kohe ära teha – see on kindel võit!"
+Allikas X on usaldusväärne teabeallikas.
 
-**Selgitus:** Kuigi *Wall Street Journal* on üldiselt tunnustatud ja usaldusväärne majandusväljaanne, ei tähenda see, et iga sealne ennustus või arvamusartikkel on absoluutne tõde. Investeerimisnõuanded on loomult riskantsed ja isegi parimad allikad võivad eksida või esitada kallutatud informatsiooni.
+Väite Y esitas allikas X.
 
-### Näide #2
-"Jack: Ma lugesin kollasest ajakirjast, et see kuulus staar on jälle võõrutusravil.
-Cindy: See on jama! Sa ei saa seda ajakirja usaldada rohkem kui väikelast naelapüstoliga. Järelikult staar ei ole ravil."
+Seega peab väide Y olema tõene.
 
-**Selgitus:** Kuigi kõmulehed ei ole tuntud oma eetilise ajakirjanduse poolest, räägivad nad vahel siiski tõtt. Väite täielik ja ennatlik ümberlükkamine pelgalt allika halva maine tõttu on loogiliselt vigane (see on sarnane [isikuründe eksitusega](isikurunde-eksitus.md)).
+Allikas X on umbusaldatud teabeallikas.
 
-### Erand
-See ei ole loogikaviga, kui me räägime usaldusest kui kindlustundest või tõenäosusest, mitte absoluutsest tõesusest. On mõistlik olla rohkem kindel targa ja ausa inimese sõnades kui tuntud valetaja omades, kuid see ei taga lõplikku tõde. Samuti ei ole eksitus usaldada seadmeid (nt turvavööd) või lähedasi inimesi nende igapäevastes otsustes, kuna see ei ole väide universaalse tõe kohta.
+Väite Y esitas allikas X.
 
-### Nõuanne
-Püüa hoida oma veendumuse taset proportsionaalsena allika usaldusväärsusega, kuid säilita alati kriitiline meel väite sisu suhtes. Isegi parimad meist eksivad ja isegi halvimad võivad mõnikord rääkida tõtt.
+Seega peab väide Y olema väär.
+
+**Näide 1:**
+
+> Ma lugesin ajalehest Wall Street Journal, et seakõhud on hea investeering. Kas ma võiksin siis miljon dollarit laenata, et investeerida?
+
+**Selgitus:** *Wall Street Journalit* võiks mõistlikult pidada usaldusväärseks allikaks (pole oluline, kas sina nõustud, peaasi et argumenteerija nii arvab). Antud juhul näib teave olevat pigem arvamus kui fakt – ja investeerimisprognoos, mis on oma olemuselt riskantne ning mille tõeväärtus on seetõttu küsitav.
+
+**Näide 2:**
+
+> Cindy: Ma lugesin Global Enquirerist, et Bingo Kelly, kuulus filmitäht, on võõrutusravil.
+>
+> Jack: See on jama! Global Enquirerit ei saa usaldada rohkem kui väikelast naelapüstoliga.
+
+**Selgitus:** *Global Enquirer* ei pruugi olla tuntud kvaliteetse ajakirjanduse ja tõetruu kajastuse poolest. Kuid isegi kõige ebausaldusväärsemad allikad jagavad mõnikord tõest teavet. Kuigi võib olla hea heuristika (rusikareegel) suhtuda sellise ebausaldusväärse allika väidetesse väga skeptiliselt, ei saa selliseid väiteid ilma hea põhjuseta nii enesekindlalt kõrvale heita.
+
+**Erand:** Kuni keegi väidab teatud kindlusastet, selle asemel et eeldada tõesust või väärust, eksitust ei ole. Usaldusväärsus mõjutab seda, kui kindel peaks olema, kuid mitte täielikku kindlust.
+
+**Nipp:** Püüa hoida oma kindlusaste proportsionaalne oma usalduse tasemega.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Trust." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Trust
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

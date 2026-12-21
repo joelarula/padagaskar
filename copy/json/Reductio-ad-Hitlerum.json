@@ -8,7 +8,7 @@
     "Hitler card"
   ],
   "description": "The attempt to make an argument analogous with Hitler or the Nazi party.  Hitler is probably the most universally despised figure in history, so any connection to Hitler, or his beliefs, can (erroneously) cause others to view the argument in a similar light.  However, this fallacy is becoming more well known as is the fact that it is most often a desperate attempt to render the truth claim of the argument invalid out of lack of a good counter argument.",
-  "logical_form": "",
+  "logical_form": "Person 1 suggests that Y is true.\n\nHitler liked Y.\n\nTherefore, Y is false.\n\nPerson 1 suggests that Y is true.\n\nPerson 1’s rhetoric sounds a bit like Hitler’s.\n\nTherefore, Y is false.",
   "examples": [
     {
       "number": 1,

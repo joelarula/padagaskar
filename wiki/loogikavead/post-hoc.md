@@ -1,38 +1,38 @@
 ---
 allikad:
   - "https://www.logicallyfallacious.com/post-hoc.html"
-loogikavea_nimi: "Post Hoc"
+loogikavea_nimi: "Post hoc"
 ingliskeelne_nimi: "Post Hoc"
 ladinakeelne_nimi: "post hoc ergo propter hoc"
 keel: "eesti"
 ---
 
-# Post Hoc
+# Post hoc
 
 *post hoc ergo propter hoc*
 
-(tuntud ka kui: peale seda, seega sellepärast, post hoc ratsionaliseerimine)
+(tuntud ka kui: pärast seda, järelikult selle tõttu, post hoc ratsionaliseerimine)
 
-inglise (also known as: after this, therefore because of this, post hoc rationalization)
+*Ingliskeelsed nimetused: Post Hoc, after this, therefore because of this, post hoc rationalization*
 
 **Kirjeldus:**
-Väide, et kuna sündmus Y järgnes sündmusele X, pidi sündmus Y olema põhjustatud sündmusest X, ilma põhjuslikku seost korralikult kindlaks tegemata.
+Väide, et kuna sündmus Y järgnes sündmusele X, pidi sündmuse Y põhjustama sündmus X, ilma et põhjuslikkust oleks korralikult kindlaks tehtud.
 
 **Loogiline vorm:**
 
-* Esines Y, siis tekkis X.
-* Seetõttu põhjustas Y X.
+Toimus Y, seejärel toimus X.
+
+Seega põhjustas Y X-i.
 
 **Näide 1:**
 
-> Doug on veendunud, et tal on õnnelik aluspesu. Ühel korral, kui ta unustas oma õnnepesu selga panna, sai ta parkimistrahvi. Doug järeldab, et kuna ta unustas oma õnnepesu kandma, sai ta pileti. Doug ei pese oma õnnepesu sageli. See osa ei ole näite puhul asjakohane, kuid häirib sellegipoolest.
+> Doug on veendunud, et tal on õnnepesu. Ühel korral, kui ta unustas oma õnnepesu selga panna, sai ta parkimistrahvi. Doug järeldab, et ta sai trahvi, kuna unustas õnnepesu selga panna. Doug ei pese oma õnnepesu just sageli. See osa ei ole näite seisukohast oluline, kuid on sellegipoolest häiriv.
 
-**Selgitus:** Doug ei püüa välja selgitada kõige tõenäolisemaid põhjuslikke tegureid parkimispileti saamiseks. Selle asemel, suuresti *kinnituskallutatuse* tõttu, esitab ta põhjusliku seose väite sündmuste järjekorra alusel (kõigepealt unustas ta õnneliku aluspesu, siis sai pileti.)****
+**Selgitus:** Doug ei püüagi kindlaks teha parkimistrahvi saamise kõige tõenäolisemaid põhjuslikke tegureid. Selle asemel esitab ta suuresti *kinnituskalde* tõttu põhjuslikkuse väite sündmuste järjekorra põhjal (kõigepealt unustas ta oma õnnepesu, siis sai trahvi).
 
-**Erand:** Kui väidetakse, et Y põhjustas X, lisades täiendavaid üksikasju, mis tuvastavad põhjusliku seose, siis see eksitus ei kehti.
+**Erand:** Kui keegi väidab, et Y põhjustas X-i, lisades täiendavaid üksikasju, mis põhjuslikkuse korralikult kindlaks teevad, see eksitus ei kehti.
 
-**Lõbus fakt:** külgetõmbeseaduses on mõni mittemüstiline tõde. See, mis teile meeldib, kohandab teie käitumist tõenäolisemalt viisil, mis aitab teie kinnisidee reaalsuseks muuta. Näiteks kui soovite rohkem kui midagi ülikooli lõpetada, õpite tõenäoliselt rohkem, küsite lisaabi ja saate vähem tunde. Maagiat pole vaja.****
+**Lõbus fakt:** Külgetõmbeseaduses on teatav mittemüstiline tõde. Selle järgi, mille üle sa kinnisideeliselt mõtled, kohandad sa tõenäolisemalt oma käitumist viisil, mis aitab su kinnisideel tegelikkuseks saada. Näiteks kui tahad üle kõige ülikooli lõpetada, õpid tõenäoliselt kõvemini, küsid lisaabi ja jätad vähem loenguid vahele. Maagiat pole vaja.
 
 **Viited:**
 - Post Hoc, Ergo Propter Hoc on JSTOR. (n.d.). Retrieved July 16, 2020, from [https://www.jstor.org/stable/20126985?seq=1](https://www.jstor.org/stable/20126985?seq=1)
-

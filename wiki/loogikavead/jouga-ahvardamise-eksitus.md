@@ -1,40 +1,50 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Force"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Force"
 loogikavea_nimi: "Jõuga ähvardamise eksitus"
 ingliskeelne_nimi: "Appeal to Force"
+ladinakeelne_nimi: "argumentum ad baculum"
 keel: "eesti"
 ---
 
 # Jõuga ähvardamise eksitus
 
-Kui põhjenduse asemel kasutatakse järelduse õigustamiseks jõudu, sundi või isegi jõuga ähvardamist.
+*argumentum ad baculum*
 
-Tuntud ka kui: *argumentum ad baculum*, kaikale viitamine (*appeal to the stick*), nuiaga ähvardamine.
+(tuntud ka kui: argument nuiale, kepile viitamine)
 
-### Loogiline vorm
+*Ingliskeelsed nimetused: Appeal to Force, argument to the cudgel, appeal to the stick*
 
-Kui sa ei aktsepteeri X-i tõesena, siis ma teen sulle haiget (või karistan sind).
+**Kirjeldus:**
+Kui järelduse õigustamise katses kasutatakse põhjuse asemel jõudu, sundi või isegi jõuga ähvardamist.
 
-### Näide #1
-**Melvin:** "Ülemus, miks ma pean nädalavahetustel töötama, kui keegi teine firmas seda ei tee?"
-**Ülemus:** "Kas ma haistan siin allumatust? Ma võin portaali kaudu väga kiiresti uue töötaja leida, tead küll."
+**Loogiline vorm:**
 
-**Selgitus:** Melvin esitas õigustatud küsimuse, millele ta ei saanud sisulist vastust. Selle asemel pareeriti tema küsimus varjatud ähvardusega kaotada töökoht.
+Kui sa ei aktsepteeri X-i tõesena, teen ma sulle haiget.
 
-### Näide #2
-**Jordan:** "Isa, miks ma pean oma suve kristlikus laagris veetma?"
-**Isa:** "Sest kui sa ei lähe, siis veedad sa terve suve oma toas luku taga, kus sul pole lugemiseks muud kui piibel!"
+**Näide 1:**
 
-**Selgitus:** Mõistuspärase põhjenduse asemel andis isa Jordanile kirjelduse karistusest, mis teda eiramise korral ees ootab.
+> Melvin: Ülemus, miks ma pean nädalavahetustel töötama, kui keegi teine ettevõttes seda ei tee?
+>
+> Ülemus: Kas ma tunnen siin allumatust? Tead, tänu Craigslistile leian ma väga kiiresti uue töötaja.
 
-### Erand
-Kui jõudu või ähvardust ei kasutata mitte loogilise põhjendusena, vaid kirjeldatakse faktilist tagajärge (eriti kui sellega kaasneb legitiimne põhjus), siis ei pruugi see olla ekslik.
+**Selgitus:** Melvin esitas õigustatud küsimuse, millele ta ei saanud õigustatud vastust, vaid tema küsimus juhiti kõrvale jõuga ähvardamisega (töölt väljasurumisega).
 
-*Näide: Melvin: "Ülemus, miks ma pean seda totaka välimusega kiivrit kandma?" Ülemus: "See on riiklik ohutusseadus ja seega firma reegel. Ilma kiivrita siin objektil viibida ei tohi – see on su enda ohutuse huvides."*
+**Näide 2:**
 
-### Nõuanne
-Ära lase teistel end sundida midagi tõena aktsepteerima pelgalt hirmu tõttu. Tõde peaks põhinema tõenditel, mitte survel.
+> Jordan: Isa, miks ma pean oma suve Jeesuse-laagris veetma?
+>
+> Isa: Sest kui sa ei lähe, veedad terve suve oma toas, kus sul pole muud kui Piibel!
+
+**Selgitus:** Põhjuse asemel andis isa Jordanile kirjelduse karistusest, mis järgneks.
+
+**Erand:** Kui jõudu, sundi või jõuga ähvardamist ei kasutata põhjusena, vaid faktina või tagajärjena, ei oleks see ekslik, eriti kui „ähvardusega“ – otsese või vihjatuga – antakse ka õigustatud põhjus.
+
+Melvin: Ülemus, miks ma pean seda totaka välimusega kiivrit kandma?
+
+Ülemus: See on osariigi seadus ja seega ettevõtte reegel. Pole kiivrit, pole tööd.
+
+**Nipp:** Kui sa ei ole võlaori (ori) või ei ela veel oma vanematega (ori), ära luba teistel end sundida midagi tõesena aktsepteerima.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Force." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Force
+- Jason, G. (1987). The nature of the argumentum ad baculum. *Philosophia*, *17*(4), 491–499. https://doi.org/10.1007/BF02381067

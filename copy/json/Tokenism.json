@@ -15,6 +15,11 @@
       "number": 2,
       "example": "*Mr. McBoss' company consists of 50 executives who are all men, and 50 secretaries who are all women.  To show he is all about equal opportunity, he has agreed to hire a woman executive.*",
       "explanation": "This \"token\" gesture does not come close to making up for the disproportionate hiring practices of Mr. McBoss' company."
+    },
+    {
+      "number": 3,
+      "example": "In the summer of 2020 when racial tensions were high, many media sources did their part to solve racism by capitalizing the “B” when referring to black people while keeping the “w” lowercase when referring to white people. Some sources that picked up this story saw this as a token gesture to help shield them from public claims of racism.",
+      "explanation": ""
     }
   ],
   "exceptions": "If a token gesture is seen as a token, and not as an adequate substitute, it is not a fallacy.\n\n*I know I have a weight problem, and I am trying.  So far, I have replaced my usual breakfast of doughnuts with a single grapefruit.*\n\n**Fun Fact: **Some attempts to solve racism are Stupid with a capital “S.”",

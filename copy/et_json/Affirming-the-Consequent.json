@@ -1,0 +1,32 @@
+{
+  "file": "jarelliikme-jaatamine.md",
+  "replaces": "pohjus-tagajärje-eksitus.md",
+  "title": "Järelliikme jaatamine",
+  "aka": [
+    "pöördviga",
+    "järelliikme eksitus",
+    "järelliikme kinnitamine",
+    "järelliikme jaatus"
+  ],
+  "description": "Formaalse loogika viga, mille puhul öeldakse, et kui järelliige on tõene, on selle tulemusena tõene ka eesliige.",
+  "logical_form": "Kui P, siis Q.\n\nQ.\n\nSeega P.",
+  "examples": [
+    {
+      "example": "Kui makse langetatakse, on mul rohkem raha kulutada.\n\nMul on rohkem raha kulutada.\n\nSeega peab makse olema langetatud.",
+      "explanation": "Mul võis olla rohkem raha kulutada lihtsalt sellepärast, et loobusin kokaiinist, prostituutide teenustest ja hülgepoegade nuiamise ekspeditsioonidest."
+    },
+    {
+      "example": "Kui see on pruun, lase see alla.\n\nMa lasin selle alla.\n\nSeega oli see pruun.",
+      "explanation": "Ei! Ma ei pidanud järgima reeglit „kui see on kollane, las ta olla“ – tegelikult, kui ma seda reeglit järgiksin, oleksin ilmselt siiani vallaline. Väljaöeldud reegel on lihtsalt: „kui see on pruun“ (*eesliige*), siis (vihjatud) „lase see alla“ (*järelliige*). Sellest ei saa järeldada, et tohime selle alla lasta AINULT siis, kui see on pruun. See on viga – loogikaviga."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "Kui täna sajab vihma, on tänavad märjad. Tänavad on märjad, järelikult sadas vihma.",
+      "explanation": "Tänavad võivad olla märjad ka muudel põhjustel – näiteks võis tänavapesuauto just üle sõita või lõhkes kuskil veetoru. Järelliikme (märjad tänavad) tõesus ei tõesta eesliiget (vihm)."
+    }
+  ],
+  "exceptions": "Puuduvad.",
+  "tips": "Kui see on kollane, lase see ka alla. Eriti kui oled abielus ja tahad selleks jääda.",
+  "local_notes": "Viga ei teki „siis ja ainult siis“ tüüpi seose (ekvivalentsi) puhul, kus eesliige ja järelliige on teineteisega üksüheses seoses. Näiteks: „Kui täna on teisipäev, siis homme on kolmapäev.“ Kuna kolmapäevale eelneb *ainult* teisipäev, on järeldus korrektne."
+}

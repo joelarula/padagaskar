@@ -1,0 +1,22 @@
+{
+  "file": "uudsusele-viitamise-eksitus.md",
+  "title": "Uudsusele viitamise eksitus",
+  "aka": [
+    "uuele viitamine",
+    "ad novitam [vahel kirjutatakse ka nii]"
+  ],
+  "description": "Väitmine, et midagi uut või modernset on olemasolevast olukorrast (status quo) parem, tuginedes ainuüksi selle uudsusele.",
+  "logical_form": "X on olnud olemas juba aastaid.\n\nY on uus.\n\nSeega on Y parem kui X.",
+  "examples": [
+    {
+      "example": "Kaks sõna: New Coke.",
+      "explanation": "Need, kes elasid läbi Coca-Cola identiteedikriisi 1980ndate keskel, teavad, milline segadus see ettevõtte jaoks oli. Tegelikult on „New Coke'i katastroof“, nagu seda tavaliselt nimetatakse, sõna otseses mõttes õpikunäide sellest, kuidas püütakse parandada seda, mis pole katki. Coke'i peamine turundusnõks oli uudsusele viitamine ja see kukkus haledalt läbi – kuigi enamikule inimestele (55%) meeldis New Coke'i maitse tegelikult rohkem, oli vana „parem“."
+    },
+    {
+      "example": "Bill: Hei, kas sa kuulsid, et meil on nüüd uus operatsioonisüsteem väljas? See on parem kui miski muu, sest me just andsime selle välja!\n\nSteve: Mis selle nimi on?\n\nBill: Windows Vista!\n\nSteve: Kõlab suurepäraselt! Ma ei jõua ära oodata, millal kõik su kasutajad selle kõigile oma arvutitele paigaldavad!",
+      "explanation": "Kõigile, kes Vista kogemuse läbi elasid, peaks see eksitus väga tuttav olema. Tõenäoliselt eeldasid sa, et saad oma vanast operatsioonisüsteemist parema toote – mõtlesid „uuendusele“, kuigi tegelikult olid need, kes jäid status quo (Windows XP) juurde, palju paremas olukorras."
+    }
+  ],
+  "exceptions": "On ilmseid erandeid, näiteks väide, et sinu värske piim on parem kui kuu aega vana piim, millele sinu külmkapis juba jalad kasvavad.",
+  "tips": "Dieedid ja treeningprogrammid/-vidinad on kurikuulsad selle poolest, et nad kasutavad ära meie uudsusejanu. Ära lase end kõigutada „uusimatel uuringutel“ ega viimastel moevooludel. Pea lihtsalt meeles: põleta rohkem kaloreid, kui sisse sööd, *ja sa võtad kaalust alla*."
+}

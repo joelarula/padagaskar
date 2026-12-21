@@ -1,0 +1,20 @@
+{
+  "file": "prozektorivalguse-eksitus.md",
+  "replaces": "vale-tahelepanu-keskpunktis.md",
+  "title": "Prožektorivalguse eksitus",
+  "aka": [],
+  "description": "Eeldamine, et meedia kajastus teatud klassist või kategooriast esindab kogu klassi või kategooriat.",
+  "logical_form": "Meedia on X-i üsna palju kajastanud, kirjeldades seda kui Y-it.\n\nSeega saab X-i kirjeldada kui Y-it.",
+  "examples": [
+    {
+      "example": "Tundub, et kuuleme pidevalt meie tänavatel toime pandud kuritegudest. Ameerika on väga ohtlik koht.",
+      "explanation": "Meedia kajastab huvipakkuvaid lugusid, mille hulka kuuluvad ka kuriteod. Ta ei kajasta kõiki mittekuritegusid. Sellest järeldamine, et „Ameerika on väga ohtlik koht“, on ekslik arutlus."
+    },
+    {
+      "example": "Ma näen lugupeetud uudistesaadetes üha rohkem teateid imedest. Teine päev oli lugu mehest, kellel oli raskusi kõndimisega, kes palvetas hiljuti surnud paavsti poole ja kõnnib nüüd suurepäraselt! Imed on kõikjal meie ümber!",
+      "explanation": "Inimestele meeldivad lood lootusest ja imedest. Sa ei leia lugusid sellest, kuidas keegi palvetas tervenemise eest ja siis suri. Need ei ole sellised lood, mis vaatajaid ligi meelitavad ja ajalehti müüvad. Selle tulemusena paneb prožektorivalguse eksitus meid arvama, et harvad juhtumid, mis tulenevad peaaegu kindlasti normaalsetest ja paratamatutest statistilistest kõikumistest, näivad normina. Uskuda, et need seda on, on ekslik arutlus."
+    }
+  ],
+  "exceptions": "Väikese, hallatava klassi täielik kajastamine erapooletu meediaväljaande poolt võib täpselt esindada kogu klassi.",
+  "tips": "Ole väga valiv selles, milliseid „uudiste“-saateid sa vaatad."
+}

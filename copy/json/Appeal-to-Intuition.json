@@ -6,7 +6,7 @@
     "appeal to the gut"
   ],
   "description": "Evaluating an argument based on \"intuition\" or \"gut feeling\" that is unable to be articulated, rather than evaluating the argument using reason.",
-  "logical_form": "",
+  "logical_form": "Evidence is given for argument X.\n\nX doesn't match person 1's intuition or gut feeling.\n\nTherefore, argument X is rejected.\n\nPerson 1 has a gut feeling about claim X.\n\nTherefore, claim X is true.",
   "examples": [
     {
       "number": 1,

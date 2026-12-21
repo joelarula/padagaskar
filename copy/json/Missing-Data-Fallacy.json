@@ -5,7 +5,7 @@
   "also_known_as": [
     "missing information fallacy"
   ],
-  "description": "",
+  "description": "Refusing to admit ignorance to the hypothesis and/or the conclusion, but insisting that your ignorance has to do with missing data that validate both the hypothesis and conclusion.",
   "logical_form": "*Hypothesis H is put forward.*\n\n*Fatal Flaw F is pointed out.*\n\n*Rather than change the hypothesis to match the data, it is simply assumed that there must be data missing that will eliminate flaw F.*",
   "examples": [
     {

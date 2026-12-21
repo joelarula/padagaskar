@@ -1,0 +1,23 @@
+{
+  "file": "isikliku-sarmi-eksitus.md",
+  "title": "Isikliku sarmi eksitus",
+  "aka": [
+    "seksuaalne külgetõmme",
+    "uhkeldav esinemine",
+    "kõneosavus"
+  ],
+  "description": "Kui argumenti muudavad tugevamaks argumendi esitaja isikuomadused, mida sageli nimetatakse „sarmiks“.",
+  "logical_form": "Isik 1 ütleb, et Y on tõene.\n\nIsik 1 on väga sarmikas.\n\nSeega on Y tõene.",
+  "examples": [
+    {
+      "example": "Tere, daamid (silmapilgutus – hambad säravad). Ma tahan lihtsalt öelda, et teil kõigil on õigus teha oma kehaga, mida tahate, sealhulgas õigus abordile.",
+      "explanation": "Argumenteerija sarm on abordiküsimuse suhtes ebaoluline."
+    },
+    {
+      "example": "Lubage mul alustada sellega, et tänan selle linna imelisi inimesi selle suurepärase ürituse korraldamise eest. Mul oleks au nimetada teid kõiki oma sõpradeks. Sõpradena tahan teile öelda, et alasti ringijooksmine tuleks seadustada.",
+      "explanation": "Publikule meelitamine on tegelikult võte, mida soovitatakse – sest see on tõhus. Kui tead, et su argument on nõrk, ja kompenseerid seda sarmiga, oled süüdi selles eksitavas taktikas. Kui lased sarmil oma otsust mõjutada, paned samuti eksituse toime."
+    }
+  ],
+  "exceptions": "Kui esitatav argument on otseselt seotud argumenteerija sarmiga, näiteks argumenteerides, et tema oleks parem saatejuht uuele saatele, kus sarm on oluline, siis eksitust toime ei panda.",
+  "tips": "Kui oled loomulik võluja, ära karda seda kasutada – lihtsalt mitte kehtivate väidete ja tugevate tõendite arvelt."
+}

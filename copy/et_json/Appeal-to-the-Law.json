@@ -1,0 +1,19 @@
+{
+  "file": "seadusele-viitamise-eksitus.md",
+  "title": "Seadusele viitamise eksitus",
+  "aka": [],
+  "description": "Kui eeldatakse ilma põhjenduseta, et seaduse järgimine on moraalselt õige, või ilma põhjenduseta, et seaduse rikkumine on moraalselt väär.",
+  "logical_form": "X on ebaseaduslik. Seega on see ebamoraalne.\n\nY on seaduslik. Seega on see moraalne.",
+  "examples": [
+    {
+      "example": "Tom: Ma kavatsen end buldooseri külge aheldada, et nad ei saaks eakate keskust maha lammutada.\n\nJudy: See on lihtsalt vale. Sind arreteeritakse. Ära ole halb inimene!",
+      "explanation": "Kodanikuallumatus on vaid üks näide millestki, mis on ebaseaduslik, kuid ei pea olema ebamoraalne. Seadusi luuakse paljudel põhjustel ja ainult mõned neist luuakse „moraalsetel“ põhjustel (kellegi moraalikoodeksi järgi)."
+    },
+    {
+      "example": "Lucy: Ma petsin teisel õhtul oma meest.\n\nRob: Miks sa seda tegid!?\n\nLucy: Rahune maha! Petmine ei ole ju mingi ebaseaduslik asi.",
+      "explanation": "Jällegi ei ole seadus ja inimese moraalikoodeks sama asi. Kuigi need kipuvad kattuma, on ekslik eeldada, et ebaseaduslik on ebamoraalne või seaduslik on moraalne, ilma ratsionaalse argumendita, mis neid kahte mõistet seob."
+    }
+  ],
+  "exceptions": "Mõnikord on see, mis on ebaseaduslik, selgelt ebamoraalne ja põhjendust ei ole vaja. Näiteks kui keegi ütleks: „Kuidas sa võisid seda vanaprouat naerdes jalaga lüüa? See on kohutav tegu ja sa võid vangi minna!“",
+  "tips": "Seadused muutuvad iganenuks, kui need ei pea sammu sotsiaalsete normide ja kultuuriliste muutustega. See, mida kunagi peeti „ebamoraalseks“, võib mõne aasta jooksul kergesti muutuda „moraalseks“ ja vastupidi. Ära kunagi lihtsalt eelda, et seadused on head ja õiged; nõua põhjendust."
+}

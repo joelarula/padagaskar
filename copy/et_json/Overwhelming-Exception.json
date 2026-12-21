@@ -1,0 +1,22 @@
+{
+  "file": "ulekaalukas-erand.md",
+  "replaces": "valdav-erand.md",
+  "title": "Ülekaalukas erand",
+  "aka": [
+    "valdav erand"
+  ],
+  "description": "Üldistus, mis on tehniliselt täpne, kuid millel on üks või mitu reservatsiooni, mis välistavad nii palju juhtumeid, et tulemuseks olev argument on oluliselt nõrgem, kui vaidleja vihjab. Paljudel juhtudel esitatakse loetletud erandeid väite tõendite või toetuse asemel, mitte neile lisaks.",
+  "logical_form": "Esitatakse väide A.\n\nVäitele A tuuakse arvukalt erandeid.\n\nSeega on väide A tõene.",
+  "examples": [
+    {
+      "example": "Peale heategevuse, lohutuse, kogukonna ühtekuuluvuse, rehabilitatsiooni ja laste väärtuste õppimisel abistamise mürgitab religioon kõike.",
+      "explanation": "Lisaks sellele, et tegemist on *iseennast ümberlükkava väitega*, on nende viiside loetlemine, kuidas religioon kõike ei mürgita, selge märk sellest, et väide on väär või parimal juhul väga nõrk."
+    },
+    {
+      "example": "Meie riik on kindlasti kohutavas seisus. Muidugi on meil endiselt igasugused vabadused, kultuuriline mitmekesisus, erakorralise meditsiini osakonnad ja traumaravi, meid kaitsvad asutused nagu FDA, meelelahutustööstus, vaba turg, rahvuspargid, meid peetakse maailma võimsaimaks riigiks, meil on hämmastavad võimalused ja tasuta avalik haridus, aga ikkagi…",
+      "explanation": "Meil on palju põhjuseid, mis toetavad vastupidist väidet – et see riik on endiselt suurepärases seisus või vähemalt mitte *kohutavas* seisus. Selleks ajaks, kui kõik põhjused on loetletud, on algne väide, et meie riik on kohutavas seisus, palju vähem nõustutav."
+    }
+  ],
+  "exceptions": "Mida vähem erandeid, seda vähem ülekaalukad need on ja seda väiksem on eksituse tõenäosus.\n\n**Lõbus fakt:** Seda eksitust teevad tavaliselt inimesed, kes on juba hästi teel argumendis mõistliku järelduse nägemise poole, kuid ei suuda päriselt oma ebamõistlikust uskumusest või väitest lahti lasta.",
+  "tips": ""
+}

@@ -1,0 +1,21 @@
+{
+  "file": "saavutustele-viitamise-eksitus.md",
+  "title": "Saavutustele viitamise eksitus",
+  "aka": [
+    "edule viitamine"
+  ],
+  "description": "Kui esitatavat argumenti kaitstakse kriitika eest argumendi esitaja saavutuste taseme põhjal. Selle eksituse üks vorm esineb ka siis, kui argumente hinnatakse argumendi esitaja saavutuste või edu, mitte argumendi enda väärtuse põhjal.",
+  "logical_form": "Isik 1 väidab, et Y on tõene.\n\nIsik 1 on väga saavutusterohke.\n\nSeega on Y tõene.\n\nIsik 1 esitab tõendeid väite Y vastu.\n\nIsikul 1 kästakse vait olla, kuni isik 1 on saavutanud sama palju kui isik 2.",
+  "examples": [
+    {
+      "example": "Ma olen elus nii mõndagi näinud ja mul on olnud oma osa edust. Nii et usu mind, kui ma ütlen, et ei ole paremat hobi kui kassidega žongleerimine.",
+      "explanation": "Me kõik võime saavutusi ja edu imetleda, kuid see on kassidega žongleerimise suhtes ebaoluline. On palju saavutusterohkeid ja edukaid inimesi, kes on ebamoraalsed, õelad, tundetud, vihkavad, valetajad, õnnetud ja paljudes asjades lihtsalt valel arvamusel."
+    },
+    {
+      "example": "Mul on teoloogia doktorikraad, olen kirjutanud 12 raamatut ja kohtunud isiklikult paavstiga. Seega, kui ma ütlen, et Jeesuse lemmiknäks olid veini kastetud rosinad, peaksid sa mind uskuma.",
+      "explanation": "Kuigi väite esitaja volitused on kahtlemata muljetavaldavad, ei anna need volitused mingil moel usaldusväärsust uskumusele, et Jeesuse lemmiknäks olid veini kastetud rosinad."
+    }
+  ],
+  "exceptions": "Kui inimese saavutused on argumendiga otseselt seotud, on see tähendusrikkam.\n\nMa olen elus nii mõndagi näinud ja mul on olnud kinnisvaraäris oma osa edust. Nii et usu mind, kui ma ütlen, et kui tead, mida teed, võib kinnisvara olla suurepärane viis korralikult ära elada.",
+  "tips": "Paljud edukad inimesed püüavad kasutada oma edu jokkerina, et olla autoriteet kõiges. Ära lase kellegi edul hägustada oma hinnangut tema väidetele. Hinda ennekõike tõendeid."
+}

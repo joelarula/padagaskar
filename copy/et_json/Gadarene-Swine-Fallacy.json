@@ -1,0 +1,20 @@
+{
+  "file": "gadara-sigade-eksitus.md",
+  "replaces": "gadarene-sigade-eksitus.md",
+  "title": "Gadara sigade eksitus",
+  "aka": [],
+  "description": "Eeldus, et kui üksikisik ei liigu koos rühmaga, peab just tema olema kursilt kõrvale kaldunud. On võimalik, et see, kes näib kursilt kõrvale kaldunud olevat, on ainus, kes on õigel kursil.",
+  "logical_form": "Isik X eristub rühmast.\n\nSeega eksib isik X.",
+  "examples": [
+    {
+      "example": "Miks su tütar ei saa reas käia nagu teised tüdrukud?",
+      "explanation": "Siin eeldatakse, et „teised tüdrukud“ teevad õiget asja. See tuleb kindlaks teha või näidata arutluse ja tõenditega."
+    },
+    {
+      "example": "Paljud inimesed on läbi ajaloo alustanud revolutsioone, tehes moraalselt õiget tegu, kui seda peeti tol ajal moraalselt valeks või isegi ebaseaduslikuks. Mõelge Rosa Parksile.",
+      "explanation": ""
+    }
+  ],
+  "exceptions": "Eeldada, et üksik on „rivist väljas“, on sama vale kui eeldada, et kõik ülejäänud peavad olema „rivist väljas“. Kuigi statistiliselt võib olla tõenäolisem, et rivist väljas on üksik, tuleks enne lõpliku väite esitamist otsida tõendeid.",
+  "tips": "Võrdle seda *[Galilei eksitusega](lf:Galileo-Fallacy)*. Näed, et veidrik olemine ei tee sind ei õigeks ega valeks."
+}

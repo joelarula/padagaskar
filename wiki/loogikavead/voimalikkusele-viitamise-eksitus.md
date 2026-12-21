@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Possibility"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Possibility"
 loogikavea_nimi: "Võimalikkusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Possibility"
 keel: "eesti"
@@ -7,44 +8,50 @@ keel: "eesti"
 
 # Võimalikkusele viitamise eksitus
 
-Loogikaviga, mis seisneb järelduse tõeseks pidamises pelgalt seetõttu, et see on *võimalik*, hoolimata sellest, kui ebatõenäoline see tegelikult on. See eksitus eirab tõenäosusteooriat ja asitõendeid, asendades need puhta spekulatsiooniga.
+*Ingliskeelne nimetus: Appeal to Possibility*
 
-Inimesed kasutavad seda sageli siis, kui nad soovivad millessegi väga uskuda või kui nad üritavad vältida väite ümberlükkamist, varjudes argumendi "aga see on ju võimalik" taha.
+**Kirjeldus:**
+Kui järeldust eeldatakse mitte seetõttu, et see on tõenäoliselt tõene, vaid seetõttu, et on võimalik, et see on tõene, ükskõik kui ebatõenäoline see ka poleks.
 
-Tuntud ka kui: *võimalikkuse argument*.
+**Loogiline vorm:**
 
-### Loogilised vormid
-
-**Vorm A:**
 X on võimalik.
-Seetõttu on X tõene.
 
-**Vorm B:**
+Seega on X tõene.
+
 X on võimalik.
-Seetõttu on X tõenäoliselt tõene.
 
-### Näide #1
-"Brittany: Ma ei kandideerinud ühtegi teise kooli peale Harvardi.
-Casey: Kas sa pead seda heaks mõtteks? Sinu keskmine hinne on 3,5, testitulemused on keskpärased ja konkurents on ülitugev.
-Brittany: Kas sa väidad, et mul on *võimatu* sisse saada?
-Casey: Mitte võimatu, aga...
-Brittany: Siis ole vait!"
+Seega on X tõenäoliselt tõene.
 
-**Selgitus:** Kuigi on teoreetiliselt *võimalik*, et vastuvõtukomisjon teeb vea või valib Brittany mingil muul ebatõenäolisel põhjusel, on sellele võimalusele tuginemine loogiliselt vigane. Võimalus sisse saada on nii väike, et ratsionaalne inimene peaks seda ebatõenäoliseks.
+**Näide 1:**
 
-### Näide #2
-"Dave: Kas sa teadsid, et Jeesusele meeldis tegelikult naiste riideid kanda ja muusikale laulda?
-Tim: Miks sa seda arvad? Kas sul on tõendeid?
-Dave: Sa pead ju möönma, et see on *võimalik*!"
+> Brittany: Ma ei ole peale Harvardi ühtegi teise kooli avaldust saatnud.
+>
+> Casey: Kas sa arvad, et see on hea mõte? Lõppude lõpuks on su keskmine hinne ainult 2,0, su SAT-i tulemused olid üsna halvad ja ausalt öeldes arvab enamik inimesi, et sul pole kõik kodus.
+>
+> Brittany: Kas sa ütled mulle, et mul on võimatu sisse saada?
+>
+> Casey: Mitte *võimatu*, aga...
+>
+> Brittany: Siis pane suu kinni.
 
-**Selgitus:** Dave eeldab, et pelk loogiline võimalus (seda ei saa 100% ümber lükata, kuna puudub info tolleaegsete hobide kohta) on piisav alus väite tõesuseks. See on eksitav, kuna tõendid puuduvad täielikult ja väide põhineb ainult fantaasial.
+**Selgitus:** Jah, on võimalik, et Harvard võtab Brittany vastu mingi kaastundekvoodi täitmiseks või ajab keegi vastuvõtus Brittany segi „Britneyga“, 16-aastase aasialannaga, kelle keskmine hinne on 4,0 ja kes avastas vabal ajal ka vaktsiini haruldase gripi vastu, kuid kuna Brittany *viitab võimalikkusele*, teeb ta seda eksitust.
 
-### Erand
-Sellel eksitusel puuduvad erandid. Võimalikkus üksi ei õigusta kunagi tõenäosust. Kui puuduvad muud tõendid peale "see on võimalik", siis ei ole tegemist tugeva argumendiga.
+**Näide 2:**
 
-### Nõuanne
-Pane tähele, kui sageli me kasutame sõna "võimatu", kui tegelikult peame silmas "ebatõenäolist". Samamoodi pane tähele, kui keegi üritab oma nõrka väidet kaitsta sõnaga "võimalik". Ratsionaalne mõtlemine nõuab suutlikkust eristada seda, mis võib juhtuda, sellest, mis suure tõenäosusega juhtub.
+> Dave: Kas sa teadsid, et Jeesusele meeldis naiseks riietuda ja muusikalilaule laulda?
+>
+> Tim: Ja miks sa seda ütled?
+>
+> Dave: Sa pead tunnistama, et see on võimalik!
+>
+> Tim: Nagu ka see, et sa oled idioot.
+
+**Selgitus:** Me ei saa ainuüksi võimalikkuse põhjal eeldada, et Jeesusele meeldis naiseks riietuda, samal ajal 2000 aasta vanuseid muusikalilaule täiest kõrist lauldes. See hõlmab ka *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* eksitust – võimalikkuse järeldamist puuduva teabe põhjal (otsese väite puudumisel, et Jeesus neid asju ei teinud).
+
+**Erand:** Erandeid pole. Võimalikkus üksi ei õigusta kunagi tõenäosust.
+
+**Nipp:** Taba end iga kord, kui oled kasutamas sõna „võimatu“. Jah, on palju asju, mis on loogiliselt ja füüsiliselt võimatud, ning see on kehtiv mõiste ja sõna, kuid nii sageli kasutame seda sõna, kui tegelikult mõtleme „ebatõenäoline“. Võimatu segiajamine ebatõenäolise või vähetõenäolisega võib paljudel juhtudel hävitada suure edu võimaluse.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Possibility." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Possibility
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

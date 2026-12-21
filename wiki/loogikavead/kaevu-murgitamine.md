@@ -8,42 +8,44 @@ keel: "eesti"
 
 # Kaevu mürgitamine
 
-(tuntud ka kui: diskrediteerides, mustamise taktika, apelleerida eetosele [vorm])
+(tuntud ka kui: diskrediteerimine, laimutaktika, eetosele viitamine [vorm])
 
-inglise (also known as: discrediting, smear tactics, appeal to ethos [form of])
+*Ingliskeelsed nimetused: Poisoning the Well, discrediting, smear tactics, appeal to ethos [form of]*
 
 **Kirjeldus:**
-Ennetava *[ad hominem (abusive)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)* rünnaku sooritamiseks vastase vastu.  See tähendab, et anda publikule algusest peale ebasoodne teave vastase kohta, et muuta teie väide vastuvõetavamaks või vähendada vastase väite usaldusväärsust.
+Ennetava *[ad hominem (solvava)](ad-hominem-solvav.md)* rünnaku tegemine vastase vastu. See tähendab kuulajate ettevalmistamist vastast puudutava ebasoodsa infoga juba algusest peale, püüdes muuta oma väide vastuvõetavamaks või vähendada vastase väite usaldusväärsust.
 
 **Loogiline vorm:**
 
-* Esitatakse kahjulikku teavet (olgu see tõsi või vale) isiku 1 kohta.
-* Seetõttu on 1. isiku väide(d) vale.
+Esitatakse isiku 1 kohta ebasoodsat infot (olgu see tõene või väär).
+
+Seega on isiku 1 väide (väited) väär.
 
 **Näide 1:**
 
-> Tim: Boss, sa kuulsid minu poolt loost, miks ma arvan, et Billi tuleks vallandada ja mitte mind.  Nüüd olen kindel, et Bill tuleb teie juurde haletsusväärse katsega sellest valest, mille ta on loonud.
+> Tim: Ülemus, te kuulsite minu poolt loost, miks ma arvan, et Bill tuleks vallandada, mitte mina. Nüüd olen kindel, et Bill tuleb teie juurde mingi haletsusväärse katsega oma loodud valest välja vingerdada.
 
-**Selgitus:** Tim *mürgitab kaevu*, rünnates oma ülemust, rünnates Billi tegelaskuju ja seades sisse kaitsemehhanismid, mida Bill võib „haletsusväärsena” esitada.  Tim kasutab siin seda ekslikku taktikat, kuid kui ülemus võtaks Timi nõuande Billi kohta vastu, teeks ta eksituse.
+**Selgitus:** Tim *mürgitab kaevu*, valmistades ülemust ette Billi iseloomu ründamisega ja kujutades igasugust kaitset, mida Bill võiks esitada, „haletsusväärsena“. Tim kasutab siin seda ekslikku taktikat, kuid kui ülemus võtaks Timi nõuande Billi kohta omaks, teeks eksituse tema.
 
 **Näide 2:**
 
-> Loodan, et esitasin oma argumendi selgelt.  Nüüd püüab mu vastane minu väidet ümber lükata oma eksliku, ebajärjekindla ja ebaloogilise ajalooversiooniga.
+> Loodan, et esitasin oma argumendi selgelt. Nüüd püüab mu vastane minu argumenti ümber lükata oma ekslike, ebajärjekindlate ja ebaloogiliste ajalooversioonidega.
 
-**Selgitus:** Vastase jaoks pole just ilus seadistus.  Publiku liikmena, kui lasete sellel "mürgil" mõjutada seda, kuidas vastase argumente hindate, olete süüdi ekslikes arutlustes.
+**Selgitus:** Mitte just kena eelhäälestus vastase jaoks. Kuulajana, kui lased sellel „mürgil“ mõjutada seda, kuidas sa vastase argumenti hindad, oled süüdi ekslikus arutluses.
 
-**Erand:** Pidage meeles, et kui inimene esitab argumendiga seotud fakte, ei ole see *[ad hominem (kuritahtlik)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)* rünnak.  Esimeses näites, kui teine ​​"mürk" välja jätta, ei tehtaks eksitust.
+**Erand:** Pea meeles, et kui inimene esitab argumendi seisukohalt olulisi fakte, ei ole tegemist *[ad hominem (solvava)](ad-hominem-solvav.md)* rünnakuga. Esimeses näites, kui muu „mürk“ välja jätta, ei tehtaks eksitust.
 
-Tim: Boss, sa kuulsid minu poolt loost, miks ma arvan, et Billi tuleks vallandada ja mitte mind.  Nüüd olen kindel, et Bill tuleb teie juurde loo oma poolega, kuid pidage meeles, et meil on kaks sündmuse tunnistajat, kes mõlemad nõustuvad, et Bill oli see, kes ütles kliendile, et tal on koledad lapsed.
+Tim: Ülemus, te kuulsite minu poolt loost, miks ma arvan, et Bill tuleks vallandada, mitte mina. Nüüd olen kindel, et Bill tuleb teie juurde oma poolega loost, kuid palun pidage meeles, et meil on sündmusest kaks tunnistajat, kes mõlemad kinnitavad, et just Bill ütles kliendile, et tal on inetud lapsed.
 
-**Variatsioon:** *eetose poole pöördumine* hõlmab argumendi tagasilükkamist, mis põhineb argumendi esitaja iseloomurünnakul.
+**Variatsioon:** *Eetosele viitamine* hõlmab argumendi tagasilükkamist argumendi esitaja iseloomu ründamise põhjal.
 
-*Gertie: Tony ütleb, et film algab täna õhtul kell 8.00.*
-*Jane: Noh, Tony on naistevihkaja siga!*
-*Gertie: Hmm, me parem kontrollime seda aega siis. *
+*Gertie: Tony ütleb, et film algab täna kell 8.*
 
-**Lõbus tõsiasi: **Selleks, et mõista, kui võimas võib olla publiku ebasoodsa teabega varjamine, kaaluge Rosenhani eksperimenti, kus kaheksa vaimselt tervet õpilast ja teadlast teesklesid psühhiaatriahaiglasse pääsemiseks korraks kuulmishallutsinatsioone. Pärast vastuvõtmist ütlesid nad, et neil ei ole enam hallutsinatsioone ja nad käitusid normaalselt. Üks patsientidest, kes oli samuti üliõpilane, tegi eksperimendi jaoks märkmeid, mida üks haiglatöötajatest tõlgendas patoloogilise "kirjutamiskäitumisena".
+*Jane: Noh, Tony on naistevihkajast siga!*
+
+*Gertie: Hmm, siis peaksime kellaaja üle kontrollima.*
+
+**Lõbus fakt:** Et mõista, kui võimas võib olla kuulajate ettevalmistamine ebasoodsa infoga, mõtle Rosenhani eksperimendile, kus kaheksa vaimselt tervet üliõpilast ja teadlast teesklesid lühiajaliselt kuulmishallutsinatsioone, et saada psühhiaatriahaiglatesse. Pärast vastuvõtmist ütlesid nad, et neil ei ole enam hallutsinatsioone, ja käitusid normaalselt. Üks patsientidest, kes oli samuti üliõpilane, tegi eksperimendi jaoks märkmeid, mida üks haigla töötajatest tõlgendas patoloogilise „kirjutamiskäitumisena“.
 
 **Viited:**
 - Walton, D. (1998). *Ad Hominem Arguments*. University of Alabama Press.
-

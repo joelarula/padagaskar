@@ -1,0 +1,23 @@
+{
+  "file": "allasurutud-korrelatiiv.md",
+  "replaces": "allasurutud-korrelatiivne.md",
+  "title": "Allasurutud korrelatiiv",
+  "aka": [
+    "kaotatud kontrasti eksitus",
+    "allasurutud vastandi eksitus"
+  ],
+  "description": "Katse defineerida *korrelatiiv* (üks kahest teineteist välistavast valikust) ümber nii, et üks alternatiiv hõlmab teist, st muutes ühe alternatiivi võimatuks. Ümberdefineerimine muudab seega sõna, mida ümber defineeritakse, sisuliselt tähenduseta.",
+  "logical_form": "Isik 1 väidab, et kõik asjad on kas X või mitte-X (korrelatiivid: X – mitte-X).\n\nIsik 2 defineerib X-i nii, et kõik asjad, mida sa väidad mitte-X olevat, kuuluvad X-i alla (allasurutud korrelatiiv: mitte-X).",
+  "examples": [
+    {
+      "example": "Rick: Ma pean teadma, kas peaksime lõunaks peatuma või mitte. Sa oled kas näljane või mitte näljane, kumb siis?\n\nTina: Kui näljane olemine tähendab süüa suutmist, siis olen ma alati näljane.",
+      "explanation": "Kui me defineerime näljase olemise ümber kui „süüa suutmise“, siis välja arvatud harvad juhud, kui inimesed on meditsiiniliselt võimetud, on kõik alati näljased ja sõna on kaotanud igasuguse tähenduse."
+    },
+    {
+      "example": "Kent: Minu uus auto on tõesti kiire.\n\nCal: Ma kahtlen, et see on sama kiire kui reaktiivhävitaja, seega ei ole see kiire.",
+      "explanation": "Kenti väites on kaudne korrelatiiv, nimelt et tema auto on kas kiire või mitte kiire. Kui see, mida Cal ütleb, oleks tõsi, ei peetaks ühtegi autot kunagi „kiireks“ ja kiirus kaotaks autode puhul igasuguse tähenduse."
+    }
+  ],
+  "exceptions": "*[Väära dilemmaga](https://www.logicallyfallacious.com/logicalfallacies/False-Dilemma)* leppimisest keeldumine ei ole sama mis *allasurutud korrelatiivi* eksituse toimepanemine. Näites nr 1: kuigi inimene ei saa olla korraga näljane ja mitte näljane, võib ta olla natuke näljane.\n\nRick: Ma pean teadma, kas peaksime lõunaks peatuma või mitte. Sa oled kas näljane või mitte näljane, kumb siis?\n\nTina: Ma olen natuke näljane, nii et peatu, kui sina oled näljane, muidu võin oodata.\n\nPane tähele, et seda eksitust ei panda toime, sest Tina ei püüdnud „näljast“ ümber defineerida nii, et „mitte näljane“ oleks sisuliselt võimatu.",
+  "tips": "Iga kord, kui sulle esitatakse ainult kaks valikut, võta hetk, et kaaluda, kas need on tõesti sinu ainsad kaks valikut."
+}

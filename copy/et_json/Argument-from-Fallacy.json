@@ -1,0 +1,25 @@
+{
+  "file": "loogikaveale-viitamise-eksitus.md",
+  "title": "Loogikaveale viitamise eksitus",
+  "aka": [
+    "eksituse abil ümberlükkamine",
+    "argument loogikale",
+    "eksituse eksitus",
+    "eksituseotsija eksitus",
+    "halbade põhjuste eksitus [vorm]"
+  ],
+  "description": "Järeldamine, et argumendi tõeväärtus on väär, selle põhjal, et argument sisaldab eksitust.",
+  "logical_form": "Argument X on ekslik.\n\nSeega on argumendi X järeldus või tõesusväide väär.",
+  "examples": [
+    {
+      "example": "Ivan: Sa ei saa mu autot laenata, sest see muutub keskööl tagasi kõrvitsaks.\n\nSidney: Kui sa seda tõesti arvad, oled sa idioot.\n\nIvan: See on ad hominem; seega ei saa ma idioot olla.\n\nSidney: Lubage mul eriarvamusele jääda.",
+      "explanation": "Kuigi on tõsi, et Sidney pani toime *[ad hominem'i (solvava)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)*, nimetades Ivani idioodiks, selle asemel et esitada põhjusi, miks Ivani auto keskööl kõrvitsaks ei muutu, ei ole see eksitus väite vastane tõend."
+    },
+    {
+      "example": "Karen: Vabandust, aga kui sa arvad, et inimene ratsutas kunagi dinosaurustel, siis ei ole sa ilmselgelt kuigi hästi haritud.\n\nKent: Esiteks on mul loomisteaduse doktorikraad, nii et ma olen hästi haritud. Teiseks näitab sinu ad hominem rünnak, et sa eksid ja inimene tõepoolest ratsutas kunagi dinosaurustel.\n\nKaren: Paari kuuga haagismajapargis asuvast „kolledžist“ doktorikraadi saamine ei ole hästi haritud olemine. Minu eksitus ei ole kuidagi tõend dinosaurustel ratsutava inimese kohta ja vaatamata sellele, mida sa arvata võid, ei olnud „Kivisaared“ (*The Flintstones*) dokumentaalfilm!",
+      "explanation": "Kareni *[ad hominem (solvav)](https://www.logicallyfallacious.com/logicalfallacies/Ad-Hominem-Abusive)* tema esialgses väites ei ole seotud argumendi tõeväärtusega, et inimene ratsutas kunagi dinosaurustel."
+    }
+  ],
+  "exceptions": "Mõnikord kasutavad eksitusi need, kes ei leia oma argumendi tõesusväidete toetamiseks paremat viisi – see võib olla meeleheite märk. See võib olla tõend selle kohta, et *nad ei suuda oma väidet kaitsta*, kuid mitte väite enda vastu.\n\n**Variatsioon:** *Halbade põhjuste eksitus* on sarnane, kuid argument ei pea sisaldama eksitust – see võib olla lihtsalt halb argument halbade tõendite või põhjustega. Halvad argumendid ei tähenda automaatselt, et järeldus on väär; järelduse tõesust võivad toetada palju paremad argumendid ja põhjused.\n\nMa pole kunagi Jumalat näinud; seega teda ei ole olemas.\n\nSee on kohutav põhjus väga tugeva järelduse toetamiseks, kuid see ei tähenda, et Jumal on olemas; see tähendab lihtsalt, et argument on nõrk.",
+  "tips": "Võib olla mõttetu tegeleda inimestega, kes esitavad järjekindlalt ekslikke argumente. Kui leiad, et nad lihtsalt ei ole arutlemises kuigi head, saad aidata neil õppida. Kui nad aga kasutavad ekslikke argumente pettuse vormina, on see tugev märk pahauskselt tegutsemisest."
+}

@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Tradition"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Tradition"
 loogikavea_nimi: "Traditsioonile viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Tradition"
 ladinakeelne_nimi: "argumentum ad antiquitatem"
@@ -8,38 +9,44 @@ keel: "eesti"
 
 # Traditsioonile viitamise eksitus
 
-Loogikaviga, mis seisneb väites, et mingi idee, teguviis või uskumus on õige või parem ainult seetõttu, et see on vana, traditsiooniline või "nii on seda alati tehtud". See eeldab ekslikult, et mineviku eelistused on automaatselt tõesuse või õigsuse tõendiks tänapäeval.
+*argumentum ad antiquitatem*
 
-Traditsioonid antakse sageli edasi põlvkonnast põlvkonda ilma sisulise põhjenduseta. Väide "nii on alati olnud" ei ole loogiline põhjus, vaid pigem põhjenduse puudumine.
+(tuntud ka kui: üldlevinud tavale viitamine, vanusele viitamine, traditsioonilisele tarkusele viitamine, tõestus traditsioonist, varasemale praktikale viitamine, traditsiooniline tarkus)
 
-Tuntud ka kui: *vana harjumuse argument*, *mineviku tarkuse argument*, *traditsiooniline tarkus*.
+*Ingliskeelsed nimetused: Appeal to Tradition, appeal to common practice, appeal to antiquity, appeal to traditional wisdom, proof from tradition, appeal to past practice, traditional wisdom*
 
-### Loogilised vormid
+**Kirjeldus:**
+Inimeste ajalooliste eelistuste (traditsiooni) kasutamine – kas üldiselt või nii konkreetselt kui ühe inimese ajaloolised eelistused – tõendina, et see ajalooline eelistus on õige. Traditsioone antakse sageli põlvest põlve edasi ilma muu selgituseta peale „nii on seda alati tehtud“ – mis ei ole põhjus, *see on põhjuse puudumine*.
 
-**Vorm A:**
-Oleme teinud X-i juba põlvkondi.
-Seetõttu peame jätkama X-i tegemist.
+**Loogiline vorm:**
 
-**Vorm B:**
+Me oleme teinud X-i põlvkondade kaupa.
+
+Seega peaksime X-i tegemist jätkama.
+
 Meie esivanemad pidasid X-i õigeks.
-Seetõttu on X õige.
 
-### Näide #1
-"Meie pere mehed on juba viis põlvkonda õppinud Stanfordis ja saanud arstideks, samal ajal kui naised on abiellunud ja lapsi kasvanud. Seetõttu on minu kohus saada arstiks, isegi kui ma seda ei taha – see on meie pere traditsioon."
+Seega on X õige.
 
-**Selgitus:** Traditsioon üksi ei ole ratsionaalne põhjus elukutse valikuks. Nii nagu inimesed alustavad traditsioone, peavad inimesed neid ka lõpetama, kui need ei vasta enam nende soovidele või vajadustele. Traditsiooni järgimine ilma küsimata "miks" on nagu sama filmi lõputu vaatamine ilma mõtteta.
+**Näide 1:**
 
-### Näide #2
-"Abielu on traditsiooniliselt olnud mehe ja naise vaheline liit, seega ei tohiks samasooliste abielu lubada."
+> Dave: Viis põlvkonda on meie pere mehed õppinud Stanfordis ja saanud arstideks, samal ajal kui naised abiellusid ja kasvatasid lapsi. Seega on minu kohus saada arstiks.
+>
+> Kaitlin: Kas sa tahad arstiks saada?
+>
+> Dave: Sellel pole tähtsust – see on meie pere traditsioon. Kes mina olen, et seda murda?
 
-**Selgitus:** Paljud traditsioonid põhinevad religioossetel või arhailistel uskumustel. See, et miski oli minevikus aktsepteeritav või tavapärane, ei tähenda, et see on eetiline või õige tänapäeva kontekstis. Ajaloos on olnud traditsioonilised ka orjapidamine, rassism ja naiste õiguste piiramine, kuid need on tänaseks ümber lükatud.
+**Selgitus:** Nii nagu traditsioonide alustamiseks on vaja inimesi, on vaja inimesi ka nende lõpetamiseks. Traditsioon ei ole põhjus tegutsemiseks – see on nagu sama filmi ikka ja jälle vaatamine, küsimata kordagi, miks sa peaksid seda edasi vaatama.
 
-### Erand
-See ei ole loogikaviga juhul, kui traditsiooni säilitamine ongi eesmärk iseeneses ja see ei kahjusta kedagi (nt rahvatantsu harrastamine, traditsiooniliste pühade tähistamine või perekonnaretsepti järgimine). Sellistel puhkudel ei vajata muud põhjendust kui soov hoida kultuuripärandit elus.
+**Näide 2:**
 
-### Nõuanne
-Kui meie esivanemad poleks olnud loovad ja muutustele avatud, poleks meil täna ühtegi traditsiooni. Ole julge looma uusi traditsioone, mis muudavad maailma paremaks kohaks, selle asemel et hoida kinni vanadest pelgalt harjumuse pärast.
+> Abielu on traditsiooniliselt olnud mehe ja naise vahel; seega ei tohiks samasooliste abielu lubada.
+
+**Selgitus:** Väga sageli tulenevad traditsioonid religioossetest ja/või arhailistest uskumustest ning kuni inimesed ei sea selliste traditsioonide taga olevat loogikat ja arutlust kahtluse alla, kannatavad edasi need, keda sellised traditsioonid negatiivselt mõjutavad. See, et miski oli minevikus teistes kultuurides ja aegadel vastuvõetav, ei tähenda, et see on vastuvõetav täna. Mõtle rassismile, seksismile, orjandusele ja kehalisele karistamisele.
+
+**Erand:** Ohvriteta traditsioonid, mida hoitakse alles traditsiooni enda säilitamise nimel, ei vaja muud põhjust.
+
+**Nipp:** Kui poleks olnud meie esivanemate loovust, poleks meil ühtegi traditsiooni. Ole loov ja alusta oma traditsioone, mis muudavad maailma kuidagi paremaks.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Tradition." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Tradition
+- Harpine, W. D. (1993). The Appeal to Tradition: Cultural Evolution and Logical Soundness. *Informal Logic*, *15*(3).

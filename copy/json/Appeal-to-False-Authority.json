@@ -13,7 +13,7 @@
     "argument from false authority"
   ],
   "description": "Using an alleged authority as evidence in your argument when the authority is not really an authority on the facts relevant to the argument. As the audience, allowing an irrelevant authority to add credibility to the claim being made. Also see the **[appeal to authority](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Authority)**.",
-  "logical_form": "",
+  "logical_form": "According to person 1 (who offers little or no expertise on Y being true), Y is true.\nTherefore, Y is true.\n\nAccording to person 1 (who offers little or no expertise on Y being true), Y is true.\nTherefore, Y is more likely to be true.\n\nExpert A gives her view on issue B.\nExpert A’s area of expertise has little or nothing to do with issue B.\nExpert A’s opinion influences how people feel about issue B.",
   "examples": [
     {
       "number": 1,

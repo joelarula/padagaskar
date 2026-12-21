@@ -1,0 +1,20 @@
+{
+  "file": "kaks-viga-teevad-uhe-oige.md",
+  "replaces": "kaks-viga-teevad-oiguse.md",
+  "title": "Kaks viga teevad ühe õige",
+  "aka": [],
+  "description": "Kui inimene püüab õigustada teise inimese vastu suunatud tegu sellega, et teine inimene tegi või teeks tema vastu sama.",
+  "logical_form": "Isik 1 tegi isikule 2 X-i.\n\nSeega on isik 2 õigustatud tegema isikule 1 X-i.\n\nIsik 1 usub, et isik 2 teeks isikule 1 X-i.\n\nSeega on isik 1 õigustatud tegema isikule 2 X-i.",
+  "examples": [
+    {
+      "example": "Jimmy varastas varem Tommy lõunasöögi.\n\nSeega on Tommyl täna vastuvõetav Jimmy lõunasöök ära varastada.",
+      "explanation": "Jimmyl oli vale Tommy lõunasööki varastada, kuid ei ole hea arutlus väita, et Tommy poolt Jimmy lõunasöögi varastamine teeks olukorra õigeks. Alles jääb kaks varastavat last, kes ei saa sugugi paremini aru, miks nad ei peaks varastama."
+    },
+    {
+      "example": "Paistab, et kelner unustas meilt kalli šampanjapudeli eest raha võtta. Lähme lihtsalt minema – kui ta oleks meilt liiga palju küsinud, kahtlen ma, et ta oleks meile järele jooksnud, et ülemakstud raha tagasi anda.",
+      "explanation": "Siin on arutlus pisut rohkem ekslik, sest me teeme oletuse selle kohta, mida kelner võiks teha. Isegi kui see oleks tõsi, ei tee kaks sahkerdamist olukorda õigeks."
+    }
+  ],
+  "exceptions": "Selle üle, mis täpselt on „õigustatud kättemaks“ või „õigustatud ennetusmeetmed“, võib palju vaielda.\n\n**Lõbus fakt:** Kolm vasakpööret teevad ühe parempöörde.",
+  "tips": ""
+}

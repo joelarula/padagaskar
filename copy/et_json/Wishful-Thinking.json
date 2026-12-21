@@ -1,0 +1,19 @@
+{
+  "file": "soovmotlemine.md",
+  "title": "Soovmõtlemine",
+  "aka": [],
+  "description": "Kui soovi, et miski oleks tõene, kasutatakse väite tõesuse tõendi asemel või tõendina. Soovmõtlemine – pigem kognitiivse kalduvusena kui loogikaveana – võib panna inimese ka tõendeid soovitud tulemusest lähtuvalt väga erinevalt hindama.",
+  "logical_form": "Ma soovin, et X oleks tõene.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Ma tean oma südame sügavaimas sügavuses, et meie kodumeeskond võidab World Seriesi.",
+      "explanation": "Ei, sa ei tea seda, ja mis kurat see sinu „südame sügavaim sügavus“ üldse on? See on klassikaline *soovmõtlemine* – tahetakse, et kodumeeskond võidaks, ja seetõttu teeskeldakse, et see on/peab olema tõsi."
+    },
+    {
+      "example": "Ma usun, et kui me sureme, antakse meile kõigile uued, noored, täiuslikud kehad ja me veedame igaviku nendega, keda armastame. Ma ei kujuta ette elu mõtet, kui kõik lihtsalt lõpeb, kui me sureme!",
+      "explanation": "See, et inimesele ei meeldi mõte lihtsalt mitte eksisteerida, ei ole uskumuse tõend. Pealegi ei paistnud kedagi häirivat see igavik, mil nad enne sündimist ei eksisteerinud."
+    }
+  ],
+  "exceptions": "Kui *soovmõtlemist* väljendatakse lootuse, soovi või palvena ja selle tulemusena ei kujune uskumust, ei ole see eksitus, sest otsest ega kaudset argumenti ei esitata.\n\nMa tõesti loodan, et ma ei pea veetma igavikku oma tädi Ednaga, kes mind väga armastas, kuid ajas mind oma lakkamatu lobisemisega hulluks.",
+  "tips": "Soovimine, et miski oleks tõene, on võimas võte siis ja ainult siis, kui a) sul on mõju sellele, mida sa tõeseks soovid, ja b) sa tegutsed selle nimel, et see tõeks saaks – mitte ainult ei soovi, et see tõeks saaks."
+}

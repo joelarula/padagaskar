@@ -1,0 +1,22 @@
+{
+  "file": "eriargument.md",
+  "title": "Eriargument",
+  "aka": [
+    "asjade väljamõtlemine",
+    "MSU-eksitus"
+  ],
+  "description": "Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski olla tõene ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.",
+  "logical_form": "Väide X on tõene tõendi Y tõttu.\n\nNäidatakse, et tõend Y ei ole vastuvõetav tõend.\n\nSeega peab see siis olema oletus Z, kuigi oletuse Z kohta ei ole tõendeid.",
+  "examples": [
+    {
+      "example": "Frieda: Ma lihtsalt tean, et Raymond ootab ainult hetke, et mind välja kutsuda.\n\nEdna: Ta on juba kolm kuud Rose'iga käinud.\n\nFrieda: Ta käib temaga ainult selleks, et mind armukadedaks teha.\n\nEdna: Nad on kihlatud.\n\nFrieda: Noh, see on lihtsalt tema viis tagada, et ma sellest teada saaksin.",
+      "explanation": "Lisaks sellele, et vaene Frieda on pisut eksiteel, keeldub ta aktsepteerimast tõendeid, mis viivad tõeni, mida ta ei ole valmis aktsepteerima. Selle tulemusena loob ta *ad hoc* põhjuse, püüdes oma esialgset väidet päästa."
+    },
+    {
+      "example": "Mark: USA president on kõigi aegade halvim president, sest töötus pole kunagi varem nii hull olnud!\n\nSam: Tegelikult oli see 1982. aastal hullem ja 1930. aastatel palju hullem. Pealegi võib president vastutada oma ametiaja majanduse eest vaid osaliselt.\n\nMark: Noh… president peksab loomi, kui keegi ei näe.",
+      "explanation": "Meeleheitest esitab Mark väite presidendi eraviisilise loomadesse suhtumise kohta pärast seda, kui tema algne väide on ümber lükatud."
+    }
+  ],
+  "exceptions": "Võimalike lahenduste pakkumine on täiesti vastuvõetav, kui argument pakub ainult võimaliku lahenduse – eriti hüpoteetilises olukorras. Näiteks: „Kui Jumalat ei ole, on elu mõttetu.“ Kui ei ole Jumalat, kes meie elule tähenduse dikteerib, oleme võib-olla tõeliselt vabad leidma oma tähenduse.",
+  "tips": "Kui kahtlustad, et inimesed lihtsalt mõtlevad asju välja, selle asemel et oma väite toetuseks tõendeid esitada, küsi neilt lihtsalt: „Millised tõendid sul selle toetuseks on?“"
+}

@@ -8,33 +8,32 @@ keel: "eesti"
 
 # Ratsionaliseerimine
 
-(tuntud ka kui: vabandusi otsides)
+(tuntud ka kui: vabanduste otsimine)
 
-inglise (also known as: making excuses)
+*Ingliskeelsed nimetused: Rationalization, making excuses*
 
 **Kirjeldus:**
-Väidetele valede või ebaautentsete vabanduste pakkumine, sest me teame, et tegelikud põhjused on palju vähem veenvad või piinlikumad jagada või karmimad kui väidetavad.
+Oma väitele valede või ebaehtsate vabanduste esitamine, sest teame, et tegelikud põhjused on palju vähem veenvad, piinlikumad jagada või karmimad kui esitatud väljamõeldud põhjused.
 
 **Loogiline vorm:**
 
-* Põhjus A on toodud väitele B, kuigi põhjus A ei ole tegelik põhjus.
+Väitele B antakse põhjus A, kuigi põhjus A ei ole tegelik põhjus.
 
 **Näide 1:**
 
-> Ma ei saa sinuga sellesse ooperisse kaasa minna, sest mul on tööl tähtaeg tulemas, lisaks pean sel õhtul juukseid pesema.
+> Ma ei saa sinuga sinna ooperisse tulla, sest mul on tööl tähtaeg tulemas ja pealegi pean ma sel õhtul juukseid pesema.
 
-**Selgitus:** Tegelik põhjus on "ma ei taha minna", kuid see võib teatud tundeid riivata, nii et autentse ja ausa põhjuse asemel esitatakse väljamõeldud põhjused (vabandused).
+**Selgitus:** Tegelik põhjus on „ma ei taha minna“, kuid see võib kedagi solvata, seega antakse ehtsa ja ausa põhjuse asemel väljamõeldud põhjused (vabandused).
 
 **Näide 2:**
 
-> Usun tiivulistesse hobustesse, sest Koraan on ajalooliselt täpne ega eksiks kunagi nii olulist fakti valesti.
+> Ma usun tiivulistesse hobustesse, sest Koraan on ajalooliselt täpne ega eksiks kunagi nii olulise fakti osas.
 
-**Selgitus:** Inimene usub tiivulistesse hobustesse tegelikult *usust*, kuid mõistab, et see ei ole veenev argument – ​​eriti islamiusku mitteusklike jaoks.  Soovist oma usku kinni hoida, võtab ta omaks ühise kaitse (ajaloolise täpsuse) ja põhjendab seda.
+**Selgitus:** Inimene usub tiivulistesse hobustesse tegelikult *usu* tõttu, kuid mõistab, et see ei ole veenev argument – eriti islamisse mitteuskuva inimese jaoks. Soovist oma usust kinni hoida võtab ta üle levinud kaitse (ajalooline täpsus) ja esitab selle põhjusena.
 
-**Erand:** Kas on vastuvõetav ratsionaliseerimine, et kaitsta kellegi tundeid?  Jätan selle vastamise teile, mõistes, et kõik olukorrad on ainulaadsed.
+**Erand:** Kas on vastuvõetav ratsionaliseerida, et kaitsta kellegi tundeid? Jätan selle sinu otsustada, pidades meeles, et kõik olukorrad on ainulaadsed.
 
-**Nipp:** Kui vähegi võimalik, põhjendage seda diplomaatilisel viisil.
+**Nipp:** Kui vähegi võimalik, anna ausaid põhjusi diplomaatiliselt sõnastatuna.
 
 **Viited:**
 - Fallacies | Internet Encyclopedia of Philosophy. (n.d.). Retrieved from http://www.iep.utm.edu/fallacy/#Rationalization
-

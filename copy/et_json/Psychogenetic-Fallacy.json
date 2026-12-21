@@ -1,0 +1,19 @@
+{
+  "file": "psuhhogeneetiline-eksitus.md",
+  "title": "Psühhogeneetiline eksitus",
+  "aka": [],
+  "description": "Mingi psühholoogilise põhjuse tuletamine, miks argument esitatakse, ja selle tulemusel eeldamine, et argument on kehtetu.",
+  "logical_form": "Isik 1 esitab argumendi X.\n\nIsik 1 esitas argumendi X psühholoogilise põhjuse Y tõttu.\n\nSeega ei ole X tõene.",
+  "examples": [
+    {
+      "example": "George: Mees, need tüdrukud on ikka tulikuumad!\n\nDerek: Ei ole. Sa oled ergutustüdruku efekti ohver. Kui tüdrukud on koos rühmas, näeb iga tüdruk välja palju parem, kui siis, kui näeksid teda ilma teiste tüdrukuteta.",
+      "explanation": "Lisaks sellele, et „tulikuum“ on subjektiivne hinnang, mis tähendab, et tüdrukud võivad olla George'i jaoks kuumad, kuid mitte Dereki jaoks, eeldab Derek, et George'i hinnang on vale psühholoogilise efekti tõttu, mida tuntakse *[ergutustüdruku efektina](https://en.wikipedia.org/wiki/Cheerleader_effect)*."
+    },
+    {
+      "example": "Lucas: Ma mäletan, et kui olin umbes kolmeaastane, päästis ema mind sellest, et hai mind peaaegu ära sõi.\n\nKatie: Ma kahtlen selles. See, mida sa koged, on see, mida kognitiivpsühholoogid nimetavad „valemäluks“.",
+      "explanation": "Siin on kaks probleemi, mis teevad Katie süüdi ekslikus arutluses. Esiteks eeldab ta, et Lucase lugu ei ole tõsi valemälu tõttu. Teiseks sõnastab ta selle vastuväite põhjendamatu enesekindlusega."
+    }
+  ],
+  "exceptions": "Mida erakordsem on argument või väide, seda mõistlikum on eeldada, et mängus on psühholoogiline efekt. Kuid isegi kõige erakordsemate väidete puhul tuleks efekti ainult välja pakkuda, mitte eeldada.\n\nMarge: Eile öösel voodis külastasid mind tulnukad. Nad halvasid mu umbes 30 sekundiks, seistes minu kohal, ja kadusid siis otse mu silme eest, samal ajal kui ma sain tagasi liikumis- ja kõnevõime.\n\nKristine: See kõlab nagu klassikaline hüpnagoogiline hallutsinatsioon koos unehalvatusega. See on unenäolaadne seisund, kus sa ei ole päris magamas ega ärkvel. Tavalise unetsükli ajal lülitab aju teadvuseta olles välja su liikumis- ja kõnevõime, kuid unehalvatuse korral säilib teadvus – kuid ainult lühikeseks ajaks. Nii et tõenäosus on, et tulnukad sind tegelikult ei külastanud.\n\n**Lõbus fakt:** Kui mobiiltelefonide videokaamerad muutusid üha levinumaks, vähenesid teated tulnukatega kohtumistest märkimisväärselt.",
+  "tips": ""
+}

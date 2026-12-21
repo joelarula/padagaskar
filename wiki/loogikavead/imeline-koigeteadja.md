@@ -1,58 +1,45 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Amazing-Familiarity"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Amazing-Familiarity"
 loogikavea_nimi: "Imeline kõigeteadja"
 ingliskeelne_nimi: "Amazing Familiarity"
 keel: "eesti"
-alternatiivne_nimi: "Imetlusväärne tuttavlikkus"
 ---
 
 # Imeline kõigeteadja
 
-(Tuntud ka kui: kõiketeadja argument, argumentum ab omniscientia, "kuidas sa üldse saad seda teada?")
+(tuntud ka kui: kõiketeadmisel põhinev argument, „kuidas kurat sa saad seda teada?“)
+
+*Ingliskeelsed nimetused: Amazing Familiarity, argument from omniscience, "how the hell can you possibly know that?"*
 
 **Kirjeldus:**
-Argument sisaldab infot, mida poleks võimalik teada – justkui oleks väitja kõiketeadev. Selline väide on iseloomulik ilukirjandusele, kuid argumendis peaks see tekitama kahtlust. Sageli püütakse jätta mulje, et ollakse asjaga väga hästi kursis või omatakse erilisi teadmisi, kuigi see pole võimalik.
+Argument sisaldab teavet, mida näib olevat võimatu hankida – nagu oleks see pärit kõiketeadvalt autorilt. Selline kirjutamis- või jutustamisviis on iseloomulik ilukirjandusele, nii et kui seda kasutatakse argumendis, peaks see tekitama kahtlust.
 
 **Loogiline vorm:**
 
-Esitatakse väide X, mida keegi ei saaks tegelikult teada.
+Esitatakse väide X, mida keegi ei saa kuidagi teada.
 
 **Näide 1:**
-President on hea inimene ja pole kunagi oma naist petnud ega milleski vassinud.
 
-Selgitus: On selge, et väitja ei saa seda teada, kui ta pole presidendiga kogu aeg koos olnud. Võime eeldada, et väitjal on eriteadmised, kuid tegelikult on see vaid arvamus, millel puudub tõenduslik alus.
+> President on hea mees ega oleks kunagi oma naist petnud ning ei ole kunagi varem milleski sohki teinud.
+
+**Selgitus:** Ilmselgelt ei saa argumenteerija seda teada, kui ta ei olnud kogu aeg presidendiga koos. Me võime eeldada, et argumenteerijal on mingid eriteadmised, ja pidada seda argumenti usaldusväärseks, kuigi peaksime seda aktsepteerima ainult arvamusena kelleltki, kes ei saa kuidagi teada seda, mida ta väidab end teadvat.
 
 **Näide 2:**
-Jumal tahab, et me üksteist armastaksime, aga on täiesti rahul, kui me tapame teineteist oma maa kaitsmise nimel – me pääseme ikka taevasse.
 
-Selgitus: Väited, mis justkui teavad jumala mõtteid, on väga kahtlased. Isegi kui "ilmutus" pole välistatud, tuleb seda võimalust kaaluda võrreldes valeusu tõenäosusega.
+> Jumal tahab, et me üksteist armastaksime, kuid ta ei pane pahaks, kui me üksteist tapame, kui kaitseme oma maad – me läheme ikkagi taevasse.
+
+**Selgitus:** Väited Jumala meele tundmise kohta on väga kahtlased. Kuigi me ei saa „jumalikku ilmutust“ välistada, peaksime seda võimalust kaaluma väära uskumuse tõenäosusega.
 
 **Näide 3:**
-Larry on puhas kurjus.
 
-Selgitus: Larry võib olla ebameeldiv, kuid väita, et keegi on "puhas kurjus", eeldab kõiketeadlikkust. Absoluutsete väidete puhul tuleks olla ettevaatlik, sest nende tõesuse kontrollimiseks puudub võimalus.
+> Larry on puhas kurjus.
 
-**Erand:**
-"Võimatu tundub" ei ole sama, mis "võimatu". Mõnikord võib kellelgi olla tõesti väga detailne teadmine, kuid tõenäosusi tuleb hinnata ratsionaalselt.
+**Selgitus:** Larry võib olla tõbras. Ta võib olla teinud palju halbu asju. Kurat, ta võib olla isegi oma madratsilt sildi „seadusest tuleneva karistuse ähvardusel mitte eemaldada“ ära rebinud. Kuid „puhta“ kurjuse väitmiseks peaks inimene olema Larry ise. Kuigi absoluutsed väited inimese kohta, näiteks et ta on „puhas kurjus“, võivad olla lihtsalt hüperbool, nõuaks väite tõesuse teadmine – kui võtta väidet sõna-sõnalt – just sellist kõiketeadmist, mida see eksitus peegeldab.
 
-**Nipp:**
-Lisa oma väidetele "ma arvan" või "minu arvates" – nii väldid paljusid loogikavigu ja näitad ausust ning tagasihoidlikkust.
+**Erand:** „Näib võimatu“ ei ole „võimatu“. Võib olla võimalik, et kellelgi on tõepoolest need üksikasjalikud teadmised, mida ta väidab end omavat. Tõenäosuslikult mõeldes peame selle võimaluse lahti hoidma.
+
+**Nipp:** Lisades mittefaktilistele argumentidele ja väidetele lihtsalt sõnad „ma usun“, saad vältida paljusid eksitusi ja olla ausam, näidates samal ajal üles rohkem alandlikkust.
 
 **Viited:**
-- https://www.logicallyfallacious.com/logicalfallacies/Amazing-Familiarity
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Amazing-Familiarity"
-loogikavea_nimi: "Imeline kõigeteadja"
-ingliskeelne_nimi: "Amazing Familiarity"
-keel: "eesti"
-alternatiivne_nimi: "Imetlusväärne tuttavlikkus"
----
-
-# Imeline kõigeteadja
-
-See loogikaviga seisneb selles, et keegi väidab end teadvat või kogenud olevat midagi, mis on tegelikult väga ebatõenäoline või lausa võimatu. Sellise väitega püütakse jätta mulje, et ollakse asjaga väga hästi kursis või omatakse erilisi teadmisi.
-
-**Näide:**
-
-"Kui ma eelmisel nädalal kuningannaga lõunat sõin, rääkis ta mulle täpselt sama asja."
-
-Viga: Väide on ebatõenäoline või võimatu, kuid selle eesmärk on kuulajat muljet avaldada või argumenti tugevdada.
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -1,0 +1,22 @@
+{
+  "file": "eksitav-eredus.md",
+  "replaces": "eksitav-erksus.md",
+  "title": "Eksitav eredus",
+  "aka": [
+    "eksitav erksus"
+  ],
+  "description": "Väikest arvu dramaatilisi ja eredaid sündmusi peetakse kaalukamaks kui märkimisväärset hulka statistilisi tõendeid.",
+  "logical_form": "Toimub dramaatiline või ere sündmus X (mis ei ole kooskõlas enamiku statistiliste tõenditega).\n\nSeega toimuvad X-tüüpi sündmused tõenäoliselt.",
+  "examples": [
+    {
+      "example": "Detroidis elab tänaval 10-aastane, kes müüb ellujäämiseks narkootikume. Los Angeleses töötab tänaval 19-aastane prostituut. Ameerika noored on kindlasti tõsises hädas.",
+      "explanation": "Kuigi lood 10-aastasest illegaalsest apteekrist ja 19-aastasest külajalgrattast on kindlasti häirivad, on need vaid kaks konkreetset juhtumit kümnetest miljonitest – valdav enamik noori elab üsna tavalist elu, kaugel sellest, et neid võiks pidada „tõsises hädas“ olevaks. See on *[emotsioonidele rõhumise](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Emotion)* vorm, mis paneb meid mõne valitud juhtumi põhjal omama populatsiooni kohta irratsionaalseid uskumusi. Näites oleks võinud olla kaks teist noort:\n\nDetroidis on 10-aastane, kes mängib klaverit sama ilusasti kui Beethoven. Los Angeleses omandab 19-aastane geenius tuumafüüsika doktorikraadi. Ameerika noored on kindlasti midagi, mille üle võime uhked olla."
+    },
+    {
+      "example": "Täna oli sama külm kui eile. Mu taimed on nüüd surnud ja linnuvann on muutunud kõvaks jääks… ja on alles oktoober! See globaalse soojenemise jutt on täielik jama.",
+      "explanation": "Olgu globaalne soojenemine „täielik jama“ või mitte – selle järeldamine paari ebatavaliselt külma päeva põhjal on ekslik arutlus oma parimal kujul."
+    }
+  ],
+  "exceptions": "Kui esitatud juhtumid on populatsioonile üldiselt tüüpilised, siis eksitust ei tehta.",
+  "tips": "Ära lase oma pessimismil või optimismil reaalsuse kohta tehtavaid otsuseid hägustada."
+}

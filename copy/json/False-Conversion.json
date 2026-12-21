@@ -11,7 +11,12 @@
   "examples": [
     {
       "number": 1,
-      "example": "All Hollywood Squares contestants are bad actors.\n\nTherefore, all bad actors are Hollywood Squares contestants.\n\n**Example #2:**\n\nSome people in the film industry do not win Oscars.\n\nTherefore, some Oscar winners are not people in the film industry.",
+      "example": "All Hollywood Squares contestants are bad actors.\n\nTherefore, all bad actors are Hollywood Squares contestants.",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "example": "Some people in the film industry do not win Oscars.\n\nTherefore, some Oscar winners are not people in the film industry.",
       "explanation": "It does not follow logically that just because all *Hollywood Square*s contestants are bad actors that all bad actors actually make it on *Hollywood Squares*.  Same form problem with the second example -- but we used “some” and “are not”."
     }
   ],

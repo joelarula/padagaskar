@@ -1,0 +1,23 @@
+{
+  "file": "homunkuluse-eksitus.md",
+  "replaces": "homunculus-fallacy.md",
+  "title": "Homunkuluse eksitus",
+  "aka": [
+    "homunkuluse argument",
+    "lõputu regress"
+  ],
+  "description": "Argument, mis seletab nähtust sellesama nähtuse kaudu, mida see peaks seletama, mille tulemuseks on lõputu regress.",
+  "logical_form": "Nähtus X vajab seletamist.\n\nAntakse põhjus Y.\n\nPõhjus Y sõltub nähtusest X.",
+  "examples": [
+    {
+      "example": "Bert: Kuidas silmad pilti su ajju projitseerivad?\n\nErnie: Kujuta ette, et su ajus on väike mehike, kes vaatab silmade projitseeritud filmi.\n\nBert: Olgu, aga mis toimub selle su peas oleva väikese mehikese ajus?\n\nErnie: Noh, kujuta ette, et tema ajus on väike mehike, kes vaatab filmi…",
+      "explanation": "See eksitus tekitab lõputu tsükli, mis tegelikult ei seleta midagi. Ekslik on võtta omaks seletus, mis tekitab sellise lõputu tsükli ja millel puudub igasugune seletusväärtus."
+    },
+    {
+      "example": "Dicky: Kuidas sa siis arvad, et elu alguse sai?\n\nRalphie: Lihtne. Tulnukad teiselt planeedilt külvasid sellele planeedile miljardeid aastaid tagasi elu.\n\nDicky: Olgu, aga kuidas sai alguse see tulnukate eluvorm?\n\nRalphie: Lihtne. Tulnukad teiselt planeedilt külvasid sellele planeedile elu.",
+      "explanation": "See eksitus võib olla keeruline, sest võib-olla on tõsi, et elu levitamise eest vastutavad tulnukad, nii et vastused võivad olla tehniliselt õiged, kuid kaudne küsimus on see, kuidas elu *lõppkokkuvõttes* alguse sai, ja sellele see arutlusviis vastust ei anna."
+    }
+  ],
+  "exceptions": "Võib esineda erandeid, mis tuginevad kõrgetasemelisele epistemoloogiale, mis puudutab piisavalt suurt tsüklit ja kinnitavat tagasisidet. Oluline on küsida: kas seletusel on mingi väärtus ja kas küsimusele vastatakse või sellest põigeldakse kõrvale?\n\n**Lõbus fakt:** Mitmed eksitused tulenevad seletusväärtuse puudumisest. Näiteks võib *homunkuluse eksitust* vaadelda *[selgitamata jätmise](https://www.logicallyfallacious.com/logicalfallacies/Failure-to-Elucidate)* erivormina.",
+  "tips": ""
+}

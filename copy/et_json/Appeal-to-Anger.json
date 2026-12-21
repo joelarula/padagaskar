@@ -1,0 +1,23 @@
+{
+  "file": "viha-peale-mangimine.md",
+  "title": "Viha peale mängimine",
+  "aka": [
+    "vihkamisele viitamine",
+    "jälestus",
+    "pahameelele viitamine"
+  ],
+  "description": "Kui argumendis asendatakse tõendid viha, vihkamise või raevu emotsioonidega.",
+  "logical_form": "Isik 1 väidab, et X on tõene.\n\nIsik 1 on raevus.\n\nSeega on X tõene.\n\nEsitatakse väide A.\n\nVäide A ajab sind raevu.\n\nSeega on väide A tõene/väär.",
+  "examples": [
+    {
+      "example": "Kas olete väsinud sellest, et valitsus teid ignoreerib? Kas on õige, et rikkaimal 1%-l on nii palju, kui ülejäänutel meist on nii vähe? Kutsun teid täna minu poolt hääletama!",
+      "explanation": "See on levinud taktika, kuidas teiste emotsioonidele mängida, et panna neid tegema seda, mida sa tahad. Tõsiasi on, et ei esitatud ühtegi tõendit ega väidet, mis seoks sinu häält probleemide kadumisega. Poliitik loodab, et sa teed selle seose ise, samas kui tema saab hiljem süütust väita, kui inimesed püüavad poliitikut vastutusele võtta lubaduse eest, mida ta tegelikult kunagi ei andnud."
+    },
+    {
+      "example": "Kuidas sa üldse saad arvata, et inimesed arenesid ahvidest! Kas mu vanaema näeb sinu meelest välja nagu neetud ahv?",
+      "explanation": "Isegi kui jätta kõrvale tõsiasi, et me ei arenenud ahvidest (meil on tänapäeva Aafrika inimahvidega ühine eellane), on asjaolu, et argumenteerija on ilmselgelt solvunud, faktide seisukohalt ebaoluline."
+    }
+  ],
+  "exceptions": "Nagu kõik emotsioonidele viitamised, töötavad need väga hästi, kui neid kasutatakse lisaks toetatud järeldusele, mitte selle asemel.\n\n*Kas olete väsinud sellest, et valitsus teid ignoreerib? Kas on õige, et rikkaimal 1%-l on nii palju, kui ülejäänutel meist on nii vähe? Kutsun teid täna minu poolt hääletama ja ma pühendan oma karjääri sellele, et Ameerika oleks koht, kus jõukus on ühtlasemalt jaotunud!*\n\n**Lõbus fakt:** Suur Yoda ütles kord: „Hirm viib vihani, viha viib vihkamiseni, vihkamine viib kannatuseni.“ Kogu austuse juures selle armsa väikese rohelise tüübi vastu võib viha olla väga võimas ja tõhus ning viia ka suurte asjadeni. Mõtle Martin Luther King juuniorile.\n\nMuide, Yoda ütlus teeb tegelikult *[libeda tee](https://www.logicallyfallacious.com/logicalfallacies/Slippery-Slope)* eksituse.",
+  "tips": ""
+}

@@ -1,0 +1,26 @@
+{
+  "file": "vordsusele-viitamise-eksitus.md",
+  "title": "Võrdsusele viitamise eksitus",
+  "aka": [
+    "egalitarismile viitamine",
+    "õiglusele viitamine"
+  ],
+  "description": "Väidet peetakse tõeseks või vääraks oletatava võrdsuse ettekäändel, kusjuures see, mis täpselt on „võrdne“, ei ole selgeks tehtud ega argumendiga toetatud.",
+  "logical_form": "*A võrdub B-ga (kuigi A ei võrdu B-ga).*\n\n*Y kehtib A või B kohta.*\n\n*Seega kehtib Y nii A kui ka B kohta.*",
+  "examples": [
+    {
+      "example": "Kui naised saavad tasustatud emapuhkust, peaksid seda saama ka mehed.",
+      "explanation": "On mõningaid häid põhjusi, miks mehed peaksid saama mingis vormis tasustatud **isa**puhkust, kuid neid selles argumendis ei ole. Siin on väljaütlemata eeldus, et mis tahes hüvesid naised mis tahes põhjusel saavad, peaksid mehed saama samu. See on *[küsimuse eeldamine](https://www.logicallyfallacious.com/logicalfallacies/Begging-the-Question)*."
+    },
+    {
+      "example": "Samasooliste abielu peaks olema riigis seadus, sest geidel peaksid olema samad õigused kui heteroseksuaalidel.",
+      "explanation": "Mida „samad õigused“ tähendavad? Enne samasooliste abielu oli meestel õigus abielluda naistega ja naistel õigus abielluda meestega. Mehe abiellumine mehega on „abielu õiguse“ teistsugune vorm ja seda tuleb sellisena ka põhjendada. Jällegi on samasooliste abielu poolt palju suurepäraseid argumente, kuid see ei ole üks neist."
+    },
+    {
+      "example": "Miks ei peaks loodetel olema inimõigusi, kuid kui nad emaüsast beebidena väljuvad, on neil inimõigused? Ilmselgelt väärivad looted samu inimõigusi kui me kõik teised.",
+      "explanation": "See argument eeldab kaudselt, et looted ja emaüsast väljas olevad beebid on võrdsed, ning eirab tõsiasja, et üks neist sõltub ellujäämiseks ema keha ressurssidest. Nagu samasooliste abielu puhul, on palju suurepäraseid argumente inimõiguste laiendamiseks loodetele, kuid *võrdsusele viitamise* tõttu ei ole see üks neist."
+    }
+  ],
+  "exceptions": "Selle eksituse analüüsimisel on üsna palju subjektiivsust. Kas see, mida võrdsustatakse, on „selge“? Kas argument toetab seda võrdsust? Kaalu järgmist:\n\n*Kõigi rasside inimesed on võrdsed. Inimõigused kehtivad kõigile, nii et HootchyCootchie hõimu liikmetel PiddlyWiddly saarel on õigus abielule ja perekonnale.*\n\nKui me just ei räägi kahest või enamast samast asjast (st A = A), peame tegelikult silmas „mingil moel võrdset“. Kuigi seda pole otsesõnu öeldud, viitab „võrdsus“ inimõiguste omamisele, mis tundub üsna selge. Õigus abielule ja perekonnale on universaalne inimõigus, nii et argument seda toetab.",
+  "tips": "Ära sattu raevu, kui keegi seab kahtluse alla selle, mis sinu arvates peaks olema „võrdne“. Väga sageli mõtled sa tegelikult „sarnast“ või on sinul ja su vastasel erinev arusaam sellest, mis täpselt peaks olema võrdne."
+}

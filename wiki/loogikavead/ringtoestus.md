@@ -1,36 +1,50 @@
 ---
-allikas: https://www.logicallyfallacious.com/logicalfallacies/Circular-Reasoning
-loogikavea_nimi: Ringtõestus
-ingliskeelne_nimi: Circular Reasoning
-ladinakeelne_nimi: circulus in demonstrando
-keel: eesti
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Circular-Reasoning"
+loogikavea_nimi: "Ringtõestus"
+ingliskeelne_nimi: "Circular Reasoning"
+ladinakeelne_nimi: "circulus in demonstrando"
+keel: "eesti"
 ---
 
 # Ringtõestus
 
-(tuntud ka kui: paradoksaalne mõtlemine, ringargument, põhjuslik ringlus, ringis arutlemine, nõiajaht / *vicious circle*)
+*circulus in demonstrando*
 
-**Kirjeldus:** Arutlusviis, kus väidet toetatakse eeldustega, mida omakorda toetab see sama väide, tekitades arutluses ringi, kus ei jagata mingit kasulikku infot. See eksitus on sageli üsna humoorikas.
+(tuntud ka kui: paradoksaalne mõtlemine, ringargument, ringikujuline põhjus ja tagajärg, ringis arutlemine, nõiaring)
 
-### Loogiline vorm:
-X on tõene Y tõttu.  
+*Ingliskeelsed nimetused: Circular Reasoning, paradoxical thinking, circular argument, circular cause and consequence, reasoning in a circle, vicious circle*
+
+**Kirjeldus:**
+Arutlusviis, kus väidet toetavad eeldused, mida omakorda toetab see väide, tekitades arutluses ringi, kus ei jagata mingit kasulikku teavet. See eksitus on sageli üsna humoorikas.
+
+**Loogiline vorm:**
+
+X on tõene Y tõttu.
+
 Y on tõene X tõttu.
 
-### Näide nr 1:
-**Reamees Joe Bowers:** Mis need elektrolüüdid on? Kas sa üldse tead?  
-**Riigisekretär:** Need on... see, mida nad kasutavad Brawndo valmistamiseks!  
-**Reamees Joe Bowers:** Aga miks nad neid Brawndo valmistamiseks kasutavad?  
-**Kaitseminister:** Sest Brawndos on elektrolüüdid.
+**Näide 1:**
 
-**Selgitus:** See näide on filmist "Idiokraatia" (*Idiocracy*), kus reamees Joe Bowers tegeleb kamp mitte-väga-tarkade tüüpidega tulevikust. Joe ei saa elektrolüütide kohta mingit kasulikku infot, ükskõik kui kõvasti ta ka ei püüaks.
+> Reamees Joe Bowers: Mis need elektrolüüdid on? Kas sa üldse tead?
+>
+> Riigisekretär: Need on… see, millest nad Brawndot teevad!
+>
+> Reamees Joe Bowers: Aga miks nad neid Brawndo tegemiseks kasutavad?
+>
+> Kaitseminister: [tõstab pärast pausi käe] Sest Brawndos on elektrolüüdid.
 
-### Näide nr 2:
-Piibel on Jumala sõna, sest Jumal ütleb meile seda... Piiblis.
+**Selgitus:** [See näide](https://youtu.be/GFD2ggNxR1g?t=133) pärineb ühest minu lemmikfilmist, *„Idiokraatia“* (*Idiocracy*), kus reamees Joe Bowers (keda kehastab Luke Wilson) tegeleb hulga mitte eriti nutikate tüüpidega tulevikust. Joe ei saa elektrolüütide kohta mingit kasulikku teavet, ükskõik kui kõvasti ta ka ei püüaks.
 
-**Selgitus:** See on väga tõsine ringargument, millel paljud inimesed põhinevad kogu oma elu. Ringlus seisneb esitatud või kaudses väites, et põhjus, miks nad Piiblit usaldavad, on see, et see on Jumala sõna. See on nagu e-kirja saamine Nigeeria printsilt, kes pakub sulle oma miljardi dollari suurust varandust – aga alles pärast seda, kui oled talle saatnud 50 000 dollari suuruse "hea tahte" annetuse. Muidugi oled sa skeptiline, kuni loed e-kirja viimast rida: "Mina, prints Nubadola, kinnitan teile, et see on minu sõnum ja see on seaduslik. Võite usaldada seda e-kirja ja kõiki teisi, mis minult tulevad." Nüüd sa tead, et see on seaduslik... sest nii on kirjas e-kirjas.
+**Näide 2:**
 
-### Erand:
-Mõned filosoofiad väidavad, et me ei saa kunagi ringtõestusest põgeneda, sest argumendid jõuavad alati tagasi aksioomide või algpõhimõteteni, kuid neil juhtudel on ringid väga suured ja neil õnnestub jagada kasulikku infot väite tõesuse kindlakstegemisel.
+> Piibel on Jumala Sõna, sest Jumal ütleb meile nii… Piiblis.
 
-### Nõuanne:
-Anna endast parim, et vältida ringargumente, sest see aitab sul paremini arutleda, kuna parem arutluskäik on sageli ringargumentide vältimise tulemus.
+**Selgitus:** See on väga tõsine ringargument, millele paljud inimesed rajavad kogu oma elu. Ringikujulisus peitub väljaöeldud või vihjatud väites, et põhjus, miks nad Piiblit usaldavad, on see, et see on Jumala Sõna. See on nagu e-kiri Nigeeria printsilt, kes pakub sulle oma miljardi dollari suurust varandust – aga alles pärast seda, kui oled talle kandnud üle 50 000 dollari suuruse „hea tahte“ makse. Muidugi oled sa skeptiline, kuni loed e-kirja viimast rida: *„Mina, prints Nubadola, kinnitan teile, et see on minu sõnum ja see on ehtne. Võite usaldada seda e-kirja ja kõiki teisi, mis minult tulevad.“* Nüüd sa tead, et see on ehtne… sest nii on e-kirjas kirjas.
+
+**Erand:** Mõned filosoofiad väidavad, et me ei saa kunagi ringarutlusest pääseda, sest argumendid jõuavad alati tagasi aksioomide või algpõhimõteteni, kuid neil juhtudel on ringid väga suured ja neil õnnestub väite tõesuse kindlakstegemisel jagada kasulikku teavet.
+
+**Nipp:** Tee oma parima, et vältida ringargumente, sest see aitab sul paremini arutleda, sest parem arutlus on sageli ringargumentide vältimise tulemus.
+
+**Viited:**
+- Fallacies | Internet Encyclopedia of Philosophy. (n.d.). Retrieved from http://www.iep.utm.edu/fallacy

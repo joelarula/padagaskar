@@ -1,0 +1,24 @@
+{
+  "file": "taevaga-oigustamise-eksitus.md",
+  "title": "Taevaga õigustamise eksitus",
+  "latin_name": "deus vult",
+  "aka": [
+    "gott mit uns",
+    "ettemääratud saatus (manifest destiny)",
+    "eriline leping"
+  ],
+  "description": "Väide, et järeldus tuleb vastu võtta, kuna see on „Jumala tahe“ või „jumalate tahe“. Eksituse tegija ja nende jaoks, kes lasevad sellel kehtiva põhjusena läbi minna, ei ole Jumala tahe mitte ainult teadaolev, vaid argumendi esitaja teab seda, ja muud põhjust pole vaja.",
+  "logical_form": "Jumal tahab, et me teeksime X-i.\n\nSeega peaksime tegema X-i.",
+  "examples": [
+    {
+      "example": "Kohtunik: Miks te siis need inimesed väikesteks tükkideks raiusite ja tükid mikserisse panite?\n\nHull Larry: Sest Jumal käskis mul seda teha.\n\nKohtunik: Minu jaoks piisav. Järgmine kohtuasi!",
+      "explanation": "Me kõik peaksime tänulikud olema, et meie õigussüsteem nii ei toimi – inimmõtlemine aga toimib. Iga päev teevad või jätavad inimesed asju tegemata selle järgi, mida nad peavad oma jumala tahteks. Õnneks ei hõlma see enamasti mikserit."
+    },
+    {
+      "example": "Ian: Miks peetakse lugu Aabrahamist ja Iisakist nii „ilusaks“ kristlikuks looks? See mees oli valmis oma poja inimohvrina elusalt põletama!\n\nWallace: Sest Aabraham järgis Jumala tahet, ükskõik kui raske see talle ka polnud. Kas see pole ilus?\n\nIan: Küllap on siis laste elusalt põletamise palve ilus asi, kui see vaid on Jumala tahe.",
+      "explanation": "Tuleb küsida: kust sa tead, et see on Jumala tahe? Saatanat peetakse suureks petjaks – ta oleks suur vaid siis, kui petetavad ei suudaks Jumalal ja Saatanal vahet teha. Tegelikult on Taevale ehk Jumalale viitamine loogikast ja mõistusest loobumine ning, nagu nägime, potentsiaalselt äärmiselt ohtlik."
+    }
+  ],
+  "exceptions": "Kui väidetav „Jumala tahe“ on kooskõlas sellega, mida keegi teeks või usuks niikuinii mõistuse põhjal, eksitust ei tehta.\n\n*Ma otsustan teisi inimesi mitte tappa, sest ma ei tahaks, et nemad otsustaksid mind tappa; lisaks usun, et Jumalale see ei meeldiks.*\n\n**Lõbus fakt:** Mõnikord on ainus erinevus usklikkuse ja hullumeelsuse vahel seaduse järgimine.",
+  "tips": ""
+}

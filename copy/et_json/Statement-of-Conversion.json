@@ -1,0 +1,20 @@
+{
+  "file": "poordumisavaldus.md",
+  "replaces": "umberarvestusavaldus.md",
+  "title": "Pöördumisavaldus",
+  "aka": [],
+  "description": "Väite tõesuse aktsepteerimine pöördumisloo põhjal, kaalumata mingeid tõendeid väite tõesuse kohta.",
+  "logical_form": "Ma uskusin varem X-i.\n\nSeega on X väär.",
+  "examples": [
+    {
+      "example": "Ma olin varem kristlane, nüüd tean paremini.",
+      "explanation": "See ütleb meile ainult seda, et argumenteerija muutis meelt. Me ei tea, miks. Selle aktsepteerimine tõendina kristluse vastu oleks ekslik arutlus."
+    },
+    {
+      "example": "Oli aeg, mil ma ei uskunud, nüüd näen ma valgust ja olen võtnud Jeesuse vastu oma päästjana!",
+      "explanation": "See ütleb meile ainult seda, et argumenteerija muutis meelt. Me ei tea, miks. Selle aktsepteerimine tõendina kristluse poolt oleks ekslik arutlus."
+    }
+  ],
+  "exceptions": "Võib juhtuda, et pöördumislooga inimesel on väitega seotud asjatundlikkus või otsene kogemus, nii et tema pöördumislugu on mõistlik tõend väite tõesuse kohta.\n\n*Ma arvasin varem, et Maa on lame, siis viis Elon Musk mind ühe oma laevaga kosmosejaama. Ma ei ole enam lamemaalane ja ma ei suuda uskuda, kui suur idioot ma olin, kuulates NASA asemel YouTube'i videoid 40-aastastelt meestelt, kes elavad oma vanemate keldris.*",
+  "tips": "Pea meeles, et ära aja segi inimeste tõlgendusi oma kogemustest tegelike kogemustega. Inimesed, kes ei uskunud tulnukate Maa külastamisse ja muutsid meelt „tulnukate unenägudes külastamise“ põhjal, tõlgendavad oma kogemusi peaaegu kindlasti valesti."
+}

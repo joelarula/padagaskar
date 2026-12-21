@@ -8,37 +8,38 @@ keel: "eesti"
 
 # Ajaloolase eksitus
 
-(tuntud ka kui: retrospektiivne determinism, tagantjärele tarkus)
+(tuntud ka kui: tagasivaatav determinism, tagantjärele tarkus)
 
-inglise (also known as: retrospective determinism, hindsight)
+*Ingliskeelsed nimetused: Historian’s Fallacy, retrospective determinism, hindsight*
 
 **Kirjeldus:**
-Inimese otsuse hindamine uue info valguses, mis sel hetkel ei olnud kättesaadav.
+Inimese otsuse hindamine uue info valguses, mis ei olnud tol ajal kättesaadav.
 
 **Loogiline vorm:**
 
-* Väide X esitati minevikus.
-* Väite esitajad ei võtnud arvesse Y-d, mis neil tol ajal ei olnud kättesaadav.
-* Seetõttu oli see rumal väide.
+Minevikus esitati väide X.
+
+Väite esitajad ei võtnud arvesse Y-it, mis ei olnud neile tol ajal kättesaadav.
+
+Seega oli see rumal väide.
 
 **Näide 1:**
 
-> Kontserdile poleks pidanud kunagi mööda teed minema.  Kui oleksite sõitnud mööda peateed, poleks te õnnetuse tõttu kogu sellesse liiklusesse kinni jäänud.
+> Sa poleks tohtinud kontserdile kõrvalteid pidi sõita. Kui oleksid sõitnud mööda peateid, poleks sa õnnetuse tõttu kogu selles liiklusummikus kinni olnud.
 
-**Selgitus:** "Aitäh selle eest!" on tavaline sarkastiline vastus sellele ekslikkusele.  Muidugi, kui oleksime õnnetusest teadnud, oleks peatee olnud parem valik, kuid keegi poleks osanud seda õnnetust mõistlikult ennustada.  On ekslik ja mõneti mõttetu väita, et me oleksime pidanud valima teist teed.
+**Selgitus:** „Aitäh selle eest!“ on tavaline sarkastiline vastus sellele eksitusele. Muidugi, kui me oleksime õnnetusest teadnud, oleks peatee olnud parem valik – aga keegi poleks saanud seda õnnetust mõistlikult ette näha. On ekslik ja mõnevõrra mõttetu väita, et me „oleksime pidanud“ sõitma teist teed.
 
 **Näide 2:**
 
-> Juudas oli idioot, kes andis Jeesuse võimudele üle.  Lõppude lõpuks tegi ta süütundest enesetapu.
+> Juudas oli idioot, et ta Jeesuse võimudele välja andis. Lõppude lõpuks tappis ta end süütunde tõttu.
 
-**Selgitus:** Meil on lihtne süüdistada Juudat kui inimesi, kes teavad kogu lugu ja selle kulgu.  Meil on teavet, mida Juudasel tol ajal polnud.  Pealegi, kui Juudas ei pöörduks kunagi Jeesusesse ja Jeesust ei tapetakski, vaid ta suri vana mehena vee peal kõndides pärast laine otsa komistamist, kas siis oleks kristlus olemas?
+**Selgitus:** Meil on lihtne Juudast süüdistada, sest me teame kogu lugu ja seda, kuidas see lõppes. Meil on infot, mida Juudal tol ajal ei olnud. Pealegi, kui Juudas poleks Jeesust kunagi välja andnud ja Jeesust poleks kunagi tapetud, vaid ta oleks vanana surnud, kui ta vee peal kõndides üle laine komistas, kas kristlus oleks olemas?
 
-**Erand:** Mõnikord on naljakas teha see eksitus tahtlikult oma sõprade väärikuse arvelt.
+**Erand:** Mõnikord on naljakas seda eksitust meelega teha oma sõprade väärikuse arvelt.
 
-Hei, tore on otsus osta aktsiaid ettevõttes, mille FBI nädal hiljem prostitutsiooniringi tõttu sulges.  Kas teil on mulle aktsianäpunäiteid?
+Hei, tubli otsus osta aktsiaid ettevõttes, mille FBI nädal hiljem prostitutsiooniringi pärast sulges. Kas sul on mulle mõni aktsiasoovitus?
 
-**Nipp:** Harjutage andestust. Me kõik teeme vigu ja enamik meist õpib oma vigadest ja muutub paremaks inimeseks. Ärge kiirustage kedagi risti lööma millegi eest, mida ta minevikus tegi, eriti kui teete seda vooruslikkuse signaalina.
+**Nipp:** Harjuta andestamist. Me kõik teeme vigu ja enamik meist õpib oma vigadest ning saab paremaks inimeseks. Ära rutta kedagi minevikus tehtud asja eest risti lööma, eriti kui teed seda oma vooruslikkuse näitamiseks.
 
 **Viited:**
 - Arp, R. (2013). *1001 Ideas That Changed the Way We Think*. Simon and Schuster.
-

@@ -1,0 +1,21 @@
+{
+  "file": "intuitsioonile-viitamise-eksitus.md",
+  "title": "Intuitsioonile viitamise eksitus",
+  "aka": [
+    "kõhutundele viitamine"
+  ],
+  "description": "Argumendi hindamine „intuitsiooni“ või „kõhutunde“ põhjal, mida ei suudeta sõnastada, selle asemel et hinnata argumenti mõistuse abil.",
+  "logical_form": "Argumendi X kohta esitatakse tõendeid.\n\nX ei vasta isiku 1 intuitsioonile või kõhutundele.\n\nSeega lükatakse argument X tagasi.\n\nIsikul 1 on väite X kohta kõhutunne.\n\nSeega on väide X tõene.",
+  "examples": [
+    {
+      "example": "Nick: Kas sa teadsid, et kui päike oleks Maale vaid mõne miili võrra lähemal, põleksime ära, või kui see oleks vaid mõne miili võrra kaugemal, külmuksime kõik? Nagu oleks keegi päikese just meie jaoks sinna pannud!\n\nSuzy: Tegelikult varieerub päikese kaugus Maast sõltuvalt aastaajast umbes 91 miljonist 94,5 miljoni miilini.\n\nNick: See ei saa õige olla. Päike ei paista kunagi paar miljonit miili kaugemal!",
+      "explanation": "Lisaks sellele, et Nick lükkab fakti otse tagasi, hindab ta Suzy ümberlükkamist selle põhjal, mis tundub talle vale. Nick loobub arutlusprotsessist."
+    },
+    {
+      "example": "Maura: Lõpeta oma raha raiskamine nendele kraabitavatele loteriipiletitele. Sa ju tead, et võimalused on tõsiselt sinu vastu, eks?\n\nPhilip: Tean, aga mul on järgmise partii suhtes tõesti hea tunne!",
+      "explanation": "Maura esitab hea argumendi, miks Philip ei peaks rohkem pileteid ostma, kuid Philip loobub arutlusprotsessist ja viitab oma intuitsioonile."
+    }
+  ],
+  "exceptions": "See ei hõlma argumente, kus subjektiivsel tundel on oluline roll.\n\nMaureen: Kellega sa siis abiellud?\n\nJoanne: Martiniga. Mul on oma tuleviku suhtes temaga palju parem tunne kui Tonyga.",
+  "tips": "Intuitsiooni võib defineerida kui meie kogemuste summat, mis peegeldub teadmise tundes, mida ei saa sõnastada. Näiteks kui kellelgi on 30-aastane tuletõrjujakogemus, võib ta „teada“, millal põlevas hoones ust mitte avada, kuid ei suuda ratsionaalselt selgitada, miks. Probleem on selles, et hetkel on intuitsiooni võimatu eristada kujutlusvõimest. Kui meil tekivad sellised tunded, peaksime – kui aega on – tegema, mis suudame, et neid ratsionaalselt toetada."
+}

@@ -11,7 +11,12 @@
   "examples": [
     {
       "number": 1,
-      "example": "Before we argue about the truth of creationism, let’s define creationism as, “The acceptance of a set of beliefs even more ridiculous than those of flat-earthers.”\n\n**Example #2:**\n\nBefore we argue about the truth of creationism, let’s define evolution as, “Faith in a crackpot theory that is impossible to prove with certainty.”",
+      "example": "Before we argue about the truth of creationism, let’s define creationism as, “The acceptance of a set of beliefs even more ridiculous than those of flat-earthers.”",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "example": "Before we argue about the truth of creationism, let’s define evolution as, “Faith in a crackpot theory that is impossible to prove with certainty.”",
       "explanation": "It should be clear by the two examples who is defending what position.  Both arguers are taking the opportunity to define a term as a way to take a cheap shot at the opponent.  In some cases, they might actually hope their definition is accepted, which would make it very easy to defend, compared to the actual definition."
     }
   ],

@@ -10,6 +10,11 @@
       "number": 1,
       "example": "*Barto: If masks don’t work, how do you explain the almost perfect correlation between mask-wearing communities and lower transmission rates?\n**Tikki: All this means is that in communities where more people where masks, the virus is less-likely to spread. It is not proof that masks are the reason.*",
       "explanation": "Not only did Tikki not answer the question asked, she created an answer based on elucidation of what Barto had said. Tikki explained what a correlation is (i.e., not “proof”) but came no closer to explaining the reason for the correlation.\n****"
+    },
+    {
+      "number": 2,
+      "example": "*Virgil: How do you justify the claim that Bigfoot is the missing link between the great apes and humans?\n**Marshall: Well, a \"missing link\" is the intermediary species between the two in the evolutionary process.\n\n*",
+      "explanation": "Marshall simply explained what a missing link is; he did not give a valid reason for why he believes that Bigfoot is the missing link."
     }
   ],
   "exceptions": "If it is clear to both parties that no justification attempt is being made, but rather just stating a fact, then this fallacy is not being committed.",

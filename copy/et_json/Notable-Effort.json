@@ -1,0 +1,22 @@
+{
+  "file": "markimisvaarse-pingutuse-eksitus.md",
+  "replaces": "markimisvaarne-pingutus.md",
+  "title": "Märkimisväärse pingutuse eksitus",
+  "aka": [
+    "pingutuse eest hinne"
+  ],
+  "description": "Hea pingutuse aktsepteerimine kehtiva põhjusena järelduse tõesuse omaksvõtmiseks, kuigi pingutus ei ole tõega seotud.",
+  "logical_form": "Isik 1 tegi märkimisväärse pingutuse, et tõestada Y-it.\n\nSeega on Y tõene.",
+  "examples": [
+    {
+      "example": "Kohtunik: Kõigi oma föderaalkohtunikuna töötatud aastate jooksul pole ma näinud, et kostja oleks oma süütuse tõestamiseks nii palju vaeva näinud. Seetõttu otsustan kostja kasuks.",
+      "explanation": "See, et kostja tegi oma süütuse tõestamiseks suure pingutuse, ei tähenda midagi selle suhtes, kas ta on tegelikult süütu või mitte – välja arvatud juhul, kui tema pingutused olid *edukad*. Kohtuniku otsus põhineks emotsioonil, mitte mõistusel."
+    },
+    {
+      "example": "Kuidas sa saad tema väidet üldse eitada? William kirjutas terve raamatu, püüdes selgitada, miks ta arvab, et tema väide on tõene. Seega peab see olema tõene.",
+      "explanation": "See, et William tegi oma väite tõestamiseks *märkimisväärse pingutuse*, ei tähenda, et ta selle tõestas."
+    }
+  ],
+  "exceptions": "Kuni pingutus ei ole väite tõesusega seotud, erandeid ei ole.",
+  "tips": "Aitab sellest „kõik on võitjad“ mentaliteedist. Seni kuni me premeerime *igasugust* pingutust, devalveerime pingutust, mis viib *edukate tulemusteni*. Maailm vajab ka kaotajaid – lihtsalt ära ole üks neist."
+}

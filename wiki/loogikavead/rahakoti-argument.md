@@ -1,41 +1,61 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-to-the-Purse"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-to-the-Purse"
 loogikavea_nimi: "Rahakoti argument"
 ingliskeelne_nimi: "Argument to the Purse"
-ladinakeelne_nimi: "argumentum ad crumenam"
 keel: "eesti"
 ---
 
 # Rahakoti argument
 
-Loogikaviga, kus argumendi tõesust või väärust hinnatakse selle esitaja rahalise seisu põhjal. See jaguneb kaheks vormiks: uskumus, et rikkus tähendab tarkust ja õigust (rikkusele viitamine), või uskumus, et vaesus tähendab moraalset puhtust ja tõde (vaesusele viitamine).
+(tuntud ka kui: vaesusele viitamine ehk argumentum ad lazarum, rikkusele viitamine, rahale viitamine)
 
-Mõlemal juhul asendatakse sisuline analüüs pangaarve jäägiga, eeldades ekslikult, et raha hulk on korrelatsioonis intellektuaalse või loogilise võimekusega.
+*Ingliskeelsed nimetused: Argument to the Purse, appeal to poverty or argumentum ad lazarum, appeal to wealth, appeal to money*
 
-Tuntud ka kui: *rikkusele viitamine*, *vaesusele viitamine* (*argumentum ad lazarum*), *argumentum ad crumenam*.
+**Kirjeldus:**
+Järeldamine, et argumendi tõeväärtus on tõene või väär argumendi autori majandusliku seisu või tõega seotud rahalise väärtuse põhjal. *Vaesusele viitamine* on see, kui tõde eeldatakse rikkuse puudumise põhjal, samas kui *rikkusele viitamine* on see, kui tõde eeldatakse rikkuse külluse põhjal.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-Isik 1 väidab, et X on tõene.
-Isik 1 on väga rikas (või väga vaene).
-Seetõttu peab X olema tõene.
+Isik 1 ütleb, et Y on tõene.
 
-### Näide #1
-"Kas sa tead, kui palju see investeerimisguru teenib? Tal on eralennuk ja kolm jahti! Järelikult peab tema nõuanne krüptoraha osas olema ainuõige."
+Isik 1 on väga rikas.
 
-**Selgitus:** Guru rikkus võib viidata tema varasemale edule äris (või lihtsalt oskusele end müüa), kuid see ei taga, et tema praegune konkreetne väide on loogiliselt korrektne või tõene. Edu ühes valdkonnas ei tähenda eksimatust teises.
+Seega peab Y olema tõene (rikkusele viitamine) / väär (vaesusele viitamine).
 
-### Näide #2
-"See mees elab metsas onnis ja tal pole peaaegu üldse vara. Ta on loobunud kõigest materiaalsest, seega peab ta teadma elu tegelikku saladust ja tema sõnades peitub sügav tõde."
+**Näide 1:**
 
-**Selgitus:** See on vaesusele viitamine (*argumentum ad lazarum*). Inimesed seostavad sageli vaesust ja askeetlust tarkusega, kuid materiaalne seisund ei muuda väiteid iseenesest tõeseks ega vääraks.
+> Mike: Kas sa teadsid, et raamatu „Logically Fallacious“ autor tegi internetis varanduse?
+>
+> Jon: Ja siis?
+>
+> Mike: See tähendab, et see raamat peab olema vinge!
 
-### Erand
-See ei ole loogikaviga, kui inimese rahaline seis on otseselt seotud tema poolt antava nõuande sisuga. Näiteks, kui keegi kirjutab raamatu teemal "Kuidas saada miljonäriks", on igati asjakohane kontrollida, kas autor on ise suutnud selle meetodiga edu saavutada.
+**Selgitus:** Kuigi minu majanduslik seis võiks Amway konverentsi osalejatele muljet avaldada, on sellel vähe pistmist minu teadmistega eksitustest. Kuid pea meeles *[loogikaveale viitamise eksitust](loogikaveale-viitamise-eksitus.md)*; ainult sellepärast, et argument on ekslik, ei tähenda, et järeldus ei ole tõene, kurat võtaks.
 
-### Nõuanne
-Hinda ideid nende sisu, mitte nende esitaja vara põhjal. Rikas võib eksida ja vaene võib rääkida sulatõtt – või vastupidi. Rahakott on kehv kompass tõe otsimisel.
+**Näide 2:**
+
+> Simon on väga vaene. Simon ütleb, et elu saladus on loobuda kogu oma materiaalsest varast ja elada valitsuse materiaalsest varast. Simon peab olema väga valgustunud.
+
+**Selgitus:** Nii nagu inimesed kipuvad seostama rikkust tarkusega, seostavad nad ka äärmist vaesust tarkusega. Rikkad inimesed on rikkad ja vaesed inimesed on vaesed – see, millistel nende rühmade liikmetel on tarkust, ei sõltu nende majanduslikust seisust.
+
+**Näide (Eesti):**
+
+> Kas sa tead, kui palju see investeerimisguru teenib? Tal on eralennuk ja kolm jahti! Järelikult peab tema nõuanne krüptoraha osas olema ainuõige.
+
+**Selgitus:** Guru rikkus võib viidata tema varasemale edule äris (või lihtsalt oskusele end müüa), kuid see ei taga, et tema praegune konkreetne väide on tõene.
+
+**Erand:** Kui inimese rikkus või selle puudumine on argumendi tõeväärtusega otseselt seotud, ei ole see eksitus.
+
+Mike: Kas sa teadsid, et selle raamatu autor, kes on äris majanduslikult väga edukas, kirjutas ka raamatu „[Year To Success](https://www.hostingauthors.com/bobennett/yeartosuccess)“, mida soovitas Arnold Schwarzenegger?
+
+Jon: Seda ma ei teadnud.
+
+Mike: See tähendab, et tema edu käsitlevat raamatut tasub ilmselt uurida!
+
+Jon: Olen nõus ja olen kindel, et Bo tänab sind odava reklaami eest.
+
+**Nipp:** Väikeses enesereklaamis ei ole midagi halba.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument to the Purse." https://www.logicallyfallacious.com/logicalfallacies/Argument-to-the-Purse
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

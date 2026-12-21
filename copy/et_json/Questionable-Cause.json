@@ -1,0 +1,30 @@
+{
+  "file": "kusitav-pohjus.md",
+  "title": "Küsitav põhjus",
+  "aka": [
+    "liblikaloogika",
+    "ühise põhjuse eiramine",
+    "ühise põhjuse tähelepanuta jätmine",
+    "korrelatsiooni ja põhjuslikkuse segiajamine",
+    "põhjuse ja tagajärje segiajamine",
+    "vale põhjus",
+    "kolmas põhjus",
+    "kolmanda põhjuse eksitus",
+    "kõrvutamine [vorm]",
+    "põhjuslikkuse ümberpööramine / vale suund [vorm]"
+  ],
+  "description": "Järeldus, et üks asi põhjustas teise, lihtsalt sellepärast, et need esinevad regulaarselt koos.",
+  "logical_form": "A esineb regulaarselt koos B-ga; seega põhjustab A B-d.",
+  "examples": [
+    {
+      "example": "Iga kord, kui ma magama lähen, loojub päike. Seega põhjustab minu magamaminek päikeseloojangut.",
+      "explanation": "Loodan, et ekslik arutlus on siin väga selge ega vaja selgitust."
+    },
+    {
+      "example": "Paljudel homoseksuaalidel on AIDS. Seega põhjustab homoseksuaalsus AIDS-i.",
+      "explanation": "Kuigi AIDS-i esineb homoseksuaalse elanikkonna seas palju suuremal protsendil kui heteroseksuaalse elanikkonna seas, ei saa me järeldada, et homoseksuaalsus on AIDS-i põhjus, nagu me ei saa järeldada ka seda, et heteroseksuaalsus on raseduse põhjus."
+    }
+  ],
+  "exceptions": "Kui põhjuslikkuse kohta esitatakse tugevaid tõendeid, ei ole see eksitus.\n\n**Variatsioon:** *Kõrvutamise eksitus* on kahe asja/idee kõrvuti asetamine, vihjates põhjuslikule seosele, kuid kunagi otseselt väitmata, et see on olemas.\n\nNaljakas, kuidas iga kord, kui sina läheduses oled, haiseb ruumis halvasti.\n\n*Põhjuslikkuse ümberpööramine* ehk *vale suund* on täpselt see, mida nimi ütleb – see on endiselt vale põhjus, kuid konkreetne juhtum, kus keegi väidab näiteks, et päike loojub sellepärast, et öö on tulekul.\n\n**Lõbus fakt:** Põhjuslikkuse kindlakstegemiseks pead näitama kolme asja: 1) et X oli enne Y-it, 2) et X-i ja Y vaheline täheldatud seos ei tekkinud ainult juhuslikult ja 3) et miski muu ei seleta seost „X, siis Y“.",
+  "tips": ""
+}

@@ -1,0 +1,24 @@
+{
+  "file": "eesliikme-eitamine.md",
+  "replaces": "eelneva-eitamine.md",
+  "title": "Eesliikme eitamine",
+  "aka": [
+    "pöördviga",
+    "pöördeksitus",
+    "antetsedendi eitamine"
+  ],
+  "description": "Formaalloogika eksitus, kus tavalises kui-siis-eelduses eitatakse eesliiget (seda, mis tuleb pärast „kui“) ja sellest järeldatakse, et ka järelliige (see, mis tuleb pärast „siis“) ei ole tõene.",
+  "logical_form": "Kui P, siis Q.\n\nMitte P.\n\nSeega mitte Q.",
+  "examples": [
+    {
+      "example": "Kui see haugub, on see koer.\n\nSee ei haugu.\n\nSeega ei ole see koer.",
+      "explanation": "Ei ole päris selge, et siin tehakse eksitus, kuid kuna tegemist on formaalse argumendiga, mis järgib ranget vormi, on argument kehtetu isegi siis, kui järeldus näib olevat tõene. Seepärast võivad eksitused olla väga keerulised ja petlikud. Kuna see ei haugu, ei saa me kindlalt järeldada, et see ei ole koer – see võib olla koer, kes lihtsalt ei suuda haukuda.\n\nVaidleja on teinud formaalse eksituse ja argument on kehtetu, sest eelduste tõesus ei taga järelduse tõesust."
+    },
+    {
+      "example": "Kui mul on kaabeltelevisioon, siis olen näinud alasti naist.\n\nMul ei ole kaabeltelevisiooni.\n\nSeega ei ole ma kunagi alasti naist näinud.",
+      "explanation": "Siin on eksitus ilmsem kui esimeses näites. Eesliikme eitamine (et mul ei ole kaabeltelevisiooni) ei tähenda, et peame eitama järelliiget (et olen näinud alasti naist… olen, muide, kui see sind huvitas).\n\nVaidleja on teinud formaalse eksituse ja argument on kehtetu, sest eelduste tõesus ei taga järelduse tõesust."
+    }
+  ],
+  "exceptions": "Erandeid ei ole.",
+  "tips": "Kui formaalloogika sind kunagi segadusse ajab, asenda sõnad tähtedega, nagu me teeme loogilises vormis, ja seejärel asenda tähed teistsuguste fraasidega ning vaata, kas tulemus on mõttekas või mitte."
+}

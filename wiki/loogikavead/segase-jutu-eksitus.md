@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish"
 loogikavea_nimi: "Segase jutu eksitus"
 ingliskeelne_nimi: "Argument by Gibberish"
 keel: "eesti"
@@ -7,34 +8,40 @@ keel: "eesti"
 
 # Segase jutu eksitus
 
-Loogikaviga, mis seisneb arusaamatu žargooni, liigkeeruliste terminite või täiesti seosetu jutu kasutamises, et jätta mulje asjatundlikkusest ja tugevast argumendist. Selle asemel, et esitada loogilisi tõendeid, püütakse kuulajat segadusse ajada ja panna ta uskuma, et järeldus on õige, kuna esitaja näib olevat tark ja argument on "liiga keeruline", et sellest aru saada.
+(tuntud ka kui: hämamine, [prestiižse] žargooniga argumenteerimine)
 
-See on manipulatsioonivõte, mis kasutab ära inimese hirmu näida rumalana, sundides teda nõustuma väitega, millest ta tegelikult aru ei saanud.
+*Ingliskeelsed nimetused: Argument by Gibberish, bafflement, argument by [prestigious] jargon*
 
-Tuntud ka kui: *hämamine*, *žargooniga hirmutamine*, *prestiižne žargoon*.
+**Kirjeldus:**
+Kui arusaamatut žargooni või lihtsalt seosetut lora kasutatakse selleks, et jätta tugeva argumendi mulje, selle asemel et esitada tõendeid või kehtivaid põhjusi argumendi aktsepteerimiseks.
 
-### Loogiline vorm
+Selle argumendi levinum vorm on see, kui argumendi esitaja läheb üle väga tehnilisele žargoonile või üksikasjadele, mis ei ole argumendiga otseselt seotud, ja seejärel kordab järeldust.
+
+**Loogiline vorm:**
 
 Isik 1 väidab, et X on tõene.
-Isik 1 "põhjendab" väidet arusaamatu ja seosetu jutuga.
-Kuulaja eeldab, et Isik 1 on tark, ja aktsepteerib X-i kui tõde.
 
-### Näide #1
-"Dextroosi koherentsuse kvantitatiivne tugevdamine viib ekstrapoleeritud tolerantsuse rakendatava pärilikkuseni paradigmaatilises diskursuses. Seetõttu on selge, et me ei tohiks seda uut maksumuudatust vastu võtta."
+Isik 1 toetab seda väidet loraga.
 
-**Selgitus:** See lause on tegelikult sisutu sõnakõlksude kogum. Kuid kuulaja, kes ei soovi näida asjatundmatuna, võib eeldada, et rääkija valdab teemat süvitsi, ja nõustub järeldusega (maksumuudatuse vastustamine), kuigi esitatud "põhjendusel" puudub loogiline seos reaalsusega.
+Seega on X tõene.
 
-### Näide #2
-Poliitik vastab pressikonverentsil küsimusele eelarvepuudujäägi kohta: "Meie valitsuse strateegiline orientatsioon on suunatud sünergiliste ressursside optimeerimisele dünaamilises keskkonnas, kus fundamentaalsed väärtused konvergeeruvad jätkusuutliku arengu eesmärkidega. Kas see oli piisavalt selge?"
+**Näide 1:**
 
-**Selgitus:** Poliitik ei vastanud küsimusele, vaid kasutas segast juttu (hämamist), et vältida konkreetset vastust ja liikuda järgmise teema juurde, jättes samas mulje, et tal on plaan olemas.
+> Dekstroosi koherentsuse kindlustamine viib seletatava tolerantsi rakendatava inherentsuseni; seega ei peaks me seda ettepanekut vastu võtma.
 
-### Erand
-See ei ole loogikaviga, kui tegemist ongi spetsiifilise ja keerulise valdkonnaga (nt teoreetiline füüsika või kõrgem matemaatika), kus žargooni kasutamine on vältimatu ja terminid omavad täpset tähendust. Viga tekib siis, kui žargooni kasutatakse tõendite *asendamiseks*, mitte nende täpsemaks edastamiseks.
+**Selgitus:** Mul pole aimugi, mida ma just kirjutasin, ja ka kuulajaskonnal ei ole aimugi – kuid kuulajaskond (sõltuvalt sellest, kes kuulajaskond on) eeldab suure tõenäosusega, et ma tean, millest räägin, usub, et ta ei ole võimeline argumendist aru saama, ja nõustub seetõttu minu järeldusega, kuna arvab, et mina saan sellest aru. See on ekslik arutlus.
 
-### Nõuanne
-Hea suhtlus ja korrektne argumentatsioon on suunatud mõistmisele, mitte segaduse tekitamisele. Kui sa ei saa aru, mida keegi räägib, siis ära karda küsida selgitust lihtsamate sõnadega. Kui esitaja ei suuda oma mõtet lihtsalt selgitada, siis on suur tõenäosus, et ta kas ei saa ise teemast aru või üritab sind eksitada.
+**Näide 2:**
+
+> (Järgnev pärineb filmist „Spioonid nagu meie“ (*Spies Like Us*), kus Chevy Chase'i kehastatud Emmett Fitz-Hume pöördus ajakirjanike poole.)
+>
+> Noh, muidugi, nende toetuste taotlused ei olnud paraguaylik iseenesest on nii-öelda Ameerika Ühendriikide valitsus ei oleks kunagi, kui president, meie president, ei oleks ja niipalju kui mina tean, nii see alati jääb. Kas see on selge?
+
+**Selgitus:** Emmett Fitz-Hume vältis ilmselgelt küsimusele vastamist ja asendas vastuse loraga. Samal ajal kui ajakirjanikud piltlikult öeldes kukalt kratsisid, et aru saada, mida just öeldi, liikus Emmett küsimusele vastamata edasi.
+
+**Erand:** Mõned argumendid nõuavad teatud žargooni või tehnilisi selgitusi.
+
+**Nipp:** Pea meeles, et hea suhtlus ei seisne inimeste segadusse ajamises; see seisneb vastastikuses mõistmises. Ära püüa inimestele uhkete sõnade ja žargooniga muljet avaldada, kui lihtsamad sõnad sobivad suurepäraselt.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument by Gibberish." https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Gibberish
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

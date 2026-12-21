@@ -1,0 +1,26 @@
+{
+  "file": "kasutamise-ja-mainimise-viga.md",
+  "replaces": "kasutamise-mainimise-viga.md",
+  "title": "Kasutamise ja mainimise viga",
+  "aka": [
+    "UME"
+  ],
+  "description": "Millegi kirjeldamiseks kasutatava sõna segiajamine asja endaga. Selle vea vältimiseks on tavaks panna asja kirjeldamiseks kasutatav sõna jutumärkidesse.\n\nSee eksitus on kõige levinum, kui seda kasutatakse *[mitmetähenduslikult](https://www.logicallyfallacious.com/logicalfallacies/Equivocation)*.",
+  "logical_form": "„X“ on sama mis X.",
+  "examples": [
+    {
+      "example": "Minu poeg koosneb viiest tähest.",
+      "explanation": "Sõnad (mainimine) „my son“ (minu poeg) koosnevad viiest tähest. Minu poeg (kasutamine) koosneb molekulidest."
+    },
+    {
+      "example": "Tyrone: Ma olen keerukas sõnageenius.\n\nSuzie: Tõesta. Defineeri mõned.\n\nTyrone: Määratlemata hulk või arv millestki. Tõestatud!",
+      "explanation": "Suzie mõtles „defineeri mõned sõnad“, kuid Tyrone defineeris sõna „mõned“. Tyrone arvab, et ta võitis vaidluse, kuid ta ei defineerinud tegelikult ühtegi keerukat sõna."
+    },
+    {
+      "example": "Paljud podcastide saatejuhid, ajakirjanikud ja muud avaliku elu tegelased, kes arutavad rassiküsimusi, on sattunud tõsistesse pahandustesse, kui nad on kajastanud inimesi, kes kasutavad „N-sõna“, kasutades seda sõna ise (ma ei kasuta seda siin, sest ma ei taha olla üks neist ohvritest). Põhjus on selles, et väike, kuid häälekas rühm peab sõna mainimist sama pahatahtlikuks kui sõna kasutamist, kuigi need kaks on oluliselt erinevad.",
+      "explanation": ""
+    }
+  ],
+  "exceptions": "Kui seda „eksitust“ kasutatakse huumoris ja mõistatustes.\n\n**Lõbus fakt:** Milline osa Londonist on Prantsusmaal? Täht „n“. (Inglise keeles: *What part of London is in France? The letter “n.”*)",
+  "tips": ""
+}

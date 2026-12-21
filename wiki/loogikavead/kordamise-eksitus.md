@@ -1,45 +1,52 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Repetition"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Repetition"
 loogikavea_nimi: "Kordamise eksitus"
 ingliskeelne_nimi: "Argument by Repetition"
+ladinakeelne_nimi: "argumentum ad nauseam"
 keel: "eesti"
 ---
 
 # Kordamise eksitus
 
-Väite või argumendi korduv esitamine paremate ja sisulisemate tõendite asemel.
+*argumentum ad nauseam*
 
-See loogikaviga põhineb psühholoogilisel efektil, kus korduvalt kuuldud väide hakkab tunduma tõesemana, kuigi selle sisuline väärtus või tõestatus ei ole muutunud.
+(tuntud ka kui: näägutamisel põhinev argument, väitega tõestamine)
 
-Tuntud ka kui: *argumentum ad nauseam*, *tüütamisargument*, *väitega tõestamine*.
+*Ingliskeelsed nimetused: Argument by Repetition, argument from nagging, proof by assertion*
 
-### Loogiline vorm
+**Kirjeldus:**
+Argumendi või eelduse ikka ja jälle kordamine paremate toetavate tõendite asemel.
 
-Väide X on tõene.
-Väide X on tõene.
-Väide X on tõene.
-... (jne kuni vastaspoole tüütamiseni).
+**Loogiline vorm:**
 
-### Näide #1
-"See film 'Veri ja Valu' väärib parima filmi Oscarit. On küll ka teisi häid filme, aga need ei ole sellised nagu see. Võib-olla mõni teine film väärib äramärkimist, aga mitte Oscarit, sest 'Veri ja Valu' lihtsalt peab Oscari saama."
+X on tõene. X on tõene. X on tõene. X on tõene. X on tõene. X on tõene… jne.
 
-**Selgitus:** Selles arutluskäigus ei ole toodud ühtegi sisulist põhjust (nt näitlejatöö, stsenaarium, režii), miks film auhinda väärib. Esitatakse vaid korduvat väidet veidi erinevas sõnastuses.
+**Näide 1:**
 
-### Näide #2
-**Saul:** "Kunagi rääkisid kõik inimesed ühte keelt, kuni Paabeli torni ehitamise ajal Jumal vihastas ja lõi kõik praegused keeled."
-**Kevin:** "Ma õppisin ülikoolis lingvistikat ja tõendid näitavad hoopis teistsugust keelte arengut. Kas sul on peale Piibli loo veel mingeid tõendeid?"
-**Saul:** "Me teame Jumala Sõna põhjal, et Jumal vihastas ja lõi kõik need erinevad keeled."
-**Kevin:** "Seda sa juba ütlesid. Kas sul on muid tõendeid?"
-**Saul:** "Piiblis on kirjas, et alguses oli üks keel ja siis Jumal lõi karistuseks uued keeled."
+> See film „Tapa, veri, sisikond“ väärib parima filmi Oscarit. On ka teisi häid filme, aga mitte sellist nagu see. Teised võivad väärida aukülalise mainimist, aga mitte Oscarit, sest „Tapa, veri, sisikond“ väärib Oscarit.
 
-**Selgitus:** Sama väite kordamine uute tõendite küsimise peale ei muuda algset väidet tõesemaks. See on tüütu ja väldib tegelikku arutelu.
+**Selgitus:** Ei esitata ühtegi põhjust, miks *„Tapa, veri, sisikond“* Oscarit väärib, ega jagata isegi arvamust. Meil on ainult korduv väide, mis on iga kord veidi erinevalt sõnastatud.
 
-### Erand
-Kui vestluspartner üritab teemat vahetada või argumenti eksiteele juhtida, on oma algse argumendi kordamine õigustatud ja vajalik, et arutelu püsiks algsel teemal.
+**Näide 2:**
 
-### Nõuanne
-Kui tunned, et vestluspartner ei ole sinu punktist aru saanud, siis selle asemel, et end täpselt samade sõnadega korrata, proovi oma mõte ümber sõnastada. Esita sama sisu, kuid kasuta teistsugust perspektiivi või uusi näiteid.
+> Saul: Kunagi rääkisid kõik inimesed sama keelt. Siis vihastas Jumal Paabeli torni pärast ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.
+>
+> Kevin: Ma õppisin ülikoolis lingvistikat ja võin sulle praktiliselt garanteerida, et nii see ei juhtunud. Milliseid muid tõendeid sul peale Piibli lühikese loo selle teooria toetuseks on?
+>
+> Saul: Me teame Jumala Sõna tõttu, et Jumal vihastas ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.
+>
+> Kevin: Sa ütlesid seda juba. Milliseid muid tõendeid sul selle teooria toetuseks on?
+>
+> Saul: Piiblis on kirjas, et kõik inimesed rääkisid kunagi sama keelt. Siis vihastas Jumal Paabeli torni pärast ja lõi kõik erinevad keeled, mis meil täna on – või vähemalt mingi nende vormi.
+>
+> Kevin: (kordamisest iiveldama hakanud, oksendab Sauli pükstele)
+
+**Selgitus:** Samade väidete uuesti esitamine, isegi sõnu ümber paigutades või asendades, ei ole sama mis uute väidete esitamine ega muuda väiteid kindlasti mitte tõesemaks.
+
+**Erand:** Kui vastane püüab argumenti kõrvale juhtida, on argumendi kordamine, et rööbastele tagasi saada, tark samm.
+
+**Nipp:** Kordamine võib olla hea strateegia, kui sinu vestluskaaslane ei näi sinu mõtet tunnistavat. Selle asemel et end korrata, sõnasta ümber ja korda. Esita sama mõte, kuid teistmoodi.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Argument by Repetition." https://www.logicallyfallacious.com/logicalfallacies/Argument-by-Repetition
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -8,49 +8,50 @@ keel: "eesti"
 
 # Mänguri eksitus
 
-(tuntud ka kui: Monte Carlo eksitus, juhuste küpsuse õpetus)
+(tuntud ka kui: Monte Carlo eksitus, võimaluste küpsemise doktriin)
 
-inglise (also known as: the Monte Carlo fallacy, the doctrine of the maturity of chances)
+*Ingliskeelsed nimetused: Gambler’s Fallacy, the Monte Carlo fallacy, the doctrine of the maturity of chances*
 
 **Kirjeldus:**
-Põhjendades, et olukorras, mis on puhas juhuslik juhus, võivad tulemust mõjutada varasemad tulemused.
+Arutlus, et puhtalt juhuslikus olukorras võivad tulemust mõjutada varasemad tulemused.
 
 **Loogiline vorm:**
 
-* Olukord X on täiesti juhuslik.*
-* Situatsiooni X tulemuseks oli Y.*
-* Järgmisel korral on tulemuseks vähem tõenäoline.*
+Olukord X on puhtalt juhuslik.
+
+Olukorra X tulemus oli Y.
+
+Järgmine kord on Y tulemusena vähem tõenäoline.
 
 **Näide 1:**
 
-> *Olen viis korda järjest pead pööranud.  Selle tulemusena on tõenäoliselt järgmine klapp sabad.*
+> Mul on viis korda järjest tulnud kull. Seetõttu tuleb järgmisel viskel tõenäoliselt kiri.
 
-**Selgitus:** Iga flipi koefitsient arvutatakse teistest flippidest sõltumatult.  Iga ümberpööramise võimalus on 50/50, olenemata sellest, kui mitu korda varem tulid pead.
+**Selgitus:** Iga viske tõenäosus arvutatakse teistest visetest sõltumatult. Iga viske tõenäosus on 50/50, olenemata sellest, mitu korda on varem kull tulnud.
 
 **Näide 2:**
 
-> *Eric: valisin oma loosinumbriteks 6, 14, 22, 35, 38, 40. Mille sa valisid?*
-> 
-> *Steve: Valisin 1, 2, 3, 4, 5, 6.*
-> 
-> *Eric: Sa idioot!  Need numbrid ei tule kunagi välja!*
+> Eric: Ma valisin oma lotonumbriteks 6, 14, 22, 35, 38, 40. Mis sina valisid?
+>
+> Steve: Mina valisin 1, 2, 3, 4, 5, 6.
+>
+> Eric: Sa idioot! Need numbrid ei tule mitte kunagi!
 
-**Selgitus:** "Terine mõistus" on vastuolus loogika ja tõenäosusega, kui inimesed arvavad, et mis tahes võimalik lotonumber on tõenäolisem kui ükski teine.  Selle põhjuseks on asjaolu, et me näeme mustrites tähendust, kuid tõenäosus seda mitte.  Tänu sellele, mida nimetatakse *klastri illusiooniks*, anname numbritele 1, 2, 3, 4, 5 ja 6 eritähendused, kui need on paigutatud selles järjestuses, juhuslik juhus annab sama tõenäolisena 1 kui esimene arv kui ka 6. Nüüd mõjutab teist genereeritud arvu ainult esimene valik, kuna esimene arv ei ole enam võimalik kui võimalik valik 2, kuid on siiski sama, nii edasi.
+**Selgitus:** „Terve mõistus“ on loogika ja tõenäosusega vastuolus, kui inimesed arvavad, et mõni võimalik lotonumbrite kombinatsioon on tõenäolisem kui mõni teine. Põhjus on selles, et me näeme mustrites tähendust – tõenäosus aga ei näe. Niinimetatud *klasterdumise illusiooni* tõttu anname numbritele 1, 2, 3, 4, 5 ja 6 sellises järjekorras erilise tähenduse, kuid juhus annab esimeseks numbriks 1 sama tõenäoliselt kui 6. Teist väljaloositavat numbrit mõjutab esimene valik ainult selles mõttes, et esimene number ei ole enam võimalik valik, kuid number 2 valitakse ikkagi sama tõenäosusega kui 14 ja nii edasi.
 
 **Näide 3:**
 
-> *Maury: Palun pane kõik mu žetoonid punasele 21.*
-> 
-> *Diiler: Kas olete kindel, et soovite seda teha?  Punane 21 tuli just viimases keerutuses.*
-> 
-> *Maury: Ma ei teadnud seda!  Aitäh!  Pane see hoopis mustale 15 peale.  Ma ei suuda uskuda, et ma peaaegu selle vea tegin!*
+> Maury: Palun pange kõik mu žetoonid punasele 21-le.
+>
+> Diiler: Kas olete kindel, et soovite seda teha? Punane 21 tuli just eelmisel keerutusel.
+>
+> Maury: Ma ei teadnud seda! Aitäh! Pange need hoopis mustale 15-le. Ma ei suuda uskuda, et ma peaaegu selle vea tegin!
 
-**Selgitus:** Diiler (või kuidas iganes ruletiratast keerutavat inimest nimetada) peaks tõesti paremini teadma – see, et punane 21 just ilmus, on täiesti ebaoluline selle tõenäosuse jaoks, et see järgmisel keerutamisel uuesti esile kerkib.  Kui see nii oleks, siis meie jaoks tunduks see "veider", kuid see on lihtsalt tõenäosuse vältimatu tagajärg.
+**Selgitus:** Diiler (või kuidas iganes ruletiratta keerutajat nimetatakse) peaks tõesti paremini teadma – see, et punane 21 just tuli, on täiesti ebaoluline selle tõenäosuse seisukohast, et see tuleb uuesti järgmisel keerutusel. Kui see tuleks, tunduks see meile „veider“, kuid see on lihtsalt tõenäosuse vältimatu tulemus.
 
-**Erand:** Kui arvate, et miski on juhuslik, aga tegelikult pole see nii – nagu laetud stants, siis saab varasemaid tulemusi kasutada tulevaste tulemuste indikaatorina.
+**Erand:** Kui arvad, et miski on juhuslik, kuid tegelikult see seda ei ole – näiteks võltsitud täring –, siis võib varasemaid tulemusi kasutada tulevaste tulemuste näitajana.
 
-**Nipp:** Mängige lõbu pärast, mitte raha pärast ja ärge panustage rohkem, kui teil poleks kahju kaotada.  Pidage meeles, et vähemalt kasiinode puhul on tõenäosus teie vastu.
+**Nipp:** Mängi hasartmänge lõbu, mitte raha pärast, ja ära panusta rohkem, kui sul oleks ükskõik kaotada. Pea meeles, et vähemalt kasiinodes on tõenäosused sinu vastu.
 
 **Viited:**
 - Tversky, A., & Kahneman, D. (1974). Judgment under Uncertainty: Heuristics and Biases. *Science*, *185*(4157), 1124–1131. https://doi.org/10.1126/science.185.4157.1124
-

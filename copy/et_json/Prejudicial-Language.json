@@ -1,0 +1,23 @@
+{
+  "file": "kallutav-keelekasutus.md",
+  "replaces": "eelarvamuslik-keel.md",
+  "title": "Kallutav keelekasutus",
+  "aka": [
+    "eelarvamuslik keel",
+    "variantne kujundamine"
+  ],
+  "description": "Laetud või emotsionaalsete sõnade kasutamine, et omistada väite uskumisele väärtust või moraalset headust.",
+  "logical_form": "Väide A esitatakse laetud või emotsionaalsete sõnadega.\n\nSeega on väide A tõene.",
+  "examples": [
+    {
+      "example": "Kõik head katoliiklased teavad, et ebapuhtad mõtted on kuradi töö ja neile tuleb iga hinna eest vastu panna.",
+      "explanation": "Väljend „kõik head katoliiklased“ on siin kasutatud laetud ehk kallutav keel. Vihje on, et katoliiklased, kes ebapuhastele mõtetele vastu *ei* pane, on „halvad katoliiklased“, mis ei ole õiglane – võib-olla ei ole nad lihtsalt nii tugeva tahtega või ei nõustu nad kiriku seisukohtadega seksi kohta."
+    },
+    {
+      "example": "Õpilased, kes tahavad elus edu saavutada, teevad oma kodutööd igal õhtul.",
+      "explanation": "Väide on, et õpilased, kes *ei* tee oma kodutööd igal õhtul, *ei* taha elus edu saavutada, mis on halb arutlus. Võib-olla on õpilane mõnel õhtul haige, väsinud, ei saa ülesandest aru või oli hõivatud oma isa sekretäriga kontoritarvete kapis märkmeplokkide kõrval musitamisega. Mõte on selles, isa, et sa ei saa eeldada, et kuna ma mõnel õhtul kodutöö vahele jätsin, ei tahtnud ma elus edu saavutada!"
+    }
+  ],
+  "exceptions": "Seda kasutatakse sageli motiveerimiseks, kuid isegi kui kavatsus on auväärne, on see siiski ekslik.",
+  "tips": "*Kallutav keelekasutus* võib olla võimas ja tõhus veenmisvahend. Kasuta seda lisaks hästi põhjendatud argumendile, mitte selle asemel."
+}

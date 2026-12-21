@@ -1,0 +1,21 @@
+{
+  "file": "valiku-eksitus.md",
+  "title": "Valiku eksitus",
+  "aka": [
+    "kaotus-kaotus olukord"
+  ],
+  "description": "Kui inimesele esitatakse vaid kaks valikut, mis on sisuliselt samad, lihtsalt erinevalt sõnastatud. Seda võtet kasutatakse sageli müügis. Eksitava arutluse teeb inimene, kes võtab pakutud valikud omaks ainsate võimalustena, mis toimub tõenäoliselt alateadlikul tasandil, sest praktiliselt igaüks – kui ta selle üle järele mõtleks – mõistaks, et on ka teisi võimalusi.",
+  "logical_form": "",
+  "examples": [
+    {
+      "example": "Max: Kui sa ei ole nõid, pole sul midagi karta. Kui sa ei ole nõid, ei ole sa puust; seega vajud sa põhja ja upud, kui oleme su kinni sidunud ja kaevu visanud. Kui sa jääd pinnale, siis oled sa puust, oled nõid ja me poome su üles.\n\nGlinda: Oota, kuidas mul siis pole midagi muretseda, kui ma ei ole nõid?",
+      "explanation": "Argument on üles ehitatud nii, et iga nõiaks süüdistatud naine sureb, mis on kahtlemata kaotus-kaotus olukord."
+    },
+    {
+      "example": "Kaubanduskeskuse letis töötav mees: Vabandage, te näete välja nagu vajaksite puhkust! Kas teil on paar minutit, et rääkida puhkusesihtkohtadest, või eelistate, et saadan teile lihtsalt infot e-postiga?",
+      "explanation": "Muidugi on muudeks võimalusteks mehe lihtsalt eiramine ja edasi kõndimine; mehele „ei, aitäh“ ütlemine ja edasi kõndimine; või vastamine: „Mul on aega juttu ajada. Minu tasu on 10 dollarit minut. Kas eelistate maksta sularahas või tšekiga?“"
+    }
+  ],
+  "exceptions": "Kui sa rakendad oma kriitilist mõtlemist ja mõistad, et on olemas ka teisi võimalusi, kuid valid siiski ühe pakutud võimalustest, ei ole sa eksitavas arutluses süüdi.",
+  "tips": "Kui sulle esitatakse valikuid, kaalu hoolikalt mainimata jäetud võimaluste olemasolu ja paku need välja."
+}

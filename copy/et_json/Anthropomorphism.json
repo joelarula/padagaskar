@@ -1,0 +1,19 @@
+{
+  "file": "antropomorfism.md",
+  "title": "Antropomorfism",
+  "aka": [],
+  "description": "Inimlike omaduste ja eesmärkide omistamine elututele objektidele, loomadele, taimedele või muudele loodusnähtustele või jumalatele. Loogikaveaks muutub see siis, kui seda kasutatakse argumendi kontekstis.",
+  "logical_form": "Mitteinimlikku asja kirjeldatakse inimlike omadustega.\n\nEsitatakse väide X, mis eeldab, et sellel asjal on inimlikud omadused.\n\nSeega on väide X tõene.",
+  "examples": [
+    {
+      "example": "Kuidas sa julged neid porgandeid mõrvata!",
+      "explanation": "Mõrv kehtib inimeste, mitte porgandite kohta. Definitsiooni järgi ei saa porgandeid mõrvata. Selles näites eeldatakse, et porganditel on need inimlikud omadused, mis muudavad mõrva „mõrvaks“, mitte lihtsalt „tapmiseks“ või „söömiseks“."
+    },
+    {
+      "example": "Akoni: Polüneesia tulejumalanna Pele ohverdas oma tütre vulkaanis, et tuua saartele rahu. Sellest ma tean, et ta armastab meid.\n\nUbon: Kas jumalad ja jumalannad pole mitte surematud?\n\nAkoni: Ee, jah.\n\nUbon: Mis siis Pele tütrest pärast vulkaani viskamist sai?\n\nAkoni: Ta sai taevas Pelega taas kokku.\n\nUbon: Miks see siis ohverdus oli?",
+      "explanation": "Jumalannale Pelele ja tema tütrele omistatakse inimlik omadus – elu haprus –, et „ohverduse“ mõistel oleks tähendus."
+    }
+  ],
+  "exceptions": "",
+  "tips": "Kui tahad inimesi naerma ajada, anna esemetele ja väikestele loomadele inimlikke omadusi. Antropomorfism on püstijalakoomikute jaoks komöödia kullasoon."
+}

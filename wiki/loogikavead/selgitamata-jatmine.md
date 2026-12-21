@@ -11,43 +11,48 @@ keel: "eesti"
 
 *obscurum per obscurius*
 
+(tuntud ka kui: hägusa selgitamine veel hägusamaga)
+
+*Ingliskeelne nimetus: Failure to Elucidate*
+
 **Kirjeldus:**
-Kui definitsioonist on raskem aru saada kui määratletavast sõnast või mõistest.
+Kui definitsioon on raskemini mõistetav kui defineeritav sõna või mõiste.
 
 **Loogiline vorm:**
 
-* Isik 1 esitab nõude.
-* Isik 2 palub selgitust väite või kasutatava termini kohta.
-* Isik 1 kordab väidet või terminit segasemalt.
+Isik 1 esitab väite.
+
+Isik 2 palub väidet või kasutatud mõistet selgitada.
+
+Isik 1 sõnastab väite või mõiste ümber veelgi segasemalt.
 
 **Näide 1:**
 
 > Tracy: Ta ei meeldi mulle tema aura pärast.
-> 
+>
 > TJ: Mida sa sellega mõtled?
-> 
-> Tracy: Ma pean silmas seda, et ta projitseerib peent valguskiirgust, mis on negatiivne.
+>
+> Tracy: Ma mõtlen, et ta kiirgab peent helendavat kiirgusvälja, mis on negatiivne.
 
-**Selgitus:** See on nii tavaline eksitus, kuid seda tuvastatakse harva.  Tavaliselt piinlikkuse kartuses aktsepteerime segaseid määratlusi õigustatud selgitustena, st teeskleme, et mõiste, mis defineeriti, on meile nüüd selge.  Mis valdkond täpsemalt on?  Kuidas seda tuvastatakse? Kas on negatiivseid ja positiivseid? Kuidas me teame?
+**Selgitus:** See on nii levinud eksitus, kuid seda tuntakse eksitusena harva ära. Tavaliselt nõustume piinlikkuse kartuses segaste definitsioonidega kui õigustatud selgitustega ehk teeskleme, et defineeritud mõiste on meile nüüd selge. Mis see väli täpselt on? Kuidas seda tuvastatakse? Kas on negatiivseid ja positiivseid välju? Kust me seda teame?
 
 **Näide 2:**
 
-> Linda: Me elame vaimuga täidetud maailmas; Olen selles kindel.
-> 
-> Rob: Mis on "vaim"?
-> 
-> Linda: Mittekehaline aine.
+> Linda: Me elame vaimudega täidetud maailmas; selles olen ma kindel.
+>
+> Rob: Mis on „vaim“?
+>
+> Linda: Kehatu substants.
 
-**Selgitus:** Paljudel juhtudel petame end sellega, et kuna teame selle termini jaoks teisi sõnu, mõistame paremini, mida termin *tegelikult esindab*.  Ülaltoodud näide illustreerib seda.  Me võime "vaimu" ümber defineerida nii palju kordi kui tahame, kuid meie arusaam sellest, mis vaim tegelikult on, jääb ikkagi puudu.
+**Selgitus:** Sageli petame end mõttega, et kuna teame mõiste jaoks teisi sõnu, mõistame paremini, mida see mõiste *tegelikult tähistab*. Ülaltoodud näide illustreerib seda. Võime „vaimu“ ümber defineerida nii mitu korda, kui tahame, kuid meie arusaam sellest, mis vaim tegelikult on, jääb ikkagi puudulikuks.
 
-Eeldades, et me ei saanud tegelikult aru, mida "vaimu" all mõeldakse, võib definitsioon "mittekehaline aine" valgustada, kuid ei pruugi seda termini all mõelda.  Antud juhul oleks ehk nüüd selgem, et Linda ei pea silmas alkohoolseid jooke, vaid kontseptuaalselt, mis on mittefüüsiline aine?  Kui "ainet" määratletakse kui füüsilist ainet või materjali, kas "mittefüüsikalisel" ainel on üldse mõtet?
+Kui eeldada, et me ei saanud päriselt aru, mida „vaimu“ all mõeldi, võib definitsioon „kehatu substants“ mõiste tähendust selgitada või mitte. Antud juhul võib nüüd olla selgem, et Linda ei pea silmas alkohoolseid jooke (ingl *spirit* tähendab ka kanget alkoholi), kuid mis on mõisteliselt mittefüüsiline substants? Kui „substantsi“ defineeritakse füüsilise aine või materjalina, kas „mittefüüsiline“ substants on üldse mõttekas?
 
-Põhjendame ekslikult, et mõistame nüüd, mida see termin tähistab, kuigi tegelikult me ​​seda ei tee.
+Arutleme ekslikult, et mõistame nüüd, mida mõiste tähistab, kuigi tegelikult me ei mõista.
 
-**Erand:** Mõnel võib tegelikult lihtsalt puududa vajalik sõnavara – see pole teie süü, kuid peaksite tegema kõik endast oleneva, et püüda selgitada, kasutades sõnu, mis on teie publikule arusaadavad.
+**Erand:** Mõnel võib lihtsalt puududa vajalik sõnavara – see ei ole sinu süü, kuid sa peaksid andma endast parima, et selgitada sõnadega, mis on su kuulajatele arusaadavad.
 
-**Nipp:** Selgitamata jätmine põhjustab sageli lõputuid ja mõttetuid vaidlusi. Võtame näiteks levinud seisukoha, et relvad pole USA-s probleem. Me näeme seda seisukohta sageli kasutu meemina, näiteks "Pelvad ei tapa inimesi, inimesed tapavad inimesi". See vajab "seepärast", millele järgneb järeldus. Näiteks: "Pelvad ei tapa inimesi, inimesed tapavad inimesi. Seetõttu peaksime keskenduma rohkem sellele, mis paneb inimesi relvi vägivaldselt kasutama, ja vähem lihtsalt relvade kasutamise keelamisele." See erineb suuresti sõnadest "Pelvad ei tapa inimesi, inimesed tapavad inimesi. Seetõttu peaks kõigil olema lubatud kanda igasugust relvi ilma piiranguteta." Ärge raisake oma aega, et kujutleda vaidlust või mõtet, mida teine ​​​​inimene üritab esitada – küsige selgitust.
+**Nipp:** Selgitamata jätmine viib sageli lõputute ja mõttetute vaidlusteni. Võtame näiteks levinud seisukoha, et relvad ei ole USA-s probleem. Sageli esitatakse seda seisukohta kasutu meemina, näiteks „Relvad ei tapa inimesi, inimesed tapavad inimesi.“ Sellele on vaja lisada „seega“ ja järeldus. Näiteks: „Relvad ei tapa inimesi, inimesed tapavad inimesi. Seega peaksime keskenduma rohkem sellele, mis paneb inimesi relvi vägivaldselt kasutama, ja vähem lihtsalt relvade kasutamise keelamisele.“ See on hoopis midagi muud kui „Relvad ei tapa inimesi, inimesed tapavad inimesi. Seega peaks igaüks saama kanda igasugust relva ilma mingite piiranguteta.“ Ära raiska aega, kujutledes, millist argumenti või mõtet teine inimene esitada püüab – palu täpsustust.
 
 **Viited:**
 - Cederblom, J., & Paulsen, D. (2011). *Critical Reasoning* (7 edition). Boston, MA: Wadsworth Publishing.
-

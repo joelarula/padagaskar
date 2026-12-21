@@ -1,0 +1,19 @@
+{
+  "file": "looduslikkusele-viitamise-eksitus.md",
+  "title": "Looduslikkusele viitamise eksitus",
+  "aka": [],
+  "description": "Eksitusena kasutatuna uskumus või vihje, et „looduslik“ on „ebaloomulikust“ parem selle looduslikkuse põhjal. Paljud inimesed võtavad selle omaks vaikimisi uskumusena. See on uskumus, et see, mis on looduslik, peab olema hea (või mis tahes muu positiivne hinnang) ja see, mis on ebaloomulik, peab olema halb (või mis tahes muu negatiivne hinnang).\n\n*Looduslikkusele viitamise eksitust* aetakse sageli segi *[naturalistliku eksitusega](https://www.logicallyfallacious.com/logicalfallacies/Naturalistic-Fallacy)* ja *[moralistliku eksitusega](https://www.logicallyfallacious.com/logicalfallacies/Moralistic-Fallacy)*, sest need on üsna sarnased. *Looduslikkusele viitamine* viitab aga konkreetselt „looduslikule“ või „ebaloomulikule“ ja võib anda ka mittemoraalse hinnangu, näiteks „ilus“ või „hävitav“.",
+  "logical_form": "X on looduslik.\n\nY ei ole looduslik.\n\nSeega on X parem kui Y.\n\nSee, mis on looduslik, on hea, õige, ilus jne.\n\nX on looduslik.\n\nSeega on X hea, õige, ilus jne.\n\nSee, mis on ebaloomulik, on halb, väär, hävitav jne.\n\nX on ebaloomulik.\n\nSeega on X halb, väär, hävitav jne.",
+  "examples": [
+    {
+      "example": "Ma käin poes Looduslik Õnnelik Päikesepaiste Pood (LÕPP), mis on palju parem kui sinu toidupood, sest LÕPP-is on kõik looduslik, sealhulgas 38-aastase poejuhataja pikad hallid juuksed ja longus rinnad.",
+      "explanation": "Ma oskan looduslikku toitu ja tooteid hinnata sama palju kui iga teine müslisööja, kuid mis tahes „paremuse“ väite esitamiseks tuleb kehtestada kriteeriumid, mille järgi otsustada. Võib-olla on minu jaoks „parem“ mitte maksta samade üldiste toiduainete eest peaaegu kaks korda rohkem. Võib-olla eelistan oma õunal veidi putukamürki õuna sees olevatele putukatele ja võib-olla meeldivad mulle võltsbrünetid, kelle rinnad on „ebaloomuliku“ rinnahoidja toe tõttu priskad.\n\n*Looduslik ei ole alati „parem“.*"
+    },
+    {
+      "example": "Kokaiin on täiesti looduslik; seega on see sulle kasulik.",
+      "explanation": "Lisaks kokaiinile on maailmas väga palju asju, mis on „täiesti looduslikud“ ja sulle väga kahjulikud, sealhulgas maavärinad, mussoonvihmad ja viirused, kui nimetada vaid mõnda. Samas võivad „ebaloomulikud“ asjad, nagu aspiriin, südamestimulaatorid ja kirurgia, olla väga head asjad."
+    }
+  ],
+  "exceptions": "On palju looduslikke asju, mis on ebaloomulikest paremad, kuid neid tuleb hinnata muude kriteeriumide kui „looduslikkuse“ põhjal.\n\n**Lõbus fakt:** Emake Loodus on selline ema, kes ei kõhkleks sind prügikasti viskamast ja sinna surema jätmast.\n\n**Variatsioon:** *Naturalistlikku eksitust* võib vaadelda kui *looduslikkusele viitamise* alamhulka või selle spetsiifilisemat versiooni, mis esitab moraalse väärtusväite, mitte üldisemat headuse väidet. Näiteks väide, et kokaiin on sulle kasulik, sest see on looduslik, on *looduslikkusele viitamise* näide. Sellel pole moraaliga midagi pistmist, vaid tervisega. Väide, et polüamoorne käitumine (mitme seksuaalpartneri omamine) on moraalselt hea, sest see näib olevat kooskõlas meie loomulike kalduvustega, on *naturalistliku eksituse* näide. Kui keegi ütleks, et esimene näide on *naturalistliku eksituse* näide, eksiks ta. Kui keegi väidaks, et teine on *looduslikkusele viitamise* näide, ei eksiks ta (kui ta samastab moraalseid tegusid headusega), kuid ta võiks olla täpsem. Nii nagu mõned koerad on dogid, kuid kõik koerad ei ole dogid, võivad mõned looduslikkusele viitamised olla naturalistlikud eksitused, kuid kõik looduslikkusele viitamised ei ole naturalistlikud eksitused.",
+  "tips": ""
+}

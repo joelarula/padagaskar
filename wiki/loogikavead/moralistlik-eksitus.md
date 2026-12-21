@@ -10,32 +10,49 @@ keel: "eesti"
 
 (tuntud ka kui: moraalne eksitus)
 
-inglise (also known as: moral fallacy)
+*Ingliskeelsed nimetused: Moralistic Fallacy, moral fallacy*
 
 **Kirjeldus:**
-Kui järeldus väljendab seda, mis on, põhineb ainult sellel, mis tema arvates peaks olema, või see, mis ei ole, sellel, mis tema arvates ei peaks olema.
+Kui järeldus väljendab seda, mis on, ainult selle põhjal, mis inimese arvates peaks olema, või seda, mis ei ole, selle põhjal, mis inimese arvates ei peaks olema.
 
-See on *[naturalistliku eksituse](https://www.logicallyfallacious.com/logicalfallacies/Naturalistic-Fallacy)* vastand.
+See on *[naturalistliku eksituse](naturalistlik-eksitus.md)* vastand.
 
-Edward C. Moore defineeris oma 1957. aasta artiklis *moralistlikku eksitust* kui väidet, et moraaliotsused erinevad faktilistest hinnangutest. Aastate jooksul on seda mõistet lihtsustatud, et tuletada sõna "on" sõnast "peaks".
+Edward C. Moore defineeris oma 1957. aasta artiklis *moralistliku eksituse* kui väite, et moraalsed otsustused on faktiliste otsustustega võrreldes teist järku. Aastate jooksul on see mõiste lihtsustunud „peab“-st „on“ tuletamiseks.
+
+**Loogiline vorm:**
+
+X peaks olema.
+
+Seega X on.
+
+X ei peaks olema.
+
+Seega X ei ole.
+
+**Näide 1:**
+
+> Abielurikkumine, nagu ka naistemehelikkus, on väär.
+>
+> Seega ei ole meil bioloogilist kalduvust mitme seksuaalpartneri poole.
+
+**Selgitus:** Kuigi moraalselt võttes võivad abielurikkumine ja naistemehelikkus olla väärad, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Teisisõnu: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse. Pane tähele ka seda, et moraalseid otsustusi väljendatakse sagedamini faktidena (nt „naistemehelikkus on väär“) kui „peab“-väidetena (nt „naistemehelikkus peaks olema väär“). See paneb inimesi naturalistlikku ja moralistlikku eksitust segi ajama.
 
 **Näide 2:**
 
-> Teiste vastu kuri olla on vale.
-> 
-> Seetõttu ei saa see kuidagi olla osa meie olemusest.
+> Teiste vastu õel olemine on väär.
+>
+> Seega ei saa see kuidagi olla osa meie loomusest.
 
-**Selgitus:** Kuigi moraalselt võib teiste vastu kuri olla vale, ei mõjuta see soovi või vajaduse bioloogilist aspekti. Jällegi, see, mida me ei peaks tegema (vastavalt moraalinormidele), ei pruugi olla sama, mis meid bioloogiliselt mõjutatakse.
+**Selgitus:** Kuigi moraalselt võttes võib teiste vastu õel olemine olla väär, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Jällegi: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse.
 
-**Erand:** Kindlasti võib väita, et peaks olema sama mis on, kuid seda lihtsalt ei saa eeldada.
+**Erand:** Kindlasti võib esitada argumendi, et „peab“ on sama mis „on“, kuid seda lihtsalt ei saa eeldada.
 
-**Lõbus fakt:** *naturalistlikku* ja *moralistlikku* ekslikkust aetakse sageli segi *[looduse poole pöördumisega](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Nature)*. Üks põhjus võib olla selles, et see, mis on "loomulik", on teine ​​viis öelda, mis on, on. Kuid *naturalistlike* ja *moralistlike* eksimuste puhul ei pea järeldus põhinema sellel, mis on „loomulik”; see lihtsalt peab põhinema sellel, mis on. Näiteks
+**Lõbus fakt:** *Naturalistlikku* ja *moralistlikku* eksitust aetakse sageli segi *[looduslikkusele viitamise](looduslikkusele-viitamise-eksitus.md)* eksitusega. Üks põhjus võib olla see, et „looduslik“ on teine viis öelda, et see, mis on, on. Kuid *naturalistliku* ja *moralistliku* eksituse puhul ei pea järeldus põhinema sellel, mis on „looduslik“; see peab lihtsalt põhinema sellel, mis on. Näiteks:
 
-Mehed ja naised peaksid olema võrdsed. Seetõttu on naised täpselt sama tugevad kui mehed ja mehed on sama empaatilised kui naised.
+Mehed ja naised peaksid olema võrdsed. Seega on naised sama tugevad kui mehed ja mehed sama empaatilised kui naised.
 
-See on veel üks näide *moralistlikust eksimusest*, kuid mitte *[looduse poole pöördumisest](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Nature)*.
+See on veel üks *moralistliku eksituse* näide, kuid mitte *[looduslikkusele viitamine](looduslikkusele-viitamise-eksitus.md)*.
 
 **Viited:**
 - Moore, E. C. (1957). The Moralistic Fallacy. *The Journal of Philosophy*, 54(2), 29–42. https://doi.org/10.2307/2022356
 - Pinker, S. (2003). *The Blank Slate: The Modern Denial of Human Nature*. Penguin.
-

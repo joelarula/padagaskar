@@ -1,0 +1,28 @@
+{
+  "file": "emotsionaalse-keelega-argumenteerimine.md",
+  "replaces": "emotsionaalse-keele-argument.md",
+  "title": "Emotsionaalse keelega argumenteerimine",
+  "aka": [
+    "laetud sõnad",
+    "laetud keel",
+    "eufemismid"
+  ],
+  "description": "Faktide ja tõendite asendamine sõnadega, mis tekitavad emotsioone, eesmärgiga manipuleerida teisi argumendi tõesust omaks võtma.",
+  "logical_form": "Isik A väidab, et X on tõene.\n\nIsik A kasutab oma väites väga jõulist ja emotsionaalset keelt.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Jumalat *hüljates* hülgad sa headuse, lahkuse ja armastuse enda.",
+      "explanation": "Selle asemel, et me lihtsalt „ei usu“ Jumalasse, me „hülgame“ Jumala – see on palju tugevam sõna, eriti kui Jumalat seostatakse „headusega“."
+    },
+    {
+      "example": "Piibel on täis lugusid Jumala *võlutrikkidest*.",
+      "explanation": "Üldtunnustatud sõna „imed“ asemel kasutatakse sõna „võlutrikid“, mis seostub fantaasia ja väljamõeldisega, et Piibli lood näiksid rumalad."
+    },
+    {
+      "example": "Ma ei näe midagi halba professionaalse saatjateenuse kasutamises.",
+      "explanation": "See on lihtsalt viisakas viis öelda „prostituudi ostmine“. Ükskõik, kuidas seda nimetada, on see – kui sa just ei ela teatud Nevada osades (või mujal maailmas) – ikkagi seadusevastane (kuigi mitte tingimata moraalselt väär)."
+    }
+  ],
+  "exceptions": "Keel on võimas ja seda tulebki kasutada emotsioonide kaasamiseks, kuid mitte kunagi kehtiva arutluse ja tõendite arvelt.",
+  "tips": "*Eufemismid* näitavad õigesti kasutatuna head sotsiaalset intelligentsust. Ütle ärikohtumisel „Vabandage, pean korraks tualetti minema“, mitte „Vabandage, pean korraks soolt tühjendama“."
+}

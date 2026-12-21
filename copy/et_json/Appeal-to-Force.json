@@ -1,0 +1,22 @@
+{
+  "file": "jouga-ahvardamise-eksitus.md",
+  "title": "Jõuga ähvardamise eksitus",
+  "aka": [
+    "argument nuiale",
+    "kepile viitamine"
+  ],
+  "description": "Kui järelduse õigustamise katses kasutatakse põhjuse asemel jõudu, sundi või isegi jõuga ähvardamist.",
+  "logical_form": "Kui sa ei aktsepteeri X-i tõesena, teen ma sulle haiget.",
+  "examples": [
+    {
+      "example": "Melvin: Ülemus, miks ma pean nädalavahetustel töötama, kui keegi teine ettevõttes seda ei tee?\n\nÜlemus: Kas ma tunnen siin allumatust? Tead, tänu Craigslistile leian ma väga kiiresti uue töötaja.",
+      "explanation": "Melvin esitas õigustatud küsimuse, millele ta ei saanud õigustatud vastust, vaid tema küsimus juhiti kõrvale jõuga ähvardamisega (töölt väljasurumisega)."
+    },
+    {
+      "example": "Jordan: Isa, miks ma pean oma suve Jeesuse-laagris veetma?\n\nIsa: Sest kui sa ei lähe, veedad terve suve oma toas, kus sul pole muud kui Piibel!",
+      "explanation": "Põhjuse asemel andis isa Jordanile kirjelduse karistusest, mis järgneks."
+    }
+  ],
+  "exceptions": "Kui jõudu, sundi või jõuga ähvardamist ei kasutata põhjusena, vaid faktina või tagajärjena, ei oleks see ekslik, eriti kui „ähvardusega“ – otsese või vihjatuga – antakse ka õigustatud põhjus.\n\nMelvin: Ülemus, miks ma pean seda totaka välimusega kiivrit kandma?\n\nÜlemus: See on osariigi seadus ja seega ettevõtte reegel. Pole kiivrit, pole tööd.",
+  "tips": "Kui sa ei ole võlaori (ori) või ei ela veel oma vanematega (ori), ära luba teistel end sundida midagi tõesena aktsepteerima."
+}

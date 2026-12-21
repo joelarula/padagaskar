@@ -1,0 +1,21 @@
+{
+  "file": "moralistlik-eksitus.md",
+  "title": "Moralistlik eksitus",
+  "aka": [
+    "moraalne eksitus"
+  ],
+  "description": "Kui järeldus väljendab seda, mis on, ainult selle põhjal, mis inimese arvates peaks olema, või seda, mis ei ole, selle põhjal, mis inimese arvates ei peaks olema.\n\nSee on *[naturalistliku eksituse](https://www.logicallyfallacious.com/logicalfallacies/Naturalistic-Fallacy)* vastand.\n\nEdward C. Moore defineeris oma 1957. aasta artiklis *moralistliku eksituse* kui väite, et moraalsed otsustused on faktiliste otsustustega võrreldes teist järku. Aastate jooksul on see mõiste lihtsustunud „peab“-st „on“ tuletamiseks.",
+  "logical_form": "X peaks olema.\n\nSeega X on.\n\nX ei peaks olema.\n\nSeega X ei ole.",
+  "examples": [
+    {
+      "example": "Abielurikkumine, nagu ka naistemehelikkus, on väär.\n\nSeega ei ole meil bioloogilist kalduvust mitme seksuaalpartneri poole.",
+      "explanation": "Kuigi moraalselt võttes võivad abielurikkumine ja naistemehelikkus olla väärad, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Teisisõnu: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse. Pane tähele ka seda, et moraalseid otsustusi väljendatakse sagedamini faktidena (nt „naistemehelikkus on väär“) kui „peab“-väidetena (nt „naistemehelikkus peaks olema väär“). See paneb inimesi naturalistlikku ja moralistlikku eksitust segi ajama."
+    },
+    {
+      "example": "Teiste vastu õel olemine on väär.\n\nSeega ei saa see kuidagi olla osa meie loomusest.",
+      "explanation": "Kuigi moraalselt võttes võib teiste vastu õel olemine olla väär, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Jällegi: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse."
+    }
+  ],
+  "exceptions": "Kindlasti võib esitada argumendi, et „peab“ on sama mis „on“, kuid seda lihtsalt ei saa eeldada.\n\n**Lõbus fakt:** *Naturalistlikku* ja *moralistlikku* eksitust aetakse sageli segi *[looduslikkusele viitamise](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Nature)* eksitusega. Üks põhjus võib olla see, et „looduslik“ on teine viis öelda, et see, mis on, on. Kuid *naturalistliku* ja *moralistliku* eksituse puhul ei pea järeldus põhinema sellel, mis on „looduslik“; see peab lihtsalt põhinema sellel, mis on. Näiteks:\n\nMehed ja naised peaksid olema võrdsed. Seega on naised sama tugevad kui mehed ja mehed sama empaatilised kui naised.\n\nSee on veel üks *moralistliku eksituse* näide, kuid mitte *[looduslikkusele viitamine](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Nature)*.",
+  "tips": ""
+}

@@ -98,6 +98,49 @@ function parseIndexPage(html) {
 }
 
 /**
+ * Splits page content on its bold section headings, tolerating the markup
+ * variants used on the site: "Logical Forms:", trailing spaces/&nbsp;/<br> inside
+ * the <strong>, examples without an explanation, several examples sharing one.
+ * Returns null when no Description/Example heading is found.
+ */
+const SECTION_RE = /<(strong|b)\b[^>]*>(?:\s|&nbsp;|<br\s*\/?>)*(Description|Logical\s+Forms?|Example(?:\s*#\s*\d+|\s*\([^)<]{1,40}\))?|Explanation|Exceptions?|Tips?|References?)(?:\s|&nbsp;)*:?(?:\s|&nbsp;|<br\s*\/?>)*<\/\1>/gi;
+const SECTION_END = /<img\b|<i>\s*Questions about|class="site-footer"/i;
+
+function parseSections(contentHtml) {
+  const marks = [];
+  let m;
+  SECTION_RE.lastIndex = 0;
+  while ((m = SECTION_RE.exec(contentHtml)) !== null) {
+    marks.push({ label: m[2].toLowerCase().replace(/\s+/g, ' '), start: m.index, end: m.index + m[0].length });
+  }
+  if (!marks.some(x => x.label === 'description' || x.label.startsWith('example'))) return null;
+
+  const out = { description: '', logical_form: '', examples: [], exceptions: '', tips: '', references: [] };
+  const append = (prev, text) => (prev ? prev + '\n\n' + text : text);
+  for (let i = 0; i < marks.length; i++) {
+    let raw = contentHtml.slice(marks[i].end, i + 1 < marks.length ? marks[i + 1].start : contentHtml.length);
+    const stop = SECTION_END.exec(raw);
+    if (stop) raw = raw.slice(0, stop.index);
+    const text = cleanText(raw);
+    const label = marks[i].label;
+    if (label === 'description') out.description = append(out.description, text);
+    else if (label.startsWith('logical')) out.logical_form = append(out.logical_form, text);
+    else if (label.startsWith('example')) {
+      const num = /#\s*(\d+)/.exec(label);
+      out.examples.push({ number: num ? +num[1] : out.examples.length + 1, example: text, explanation: '' });
+    } else if (label === 'explanation') {
+      const last = out.examples[out.examples.length - 1];
+      if (last) last.explanation = append(last.explanation, text);
+    } else if (label.startsWith('exception')) out.exceptions = append(out.exceptions, text);
+    else if (label.startsWith('tip')) out.tips = append(out.tips, text);
+    else if (label.startsWith('reference')) {
+      out.references.push(...text.split('\n').map(r => r.replace(/^[\*\-•\s]+|[\*\-•\s]+$/g, '').trim()).filter(r => r.length > 2));
+    }
+  }
+  return out;
+}
+
+/**
  * Extracts structured data from a single fallacy page
  */
 function parseFallacyPage(html, url) {
@@ -151,7 +194,13 @@ function parseFallacyPage(html, url) {
     data.image_url = src.startsWith('http') ? src : `https://www.logicallyfallacious.com${src}`;
   }
 
-  // Helper to extract text between a header and the next header/marker
+  const sections = parseSections(contentHtml);
+  if (sections) {
+    Object.assign(data, sections);
+    return data;
+  }
+
+  // Fallback (legacy): helper to extract text between a header and the next header/marker
   function extractBetween(startRegex, endRegex) {
     const startMatch = startRegex.exec(contentHtml);
     if (!startMatch) return '';

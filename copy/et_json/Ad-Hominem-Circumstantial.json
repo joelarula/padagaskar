@@ -1,0 +1,29 @@
+{
+  "file": "ad-hominem-olukorrast-tingitud.md",
+  "title": "Ad hominem olukorrast tingitud",
+  "aka": [
+    "kallutatusele viitamine",
+    "motiivile viitamine",
+    "isiklikule huvile viitamine",
+    "motiividel põhinev argument",
+    "huvide konflikt",
+    "vigased motiivid",
+    "naiivne küünilisus",
+    "motiivide kahtluse alla seadmine",
+    "omakasu"
+  ],
+  "description": "Vihjamine, et argumendi esitaja on kallutatud või eelsoodumusega võtma teatud seisukohta ja seetõttu on argument *tingimata* kehtetu.",
+  "logical_form": "Isik 1 väidab Y-it.\n\nIsikul 1 on omakasu selles, et Y oleks tõene.\n\nSeega on Y väär.",
+  "examples": [
+    {
+      "example": "Müüja: See auto on keskmisest ökonoomsem ja Consumer Reportsi andmetel üks töökindlamaid autosid.\n\nWill: Ma kahtlen selles – sa tahad ju ilmselgelt lihtsalt mulle seda autot müüa.",
+      "explanation": "Tõsiasi, et müüjal on omakasu Willile auto müümisest, ei tähenda, et ta valetab. Võib-olla valetab, kuid seda ei saa järeldada üksnes tema huvide põhjal. On mõistlik eeldada, et müüjad müüvad oma tooteid ja teenuseid sellepärast, et nad usuvad neisse."
+    },
+    {
+      "example": "Muidugi ütleb sinu vaimulik, et ta usub Jumalasse. Muidu oleks ta töötu.",
+      "explanation": "Tõsiasi, et ateistlikud vaimulikud on umbes sama nõutud kui prostituudid, kes „tahavad lihtsalt sõbrad olla“, ei tähenda, et vaimulikud usuvad Jumalasse ainult sellepärast, et neil on tööd vaja."
+    }
+  ],
+  "exceptions": "Mida asjakohasemaks muutub kallutatus või huvide konflikt argumendi jaoks – millele viitab tavaliselt muude tõendite puudumine –, seda vähem nähakse argumenti eksitusena ja seda enam õigustatud motiivina. Näiteks Meat Loafi vahendusel…\n\nTüdruk: Kas sa armastad mind igavesti?\n\nPoiss: Las ma magan selle üle!!!\n\nTüdruk: Kas sa armastad mind igavesti!!!\n\nPoiss: Ma ei suutnud seda enam taluda\n\nIssand, ma olin hull\n\nJa kui see tunne mind tabas\n\nnagu hiidlaine,\n\nhakkasin ma vanduma oma jumala ja oma ema haua juures,\n\net armastan sind aegade lõpuni.\n\nMa vandusin, et armastan sind aegade lõpuni!",
+  "tips": "Kui tead, et sul on oma seisukohast midagi võita (eeldades muidugi, et sa ei ole seda seisukohta hoides selles eksituses süüdi), ole selles avameelne ja too see ise välja enne, kui keegi teine seda teeb.\n\nSelle eesmärgi toetamine on õige asi. Jah, pesapallitreenerina saan ma uuest väljakust kasu, kuid minu kasu on tühine võrreldes kasuga, mida saavad selle linna lapsed. Lõppude lõpuks on just nemad siin need, kes tegelikult loevad."
+}

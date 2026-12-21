@@ -1,0 +1,19 @@
+{
+  "file": "ringdefinitsioon.md",
+  "title": "Ringdefinitsioon",
+  "aka": [],
+  "description": "Ringdefinitsioon on mõiste defineerimine, kasutades definitsioonis seda sama mõistet. Iroonilisel kombel on see definitsioon osaliselt süüdi, sest kasutasin definitsioonis sõna „definitsioon“. Olgu, ma kasutan sõna „definitsioon“ liiga palju. Neetud! Tegin seda jälle.",
+  "logical_form": "Mõiste 1 defineeritakse, kasutades selle definitsioonis mõistet 1.",
+  "examples": [
+    {
+      "example": "Ringdefinitsioon: definitsioon, mis on ringikujuline.",
+      "explanation": "Definitsioonist pole üldse abi, sest kasutasime nende defineerimiseks samu sõnu, mis on mõistes."
+    },
+    {
+      "example": "Flippityflu: targem kui Floppityflip.\n\nFloppityflip: lollim kui Flippityflu.",
+      "explanation": "Siin on meil kaks definitsiooni, mille tulemuseks on veidi suurem ring, kuid siiski ring."
+    }
+  ],
+  "exceptions": "Paljud definitsioonid on ringikujulised, kuid defineerimise käigus võib olla piisavalt muud teavet, mis aitab meil mõistest aru saada.\n\nEetika: moraalipõhimõtted, mis juhivad inimese käitumist või mingi tegevuse läbiviimist.\n\nMoraalipõhimõtted: õige ja vale põhimõtted, mida üksikisik või sotsiaalne rühm aktsepteerib.\n\nÕige ja vale põhimõtted: moraalipõhimõtted ehk eetilise käitumise alus.",
+  "tips": "Ära nimeta seda liiga kiiresti „eksituseks“. Nagu definitsioonis näidatud, võib mõningaid mõiste sõnu uuesti kasutada, kui neist saadakse üldiselt aru.\n\n*Sajupilv (nimbus): pilv, millest sajab sademeid.*"
+}

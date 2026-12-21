@@ -1,0 +1,30 @@
+{
+  "file": "kusimuse-eeldamine.md",
+  "title": "Küsimuse eeldamine",
+  "aka": [
+    "algpunkti eeldamine",
+    "vastuse eeldamine",
+    "kana ja muna argument",
+    "circulus in probando"
+  ],
+  "description": "Mis tahes argumendivorm, kus järeldust eeldatakse ühes eeldustest. Paljud inimesed kasutavad väljendit *begging the question* (küsimuse eeldamine) valesti, kui nad mõtlevad sellega „ajendab küsimust esitama“. See EI OLE õige kasutus. *Küsimuse eeldamine* on *[ringarutluse](https://www.logicallyfallacious.com/logicalfallacies/Circular-Reasoning)* vorm.",
+  "logical_form": "Väide X eeldab, et X on tõene.\n\nSeega on väide X tõene.",
+  "examples": [
+    {
+      "example": "Paranormaalsed nähtused on tõelised, sest ma olen kogenud midagi, mida saab kirjeldada ainult paranormaalse nähtusena.",
+      "explanation": "Väidet „paranormaalsed nähtused on tõelised“ toetab eeldus „ma olen kogenud midagi, mida saab kirjeldada ainult paranormaalse nähtusena“. Eeldus eeldab, et väide „paranormaalsed nähtused on tõelised“ on juba tõene."
+    },
+    {
+      "example": "Põhjus, miks kõik tahavad uut „Peksa mind lolliks Elmo“ nukku, on see, et see on hooaja kuumim mänguasi!",
+      "explanation": "See, et kõik tahavad mänguasja, on sama, mis see, et see on „kuum“, nii et esitatud põhjus ei ole üldse põhjus – see on lihtsalt väite ümbersõnastamine ja püüe esitada seda väite toetusena."
+    }
+  ],
+  "local_examples": [
+    {
+      "example": "Ma tean, et Jumal on olemas, sest Piibel ütleb nii, ja Piibel on tõsi, sest see on Jumala sõna.",
+      "explanation": "See on klassikaline ringtõestus. Piibli usaldusväärsus tugineb Jumalale ja Jumala olemasolu tõestatakse Piibliga. Kogu süsteem toetub iseendale ilma välise kinnituseta."
+    }
+  ],
+  "exceptions": "Mõned universaalselt aktsepteeritud eeldused võiksid läbi minna mitteekslikena.\n\nInimestele meeldib süüa, sest me oleme bioloogiliselt mõjutatud sööma.",
+  "tips": "Pea meeles, et *küsimuse eeldamine* ei nõua küsimust, kuid *[keeruka küsimuse eksitus](https://www.logicallyfallacious.com/logicalfallacies/Complex-Question-Fallacy)* nõuab."
+}

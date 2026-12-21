@@ -1,0 +1,20 @@
+{
+  "file": "varastatud-moiste-eksitus.md",
+  "replaces": "varastatud-kontseptsiooni-eksitus.md",
+  "title": "Varastatud mõiste eksitus",
+  "aka": [],
+  "description": "Millegi tõesuse eeldamine, mida samal ajal püütakse ümber lükata.",
+  "logical_form": "Isik 1 püüab X-i ümber lükata.\n\nX-i ümberlükkamiseks on vaja X-i.",
+  "examples": [
+    {
+      "example": "Mõistus ja loogika ei ole alati usaldusväärsed, seega ei peaks me lootma, et need aitavad meil tõde leida.",
+      "explanation": "Siin kasutame mõistust, et mõistuse kehtivust ümber lükata, mis on ebamõistlik – mõistlikult võttes."
+    },
+    {
+      "example": "Teadust ei saa usaldada. See on suur vandenõu, et varjata Piibli ja loomisloo tõde. Pealegi nägin ma loomismuuseumis fossiile, kus inimesed ja dinosaurused olid koos, mis tõestab, et teadus eksib!",
+      "explanation": "Geoloogia on teaduse haru. Teaduse kasutamine (fossiilide uurimine geoloogiateaduse abil) teaduse ümberlükkamiseks on absurdne, vastuoluline ja seega arutlusviga."
+    }
+  ],
+  "exceptions": "Tahtlik iroonia.\n\n**Lõbus fakt:** *Eksitusteta eksitus* on uskumus, et eksitusi ei ole olemas (mitte päriselt).",
+  "tips": ""
+}

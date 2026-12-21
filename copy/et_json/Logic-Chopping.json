@@ -1,0 +1,26 @@
+{
+  "file": "tahenarimine.md",
+  "replaces": "loogika-tukeldamine.md",
+  "title": "Tähenärimine",
+  "aka": [
+    "norimine",
+    "juuksekarva lõhestamine",
+    "suitsukate",
+    "tühised vastuväited",
+    "loogika tükeldamine"
+  ],
+  "description": "Loogika tehniliste tööriistade kasutamine kasutul ja pedantsel viisil, keskendudes tühistele detailidele selle asemel, et käsitleda otse vaidluse põhiküsimust. Asjakohatu liigne täpsus.\n\n*Pööra sellele eksitusele erilist tähelepanu, sest pärast selle raamatu lugemist võid avastada, et teed seda eksitust rohkem kui ühtegi teist ja kindlasti sagedamini kui enne selle raamatu lugemist.*",
+  "logical_form": "Esitatakse väide.\n\nEsitatakse vastuväide väite tühise osa kohta, mis juhib tähelepanu põhipunktilt kõrvale.",
+  "examples": [
+    {
+      "example": "John: Kas sa saaksid palun aidata mul auto teeservale lükata, kuni puksiir tuleb?\n\nPaul: Miks seda teeservale lükata? Miks mitte lihtsalt jätta?\n\nJohn: Seal, kus see praegu on, aeglustab see asjatult liiklust.\n\nPaul: Paljud asjad aeglustavad liiklust – kas sa tunned, et pead kõigi nendega midagi ette võtma?\n\nJohn: Ei, aga see oli minu süü.\n\nPaul: Kas oli tõesti? Kas sina olid oma auto rikke otsene põhjus?\n\nJohn: Kas sa aitad mul seda neetud autot liigutada või mitte?!",
+      "explanation": "Siin on näha, et Paul väldib abipalvet, püüdes lihtsast palvest sügavat filosoofilist probleemi teha. Kuigi Paulil võib olla mõni hea mõte, ei nõua iga eluolukord sügavat kriitilist mõtlemist. See olukord on üks neist."
+    },
+    {
+      "example": "Hooldustehnik: Teie autole kuluksid ära uued rehvid.\n\nBart: Teil on rahaline huvi mulle rehve müüa, miks ma peaksin teid usaldama?\n\nHooldustehnik: Te tõite oma auto ise minu juurde kontrolli, härra.\n\nBart: Ma tõin oma auto töökotta, kus teie töötate.\n\nHooldustehnik: Kas unustame siis uued rehvid praegu ära?\n\nBart: Ma ei pakkunud seda kunagi välja. Kas te püüate minu peal vastupidist psühholoogiat kasutada, et ma rehvid ära ostaksin?",
+      "explanation": "Selline eksitus võib kergesti olla paranoiliste kalduvustega inimese tulemus – kes arvab, et kogu maailm on tema vastu."
+    }
+  ],
+  "exceptions": "Muidugi ei ole selget piiri olukordade vahel, mis nõuavad kriitilist mõtlemist, ja nende vahel, mis nõuavad refleksiivset kuulekust, kuid kui sa piiri ületad, oled loodetavasti koos inimestega, kes hoolivad sinust piisavalt, et sulle seda öelda.",
+  "tips": "Inimestele ei meeldi, kui neid pannakse end alaväärsena tundma. Pead teadma, millal on taktitunne ja vaoshoitus olulisemad kui õigus olla."
+}

@@ -1,0 +1,20 @@
+{
+  "file": "lubamatu-kontrapositsioon.md",
+  "replaces": "ebaseaduslik-vastuolu.md",
+  "title": "Lubamatu kontrapositsioon",
+  "aka": [],
+  "description": "Formaalne eksitus, kus kategoorilise väite subjekt- ja predikaattermini vahetamine ning seejärel kummagi eitamine annab kehtetu argumendivormi. Allpool toodud näited teevad selle selgemaks. See on eksitus ainult E-tüüpi ja I-tüüpi vormide puhul ehk vormide puhul, mis kasutavad vastavalt sõnu „ükski“ ja „mõned“.",
+  "logical_form": "Ükski S ei ole P.\n\nSeega ükski mitte-P ei ole mitte-S.\n\nMõned S on P.\n\nSeega mõned mitte-P on mitte-S.",
+  "examples": [
+    {
+      "example": "Ükski katoliiklane ei ole juut.\n\nSeega ükski mittejuut ei ole mittekatoliiklane. (kontrapositsioon)",
+      "explanation": "Definitsiooni järgi ei ole ükski katoliiklane juut (siin kasutatakse E-tüüpi vormi) – piisavalt selge. Võtame nüüd selle väite kontrapositsiooni, vahetades sõnade „katoliiklased“ ja „juudid“ asukohad ning eitades kumbagi, ja näeme, et saame väära väite. „Ükski mittejuut ei ole mittekatoliiklane“ ei tähenda ilmselgelt sama mis „Ükski katoliiklane ei ole juut“. Selles näites on eeldus tõene, kuid järeldus väär (mina olen mittejuut ja mittekatoliiklane ning statistiliselt võttes oled seda tõenäoliselt ka sina)."
+    },
+    {
+      "example": "Mõned koerad hauguvad.\n\nSeega mõned mitte-haukuvad asjad on mittekoerad. (kontrapositsioon)",
+      "explanation": "Nüüd näeme tegevuses I-tüüpi vormi, mis väidab: „Mõned“ koerad hauguvad. See on tõsi, kuid see ei oma tegelikult tähtsust, kui määrame, milline argumendivorm on kehtiv ja milline mitte. Järeldus „mõned mitte-haukuvad asjad on mittekoerad“ on samuti tõene väide (minu hambahari, mis on mittekoer, ei haugu), kuid ka see ei oma tähtsust. Tähtis on see, et see ei järeldu loogiliselt. Ära lase tõel end eksitada! Keskendu argumendi vormile. Kui asendame muud terminid, näeme eksitust selgemini:\n\nMõned inimesed on surelikud.\n\nSeega mõned surematud on mitte-inimesed. (kontrapositsioon)\n\nSõna „mõned“ kasutades ei väida me, et kindlasti on olemas mõned, *kes ei ole*. Ülal, öeldes lihtsalt, et mõned inimesed on surelikud, ütleme automaatselt, et on teisi, kes ei ole surelikud. Seega eeldab meie järeldus rühma, mida ei ole olemas, ja on seega ekslik."
+    }
+  ],
+  "exceptions": "Erandeid ei ole, kuid pea meeles, et järgmised A-tüüpi ja O-tüüpi vormid on kehtivad:\n\nKõik P on Q.\n\nSeega kõik mitte-Q on mitte-P.\n\nMõned P ei ole Q.\n\nSeega mõned mitte-Q ei ole mitte-P.\n\nKasutades A-tüüpi vormi, ütleme, et kõik inimesed on surelikud. Kontrapositsioon: kõik surematud on mitte-inimesed. See ei ole mitte ainult tõesuse mõttes mõistlik, vaid järeldub eeldusest paratamatult; seega on see kehtiv (ja mitte eksitus).",
+  "tips": "Ära anna formaalsete eksituste ees alla! Kui need selgeks saad, aitavad need sind tegelikult igapäevases arutlemises."
+}

@@ -10,7 +10,12 @@
   "examples": [
     {
       "number": 1,
-      "example": "All babysitters have pimples.\n\nAll babysitter club members are babysitters.\n\nTherefore, some babysitter club members have pimples.\n\n**Example #2: **\n\nAll forest creatures live in the woods.\n\nAll leprechauns are forest creatures.\n\nTherefore, some leprechauns live in the woods.",
+      "example": "All babysitters have pimples.\n\nAll babysitter club members are babysitters.\n\nTherefore, some babysitter club members have pimples.",
+      "explanation": ""
+    },
+    {
+      "number": 2,
+      "example": "All forest creatures live in the woods.\n\nAll leprechauns are forest creatures.\n\nTherefore, some leprechauns live in the woods.",
       "explanation": "In both examples, the fallacy is committed because we have two universal premises and a particular conclusion, but our example #1 conclusion makes sense, no?  **Just because the conclusion *might* be true, does not mean the logic used to produce it, was valid.  **This is how tests like SAT’s and GRE’s screw us over and, technically, in the above example, *all* babysitter club members have pimples, not just* some*.\n\nNow, look at the second example.  Same form, but when we use classes that obviously (to most people) have no members (leprechauns), we can see that it results in a conclusion that is false."
     }
   ],

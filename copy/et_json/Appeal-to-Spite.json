@@ -1,0 +1,19 @@
+{
+  "file": "pahameelele-rohumise-eksitus.md",
+  "title": "Pahameelele rõhumise eksitus",
+  "aka": [],
+  "description": "Kiusu (väiklase pahatahtlikkuse või viha koos sooviga ärritada, tüüdata või nurjata) kasutamine argumendis tõendite asemel või põhjusena väidet toetada või tagasi lükata.",
+  "logical_form": "Esitatakse väide X.\n\nVäidet X seostatakse asjaga Y, mille suhtes inimesed tunnevad kiusu.\n\nSeega on X tõene / väär.",
+  "examples": [
+    {
+      "example": "Kas sa ei ole tüdinud poliitilisest lõhestatusest selles riigis? Vabariiklased teavad, millest räägivad, kui jutt on sisserändest. Kas sa ei nõustu?",
+      "explanation": "See on osav viis panna keegi oma väitega nõustuma. Argumenteerija alustas levinud ideega, mida paljud inimesed põlgavad – poliitiline lõhestatus (asi Y). Seejärel esitas ta väite (väide X), mille tagasilükkamiseks peaks inimene ise poliitilist lõhestatust üles näitama, pannes ta sisuliselt asendama mõistuse kiusuga poliitilise lõhestatuse idee vastu."
+    },
+    {
+      "example": "Jon: Miks ma peaksin üldse trenni tegema, kui mu naine on puhkusel ja topib endale toitu sisse?",
+      "explanation": "Trenni tegemise põhjused ei sõltu Joni naise tegudest. Väide on siin, et Jon ei peaks trenni tegemisega vaeva nägema. Väidet seostatakse ideega, et tema naine „topib endale toitu sisse“ (millegi suhtes, mida Jon kiusab). Jon järeldab, et ta ei peaks trenni tegema. Kui Jon kasutaks mõistust, mitte kiusu emotsiooni, leiaks ta mõne muu põhjuse trenni mitte teha – näiteks selle, et ta on *„Kuldsete tüdrukute“* (*The Golden Girls*) kordustega liiga palju maha jäänud."
+    }
+  ],
+  "exceptions": "See ei kehti emotsionaalsete, suhteliselt tähtsusetute vaidluste kohta.\n\nSib: Kuule, kas sa saaksid mind kaubanduskeskusesse sõidutada?\n\nEddie: Sa mõtled minu autoga, mille kohta sa ütlesid, et see on „vaid pisut parem kui purjus eesliga ringi liikumine“?\n\nSib: Jah.\n\nEddie: Ei. Sa ei ole minu uhke autoga sõitmist väärt.\n\nVäide on, et Sib ei ole Eddie autoga sõitmist väärt (emotsionaalne/subjektiivne väide). Kuigi Eddie viitab oma põhjenduses kiusule, on tal selleks antud juhul õigus.",
+  "tips": "Ole õnnelik. Väldi kiusu kõigis selle vormides."
+}

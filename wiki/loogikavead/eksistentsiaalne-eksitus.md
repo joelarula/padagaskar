@@ -8,47 +8,48 @@ keel: "eesti"
 
 # Eksistentsiaalne eksitus
 
-(tuntud ka kui: eksistentsiaalne instantsatsioon)
+(tuntud ka kui: eksistentsiaalne instantsieerimine)
 
-inglise (also known as: existential instantiation)
+*Ingliskeelsed nimetused: Existential Fallacy, existential instantiation*
 
 **Kirjeldus:**
-Formaalne loogiline eksitus, mis tehakse siis, kui kategooriline süllogism kasutab konkreetse (“mõned”) järelduseni jõudmiseks kahte universaalset eeldust (“kõik”).
+Formaalne loogikaviga, mis tehakse siis, kui kategooriline süllogism jõuab kahest üldisest eeldusest („kõik“) osalise („mõned“) järelduseni.
 
-Kehtivas kategoorilises süllogismis, kui need kaks eeldust on universaalsed, siis ka järeldus *peab* olema universaalne.
+Kehtivas kategoorilises süllogismis, mille mõlemad eeldused on üldised, *peab* ka järeldus olema üldine.
 
-Selle eksituse põhjendus saab selgeks, kui kasutate ilma ühegi liikmeta klasse, ja järeldus ütleb, et selles klassis on liikmeid – mis on vale.
+Selle eksituse põhjus saab selgeks, kui kasutada klasse, millel pole ühtegi liiget, ja järeldus väidab, et sellel klassil on liikmeid – mis on vale.
 
 **Loogiline vorm:**
 
-* Kõik X on Y.
-* Kõik Z on X.
-* Seetõttu on mõned Z-d Y.
+Kõik X on Y.
+
+Kõik Z on X.
+
+Seega mõned Z on Y.
 
 **Näide 1:**
 
 > Kõigil lapsehoidjatel on vistrikud.
-> 
-> Kõik lapsehoidjaklubi liikmed on lapsehoidjad.
-> 
-> Seetõttu on mõnel lapsehoidjaklubi liikmel vistrikud.
-> 
-> **Näide nr 2: **
-> 
-> Kõik metsaelukad elavad metsas.
-> 
-> Kõik leprechaunid on metsaelukad.
-> 
-> Seetõttu elavad mõned leprechaunid metsas.
+>
+> Kõik lapsehoidjate klubi liikmed on lapsehoidjad.
+>
+> Seega on mõnel lapsehoidjate klubi liikmel vistrikud.
 
-**Selgitus:** Mõlemas näites on eksitus tehtud, kuna meil on kaks universaalset eeldust ja konkreetne järeldus, kuid meie näite nr 1 järeldus on mõttekas, kas pole?  **See, et järeldus *võib* olla tõsi, ei tähenda, et selle tegemiseks kasutatud loogika kehtis.  **Nii ajavad sellised testid nagu SAT ja GRE meid üle ja tehniliselt on ülaltoodud näites vistrikud *kõigil* lapsehoidjaklubi liikmetel, mitte ainult* mõnel*.
+**Näide 2:**
 
-Nüüd vaadake teist näidet.  Sama vorm, kuid kui kasutame klasse, millel (enamiku inimeste jaoks) ilmselgelt pole liikmeid (leprechauns), näeme, et selle tulemuseks on vale järeldus.
+> Kõik metsaolendid elavad metsas.
+>
+> Kõik leprechaunid on metsaolendid.
+>
+> Seega elavad mõned leprechaunid metsas.
 
-**Erand:** Tegelikult *on* erand sellest formaalsest eksimusest – kui me kasutame rangelt Aristoteleslikku loogikat, siis on see lubatud, sest ilmselt ei näinud Aristoteles probleemi eeldada, et klassidel on liikmeid isegi siis, kui meile seda otseselt ei öelda.
+**Selgitus:** Mõlemas näites tehakse eksitus, sest meil on kaks üldist eeldust ja osaline järeldus – kuid näite 1 järeldus tundub ju mõistlik? **See, et järeldus *võib* olla tõene, ei tähenda, et selle saamiseks kasutatud loogika oli kehtiv.** Just nii panevad SAT- ja GRE-testid meid ära ning tehniliselt on ülaltoodud näites vistrikud *kõigil* lapsehoidjate klubi liikmetel, mitte ainult *mõnel*.
 
-**Nipp:** Pretensiooni esitamisel olge pretensiooni ulatuses võimalikult täpne. Ärge öelge lihtsalt "mehed on pätid", öelge "mõned mehed on pätid" või veel parem: "12,62% meestest on pätid".
+Vaata nüüd teist näidet. Vorm on sama, kuid kui kasutame klasse, millel (enamiku inimeste jaoks ilmselgelt) ei ole liikmeid (leprechaunid), näeme, et tulemuseks on väär järeldus.
+
+**Erand:** Sellel formaalsel eksitusel *on* tegelikult erand: kui kasutame rangelt aristotelliku loogikat, on see lubatud, sest Aristoteles ei näinud ilmselt probleemi eelduses, et klassidel on liikmeid, isegi kui meile seda otseselt ei öelda.
+
+**Nipp:** Väite esitamisel ole selle ulatuse suhtes võimalikult täpne. Ära ütle lihtsalt „mehed on närakad“, ütle „mõned mehed on närakad“ või veel parem „12,62% meestest on närakad“.
 
 **Viited:**
 - Goodman, M. F. (1993). *First Logic*. University Press of America.
-

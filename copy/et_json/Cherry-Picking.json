@@ -1,0 +1,31 @@
+{
+  "file": "kirsinoppimine.md",
+  "title": "Kirsinoppimine",
+  "aka": [
+    "ebamugavate andmete eiramine",
+    "allasurutud tõendid",
+    "puudulike tõendite eksitus",
+    "valikulisel vaatlusel põhinev argument",
+    "pooltõega argumenteerimine",
+    "kaartide virnastamine",
+    "väljajätmise eksitus",
+    "vastutõendite eiramine",
+    "ühekülgne hinnang",
+    "kallutamine",
+    "ühekülgsus"
+  ],
+  "description": "Kui kuulajaskonna veenmiseks mingit seisukohta aktsepteerima esitatakse ainult valitud tõendeid ja seisukoha vastu rääkivad tõendid jäetakse esitamata. Mida tugevamad on esitamata jäetud tõendid, seda ekslikum on argument.",
+  "logical_form": "Saadaval on tõend A ja tõend B.\n\nTõend A toetab isiku 1 väidet.\n\nTõend B toetab isiku 2 vastuväidet.\n\nSeega esitab isik 1 ainult tõendi A.",
+  "examples": [
+    {
+      "example": "Tööandja: Sinu CV-s on kirjas, et oled töökas, pöörad tähelepanu detailidele ja sul pole midagi pikkade tööpäevade vastu.\n\nAndy: Jah, härra.\n\nTööandja: Rääkisin sinu eelmise tööandjaga. Ta ütleb, et sa muudad pidevalt asju, mida ei tohiks muuta, sind ei koti teiste inimeste privaatsus põrmugi ja sul oli klienditeeninduses madalaim tulemus.\n\nAndy: Jah, see kõik on samuti tõsi.\n\nTööandja: Suurepärane siis. Tere tulemast meie sotsiaalmeedia meeskonda!",
+      "explanation": "CV-d on teabe *kirsinoppimise* klassikaline näide. CV-d võib vaadelda kui argumenti selle kohta, miks oled tööle sobiv. Enamik tööandjaid on piisavalt targad, et teada, et CV-d on ühekülgsed, ja otsivad otsuse tegemiseks lisatõendeid intervjuude ja soovituste näol."
+    },
+    {
+      "example": "Minu poliitiline kandidaat annab 10% oma sissetulekust abivajajatele, käib igal pühapäeval kirikus ja töötab kord nädalas vabatahtlikuna kodutute varjupaigas. Seega on ta aus ja moraalselt laitmatu.",
+      "explanation": "Näitest jäeti välja teave, et seesama kandidaat annab 10% oma sissetulekust abivajavatele prostituutidele teenuste eest, läheb igal pühapäeval pärast kirikut (ja mõnikord ka enne) baari ning töötab kodutute varjupaigas ainult selleks, et leida kliente oma narkoäri jaoks."
+    }
+  ],
+  "exceptions": "Kui allasurutud tõe osad ei mõjuta järelduse tõesust või neid saab mõistlikult eeldada, võib need argumendist välja jätta. Näiteks ei pane poliitilised kandidaadid seda eksitust toime, kui nad jätavad mainimata, et vajavad igal ööl umbes 8 tundi und.",
+  "tips": "Kui kahtlustad, et inimesed räägivad sulle ainult pooltõde, ära karda küsida: „Kas on midagi, mida sa mulle ei räägi?“"
+}

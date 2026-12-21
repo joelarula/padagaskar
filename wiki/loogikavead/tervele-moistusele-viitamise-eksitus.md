@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Common-Sense"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Common-Sense"
 loogikavea_nimi: "Tervele mõistusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Common Sense"
 keel: "eesti"
@@ -7,38 +8,44 @@ keel: "eesti"
 
 # Tervele mõistusele viitamise eksitus
 
-Loogikaviga, mis seisneb väites, et mingi järeldus või fakt on iseenesestmõistetav ja "terve mõistuse" küsimus, selle asemel et esitada tegelikke tõendeid või loogilisi põhjendusi. See on katse vältida tõestamisvohustust, eeldades, et kõik mõistlikud inimesed peaksid väitega automaatselt nõustuma.
+*Ingliskeelne nimetus: Appeal to Common Sense*
 
-Tegelikkuses on see, mida peetakse "terveks mõistuseks", sageli subjektiivne, kultuuriliselt kallutatud või teaduslikult väär. See on spetsiifilisem vorm [iseenesestmõistetavuse eksitusest](iseenesestmoistetavusele-viitamise-eksitus.md).
+**Kirjeldus:**
+Väitmine, et sinu järeldus või faktid on lihtsalt „terve mõistus“, kuigi tegelikult need seda ei ole. Kui on vähimgi kahtlus, et uskumus pole üldlevinud, peame argumenteerima, *miks* me peame midagi terveks mõistuseks, selle asemel et seda lihtsalt väita. See on *[väidetava kindluse](kindluse-teesklus.md)* spetsiifilisem vorm.
 
-Tuntud ka kui: *talupojamõistusele rõhumine*, *common sense argument*.
-
-### Loogiline vorm
+**Loogiline vorm:**
 
 On terve mõistus, et X on tõene.
-Seetõttu on X tõene.
 
-### Näide #1
-"On ju puhas terve mõistus, et kui sa last lööd, siis ta lõpetab halva käitumise. Nii et ära tule mulle rääkima, et ma ei tohiks oma lapsi karistada."
+Seega on X tõene.
 
-**Selgitus:** See, mida sageli aktsepteeritakse "terve mõistusena", võib olla faktiliselt vale või kahjulik. Kuigi löömine võib hetkeks käitumise peatada, näitavad pikaajalised uuringud selle negatiivseid mõjusid lapse arengule. Argument tugineb vaid uskumusele "tervest mõistusest", mitte sisulisele analüüsile.
+**Näide 1:**
 
-### Näide #2
-"Kui sa jood kanget alkoholi, siis see tapab kõik viirused, mis sul sees on. See on ju puhas loogika ja terve mõistus – me ju puhastame käsi alkoholiga samal põhjusel!"
+> On ju terve mõistus, et kui sa oma lapsi lööd, lõpetavad nad halva käitumise. Nii et ära tule mulle ütlema, et ma ei tohi oma lapsi lüüa.
 
-**Selgitus:** See on ohtlik eksitus. Kuigi alkohol tapab viirusi pindadel, ei toimi see kehasiselt samamoodi. "Terve mõistus" põhineb siin valel analoogial ja ignoreerib bioloogilisi fakte.
+**Selgitus:** See, mida sageli peetakse „terveks mõistuseks“, on faktiliselt vale või muul moel problemaatiline. Kuigi laste löömine võib nende hetkese halva käitumise peatada, võivad pikaajalised negatiivsed psühholoogilised ja käitumuslikud mõjud ajutist kasu kaugelt ületada. Loogiliselt võttes viitab näide lihtsalt „tervele mõistusele“, selle asemel et püüda esitada tugevat argumenti.
 
-### Näide #3
-"Terve mõistus ütleb meile, et kui Maa oleks kera, siis inimesed kukkuksid altpoolt lihtsalt maha. Kuna me maha ei kuku, siis peab Maa olema lame."
+**Näide 2:**
 
-**Selgitus:** Siinkohal tugineb "terve mõistus" puudulikule arusaamale gravitatsioonist ja füüsikaseadustest. See näitab, kuidas vahetu intuitsioon võib viia täiesti valede järeldusteni.
+> Don: Kui sa alkoholi jood, tapab see kõik viirused, mis sul võivad olla.
+>
+> Tony: Mis tõendid sul selle kohta on?
+>
+> Don: Mul pole tõendeid vaja. See on terve mõistus.
 
-### Erand
-Kui arutelu osapooled on juba eelnevalt kokku leppinud teatud baastõdedes, võib lühiduse huvides neile viidata kui üldtuntud faktidele. Kuid niipea, kui väite tõesuses tekib kahtlus, tuleb "tervele mõistusele" tuginemise asemel esitada tõendid.
+**Selgitus:** Kuna me kasutame alkoholi viiruste eemaldamiseks nahalt, võib „terve mõistus“ arvata, et see puhastaks ka meie sisemust. Aga nii see ei ole. Esiteks peab alkohol tõhususe jaoks olema kõrge kontsentratsiooniga, näiteks 60% või rohkem. Teiseks ei tapa see sinu kehas olevat viirust üldse. Kolmandaks vajab Don tõendeid, kui ta püüab Tonyt veenda, et tal on õigus, ja ta peaks tõendeid nõudma ka endalt, enne kui laskub riskantsesse käitumisse selle põhjal, mida ta peab „terveks mõistuseks“.
 
-### Nõuanne
-Hea kommunikatsioon põhineb selgusel, mitte eeldustel. Kui keegi ütleb "see on terve mõistus", siis on see sageli märk, et tal puuduvad paremad argumendid. Ära lase endal või teistel eeldustega loogikat asendada.
+**Näide 3:**
+
+> LameSam: Terve mõistus ütleb meile, et kui Maa oleks kera, kukuksid inimesed altpoolt maha.
+>
+> MõistlikEric: Ma ei usu, et sa saad viidata millelegi, mida sul ilmselgelt pole.
+
+**Selgitus:** LameSam püüab oma kaudset argumenti (Maa on lame) õigustada „tervele mõistusele“ viitamisega. Näib, et ta pakub põhjust (st inimesed altpoolt kukuksid maha), kuid see põhjus on ise väide, mida „toetab“ tervele mõistusele viitamine.
+
+**Erand:** See, mis on ühele „terve mõistus“, ei pruugi seda olla teisele. On võimalik, et keegi ei võta omaks midagi, mis on „terve mõistus“, nii et võiks väita, et arutlusviga lasub sellel, kes terve mõistuse väite tagasi lükkab.
+
+**Nipp:** Kõik taandub heale suhtlusele. Hoia oma eeldused veenva argumendi esitamisel minimaalsed.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Common Sense." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Common-Sense
+- Facione, P. A., & Facione, N. C. (2007). *Thinking and reasoning in human decision making: the method of argument and heuristic analysis*. California Academic Press.

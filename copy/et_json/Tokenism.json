@@ -1,0 +1,23 @@
+{
+  "file": "tokenism.md",
+  "title": "Tokenism",
+  "aka": [],
+  "description": "Sümboolse žesti tõlgendamine tegeliku asja piisava asendajana.",
+  "logical_form": "Esineb probleem X.\n\nPakutakse lahendust Y.\n\nLahendus Y ei ole probleemi X lahendamiseks piisav, kuid seda aktsepteeritakse piisavana.",
+  "examples": [
+    {
+      "example": "Presidendikandidaati on süüdistatud rassismis. Kuid ta ütles hiljuti, et talle meeldis väga film „Juured“, nii et ilmselt ta ei ole rassist.",
+      "explanation": "Ühe rassismi paljastava ja võrdsust edendava filmi meeldimine ei ole kaugeltki sama, mis mitte olla rassist."
+    },
+    {
+      "example": "Härra McBossi ettevõttes on 50 juhti, kes kõik on mehed, ja 50 sekretäri, kes kõik on naised. Näitamaks, et ta on täielikult võrdsete võimaluste poolt, on ta nõustunud palkama ühe naisjuhi.",
+      "explanation": "See „sümboolne“ žest ei korva kaugeltki härra McBossi ettevõtte ebaproportsionaalseid värbamistavasid."
+    },
+    {
+      "example": "2020. aasta suvel, kui rassilised pinged olid suured, andsid paljud meediaallikad oma panuse rassismi lahendamisse, kirjutades mustanahalistele viidates suure „B“ (Black), jättes valgenahalistele viidates „w“ (white) väikeseks. Mõned allikad, kes selle loo üles võtsid, nägid selles sümboolset žesti, mis aitab neid kaitsta avalike rassismisüüdistuste eest.",
+      "explanation": ""
+    }
+  ],
+  "exceptions": "Kui sümboolset žesti nähakse sümboolsena, mitte piisava asendajana, ei ole see eksitus.\n\n*Ma tean, et mul on kaaluprobleem, ja ma püüan. Seni olen asendanud oma tavapärase sõõrikutest hommikusöögi ühe greibiga.*\n\n**Lõbus fakt:** Mõned rassismi lahendamise katsed on Rumalad suure „R“-iga.",
+  "tips": ""
+}

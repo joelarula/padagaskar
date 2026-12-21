@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Equality"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Equality"
 loogikavea_nimi: "Võrdsusele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Equality"
 keel: "eesti"
@@ -7,39 +8,46 @@ keel: "eesti"
 
 # Võrdsusele viitamise eksitus
 
-Loogikaviga, kus väite tõesust või õigsust põhjendatakse oletatava võrdsusega, ilma et selgitataks, mis täpselt on "võrdne" või miks see antud kontekstis kohaldub. See eksitus eeldab, et kui mingi hüve või reegel kehtib ühele grupile või isikule, peab see automaatselt ja samal kujul kehtima ka teisele, eirates nendevahelisi olulisi erinevusi.
+(tuntud ka kui: egalitarismile viitamine, õiglusele viitamine)
 
-See on sageli seotud [küsimuse eeldamisega](kusimuse-eeldamine.md) (begging the question), kuna võrdsust kasutatakse argumendi alusena, mitte järeldusena, mis vajaks tõestamist.
+*Ingliskeelsed nimetused: Appeal to Equality, appeal to egalitarianism, appeal to equity*
 
-Tuntud ka kui: *egalitarismile rõhumine*, *õiglusele rõhumine*.
+**Kirjeldus:**
+Väidet peetakse tõeseks või vääraks oletatava võrdsuse ettekäändel, kusjuures see, mis täpselt on „võrdne“, ei ole selgeks tehtud ega argumendiga toetatud.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
-A võrdub B (olukorras, kus A ja B ei ole tegelikult samaväärsed).
-Omadus Y kehtib A (või B) kohta.
-Seetõttu peab omadus Y kehtima mõlema kohta.
+*A võrdub B-ga (kuigi A ei võrdu B-ga).*
 
-### Näide #1
-"Kui naised saavad tasustatud emapuhkust, siis peaksid täpselt samadel tingimustel saama seda ka mehed."
+*Y kehtib A või B kohta.*
 
-**Selgitus:** Kuigi on palju häid põhjuseid isapuhkuse toetamiseks, on ainuüksi võrdsusele tuginemine loogiliselt puudulik. See eeldab, et mehe ja naise roll ja bioloogiline panus lapse sünnijärgses hoolduses on identne, ilma seda väidet tõestamata. Argument põhineb eeldusel, et mis tahes hüve, mida saab üks sugu, peab automaatselt saama ka teine.
+*Seega kehtib Y nii A kui ka B kohta.*
 
-### Näide #2
-"Samasooliste abielu peaks olema seaduslik, sest geidel peaksid olema samad õigused kui heteroseksuaalidel."
+**Näide 1:**
 
-**Selgitus:** See on ebamäärane viide "samadele õigustele". Ajalooliselt oli nii meestel kui naistel õigus abielluda vastassoost isikuga. Väide, et abiellumise õigus peab laienema ka samasoolistele, vajab sisulist argumentatsiooni selle kohta, miks abielu definitsioon peaks muutuma, mitte ainult loosunglikku viidet võrdsusele. (Märkus: samasooliste abielu toetuseks on palju häid argumente, kuid see konkreetne lühivorm on loogiliselt nõrk).
+> Kui naised saavad tasustatud emapuhkust, peaksid seda saama ka mehed.
 
-### Näide #3
-"Miks ei ole loodetel inimõigusi, kui aga beebidel kohe pärast sündi on? On ilmne, et looted väärivad täpselt samu inimõigusi kui kõik teised."
+**Selgitus:** On mõningaid häid põhjusi, miks mehed peaksid saama mingis vormis tasustatud **isa**puhkust, kuid neid selles argumendis ei ole. Siin on väljaütlemata eeldus, et mis tahes hüvesid naised mis tahes põhjusel saavad, peaksid mehed saama samu. See on *[küsimuse eeldamine](kusimuse-eeldamine.md)*.
 
-**Selgitus:** See argument eeldab, et loode emaüsas ja beebi väljaspool seda on võrdsed subjektid, eirates asjaolu, et loode sõltub otseselt ema keha ressurssidest. See erinevus on sisuline ja vajab käsitlemist, selle asemel et pelgalt võrdsusele rõhuda.
+**Näide 2:**
 
-### Erand
-See ei ole loogikaviga, kui räägitakse asjadest, mis ongi samaväärsed või kui võrdsus on sisuliselt ja selgelt põhjendatud (nt inimõiguste kehtimine kõikidele inimestele sõltumata rassist).
+> Samasooliste abielu peaks olema riigis seadus, sest geidel peaksid olema samad õigused kui heteroseksuaalidel.
 
-### Nõuanne
-Ära satu raevu, kui keegi seab kahtluse alla sinu arusaama võrdsusest. Sageli tähendab "võrdsus" diskussioonis pigem "sarnasust" või on osapooltel lihtsalt erinev kontseptsioon sellest, mis täpselt peaks olema võrdne. Püüa leida sisulisi põhjendusi, miks üks või teine kohtlemine peaks olema sarnane.
+**Selgitus:** Mida „samad õigused“ tähendavad? Enne samasooliste abielu oli meestel õigus abielluda naistega ja naistel õigus abielluda meestega. Mehe abiellumine mehega on „abielu õiguse“ teistsugune vorm ja seda tuleb sellisena ka põhjendada. Jällegi on samasooliste abielu poolt palju suurepäraseid argumente, kuid see ei ole üks neist.
+
+**Näide 3:**
+
+> Miks ei peaks loodetel olema inimõigusi, kuid kui nad emaüsast beebidena väljuvad, on neil inimõigused? Ilmselgelt väärivad looted samu inimõigusi kui me kõik teised.
+
+**Selgitus:** See argument eeldab kaudselt, et looted ja emaüsast väljas olevad beebid on võrdsed, ning eirab tõsiasja, et üks neist sõltub ellujäämiseks ema keha ressurssidest. Nagu samasooliste abielu puhul, on palju suurepäraseid argumente inimõiguste laiendamiseks loodetele, kuid *võrdsusele viitamise* tõttu ei ole see üks neist.
+
+**Erand:** Selle eksituse analüüsimisel on üsna palju subjektiivsust. Kas see, mida võrdsustatakse, on „selge“? Kas argument toetab seda võrdsust? Kaalu järgmist:
+
+*Kõigi rasside inimesed on võrdsed. Inimõigused kehtivad kõigile, nii et HootchyCootchie hõimu liikmetel PiddlyWiddly saarel on õigus abielule ja perekonnale.*
+
+Kui me just ei räägi kahest või enamast samast asjast (st A = A), peame tegelikult silmas „mingil moel võrdset“. Kuigi seda pole otsesõnu öeldud, viitab „võrdsus“ inimõiguste omamisele, mis tundub üsna selge. Õigus abielule ja perekonnale on universaalne inimõigus, nii et argument seda toetab.
+
+**Nipp:** Ära sattu raevu, kui keegi seab kahtluse alla selle, mis sinu arvates peaks olema „võrdne“. Väga sageli mõtled sa tegelikult „sarnast“ või on sinul ja su vastasel erinev arusaam sellest, mis täpselt peaks olema võrdne.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Equality." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Equality
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.

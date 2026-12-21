@@ -1,0 +1,22 @@
+{
+  "file": "toestuse-aseaine.md",
+  "replaces": "toestus-surrogaat.md",
+  "title": "Tõestuse aseaine",
+  "aka": [
+    "tõestuse surrogaat"
+  ],
+  "description": "Väide, mis maskeerub tõestuseks või tõendiks, kuigi tegelikult mingit tõestust ega tõendit ei esitata.",
+  "logical_form": "Esitatakse väide X.\n\nVäide X esitatakse nii, et tõendeid ei ole tulemas või tõendite küsimine ei ole teretulnud.\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Jose kirjutab, et „inimesed on südames enamasti head“. Autor lihtsalt eksib.",
+      "explanation": "Vaidleja väidab, et autor „lihtsalt eksib“, kuid ei esita ühtegi põhjust. Sõnad ja väljendid nagu „lihtsalt“, „ilmselgelt“, „vaieldamatult“ jne näitavad, et tõendeid ei esitata."
+    },
+    {
+      "example": "Poliitik X on kelm – see on vaieldamatu fakt, mida teavad kõik peale poliitik X-i toetajate.",
+      "explanation": "Sõnastus „see on vaieldamatu fakt“ on aseaine tõenditele, mis näitaksid, et poliitik X on kelm."
+    }
+  ],
+  "exceptions": "See ei kehti väidete kohta, mida peetakse üldiselt iseenesestmõistetavateks tõdedeks.\n\nKui paned oma peenise oksapurustisse, teeb see haiget.",
+  "tips": "Kui sul on peenis, ära pane seda oksapurustisse."
+}

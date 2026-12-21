@@ -1,35 +1,44 @@
 ---
 allikad:
-	- "https://www.logicallyfallacious.com/logicalfallacies/Base-Rate-Fallacy"
+  - "https://www.logicallyfallacious.com/logicalfallacies/Base-Rate-Fallacy"
 loogikavea_nimi: "Baassageduse eksitus"
 ingliskeelne_nimi: "Base Rate Fallacy"
-ladinakeelne_nimi: "-"
 keel: "eesti"
 ---
 
 # Baassageduse eksitus
 
-(tuntud ka kui: baassageduse eiramine, baassageduse tähelepanuta jätmine, prokuröri eksitus [vormina])
+(tuntud ka kui: baassageduste eiramine, baassageduse tähelepanuta jätmine, prokuröri eksitus [vorm])
+
+*Ingliskeelsed nimetused: Base Rate Fallacy, neglecting base rates, base rate neglect, prosecutor's fallacy [form of]*
 
 **Kirjeldus:**
-Baassageduse eksitus seisneb selles, et statistilist infot eiratakse ning otsustamisel kasutatakse hoopis ebaolulist infot, mida peetakse ekslikult oluliseks. See tuleneb sageli irratsionaalsest usust, et statistika ei kehti antud olukorras, kuigi tegelikult kehtib.
+Statistilise teabe eiramine ja selle asemel otsustamisel ebaolulise teabe kasutamine, mida peetakse ekslikult oluliseks. See tuleneb tavaliselt irratsionaalsest uskumusest, et statistika ühel või teisel põhjusel olukorrale ei kehti, kuigi tegelikult kehtib.
 
 **Näide 1:**
-> "Ainult 6% kandideerijatest võetakse sellesse kooli vastu, aga mu poeg on geniaalne! Nad võtavad ta kindlasti vastu!"
 
-**Selgitus:** Statistiliselt on pojal siiski väike võimalus sisse saada. Kool ongi mõeldud andekatele lastele ning enamik kandideerijaid ongi väga andekad. Kuid kõigist andekatest lastest, kes kandideerivad, võetakse vastu vaid umbes 6%. Seega isegi kui poeg on geniaalne, on tema võimalus siiski umbes 6%.
+> Sellesse kooli pääseb ainult 6% kandideerijatest, aga mu poeg on geniaalne! Nad võtavad ta kindlasti vastu!
+
+**Selgitus:** Statistiliselt võttes võib pojal olla vastuvõtmiseks endiselt väike võimalus. Kool on mõeldud geniaalsetele lastele (ja kõik teavad seda), nii et valdav enamik kandideerivatest lastest on geniaalsed. Kõigist kandideerivatest geniaalsetest lastest võetakse vastu ainult umbes 6%. Nii et isegi kui poeg on geniaalne, on tal endiselt väike võimalus vastu saada (umbes 6%).
 
 **Näide 2:**
-> "Usuravi toimib, aga mitte alati – eriti kui inimese usk pole piisavalt tugev või annetused pole piisavad. Samas on olemas tõendeid, et väike, kuid märgatav osa inimesi paraneb ka "ravimatutest" haigustest nagu vähk."
 
-**Selgitus:** See on tõsi, kuid sageli jäetakse mainimata, kui palju vähijuhtumeid paranevad iseenesest, ilma igasuguse usuravita – see ongi baassagedus. Kui usuravi saanud inimeste paranemisprotsent on sama, mis spontaanse paranemise baassagedus, siis pole tegemist imega. Näiteks Ameerika Vähiliidu andmetel ei toeta teaduslikud tõendid väidet, et usuravi ravib vähki või muid haigusi. Mõned teadlased väidavad, et usuravile omistatud paranemiste arv on väiksemgi kui spontaanse paranemise baassagedus.
+> Usuravi „toimib“, kuid mitte alati, eriti kui inimese usk ei ole piisavalt tugev (millele viitab üldiselt tema rahalise annetuse suurus). Erapooletud empiirilised testid näitavad, et väike, kuid märgatav protsent inimesi paraneb „ravimatutest“ haigustest, nagu vähk.
 
-**Erand:** Kui on olemas tegurid, mis tõepoolest suurendavad tõenäosust ja muudavad teadaolevaid statistilisi tõenäosusi, on mõistlik arvestada nende teguritega. Näiteks kui ema teab, et tema poeg on erakordselt andekas muusikas, võib see tõesti tõenäosust suurendada – kuid eeldada 50%, 80% või 100% tõenäosust on siiski eksitus.
+**Selgitus:** See on tõsi. Kuid ülaltoodus jäetakse mainimata nende vähijuhtumite arv, mis lihtsalt kaovad ilma igasuguse usuravita, teisisõnu vähi remissiooni *baassagedus*. On statistiline kindlus, et vähihaigete hulgas on teatud protsent spontaanse remissiooniga. Kui see protsent on sama mis usuravi rühmas, siis on see just see, mida oodata, ja mingit maagiat ega jumalikku tervendamist ei toimu. Järgnev pärineb Ameerika Vähiühingult (American Cancer Society):
 
-**Variatsioon:** Prokuröri eksitus on statistilise arutluse viga, kus väidetakse, et sündmuse A tõenäosus tingimusel B on sama, mis sündmuse B tõenäosus tingimusel A. Näiteks: "Tõenäosus, et sul on emakakael, kui oled rase, on sama, mis tõenäosus, et oled rase, kui sul on emakakael." Tegelikult on esimene tõenäosus peaaegu 100%, kuid teine sõltub paljudest muudest teguritest ja on palju väiksem. Õigusprotsessides võib prokurör seda eksitust kasutada, et jätta mulje, nagu oleks süüdistatava süütuse tõenäosus väga väike, kuigi tegelikult on süü tõenäosus kogu populatsiooni arvestades väga väike.
+Olemasolevad teaduslikud tõendid ei toeta väiteid, et usuravi suudab ravida vähki või mis tahes muud haigust. Mõned teadlased oletavad, et nende inimeste arv, kes omistavad oma paranemise usuravile, on väiksem kui arv, mida ennustavad arvutused vähihaigete seas täheldatud spontaansete remissioonide ajaloolise protsendi põhjal. Usuravi võib siiski edendada meelerahu, vähendada stressi, leevendada valu ja ärevust ning tugevdada elutahet.
 
-**Nipp:** Õpi tõenäosusteooriat – see aitab vältida baassageduse eksitust ja parandab otsuste tegemist igapäevaelus.
+**Erand:** Kui on tegureid, mis suurendavad inimese võimalusi ja muudavad teadaolevaid statistilisi tõenäosusi, oleks see mõistlik eeldus, seni kuni kõrvalekalded statistilisest normist on kooskõlas kõrvalekallet põhjustavate teguritega. Teisisõnu, kui ema meie esimeses näites teab, et tema poeg on muusikaliselt andekas, siis see loeb midagi ja ei ole ebamõistlik oodata paremat kui 6% tõenäosust – kuid 50%, 80% või 100% tõenäosuse eeldamine on ikkagi eksitus.
+
+**Variatsioon:** *Prokuröri eksitus* on statistilise arutluse eksitus, mida demonstreerib kõige paremini prokurör, kes liialdab süüdistatava süü tõenäosusega. Matemaatiliselt on see väide, et A tõenäosus B korral võrdub B tõenäosusega A korral. Näiteks
+
+*Tõenäosus, et sul on emakakael, kui oled rase, on sama mis tõenäosus, et oled rase, kui sul on emakakael.*
+
+Ilmselgelt on see vale. Tõenäosus, et sul on emakakael, kui oled rase, on ligi 100% (jättes ruumi veidrale teadusele ja maagiale). Tõenäosus, et oled rase, kui sul on emakakael, sõltub paljudest muudest teguritest, kuid ütleme lihtsalt, et see on palju väiksem kui 100%. Kohtuasjades võib prokurör seda eksitust kuritarvitada, et veenda vandekohtunikke, et süüdistatava süütuse tõenäosus on väga väike, kuigi tegelikult, kui arvestada kogu populatsiooni (nagu peaks), on süüdistatava süü tõenäosus (ainult selle statistika põhjal) väga väike.
+
+**Nipp:** Leia oma elus aega, et lugeda raamat või läbida kursus tõenäosusteooriast. Tõenäosus mõjutab meie elu nii paljudel viisidel, et selle hea mõistmine tasub end pidevalt ära.
 
 **Viited:**
-- Bar-Hillel, M. (1977). The Base-Rate Fallacy in Probability Judgments. Defense Technical Information Center.
-- The American Cancer Society, http://www.cancer.org/Treatment/TreatmentsandSideEffects/ComplementaryandAlternativeMedicine/MindBodyandSpirit/faith-healing
+- Bar-Hillel, M. (1977). *The Base-Rate Fallacy in Probability Judgments*. Defense Technical Information Center.
+- [[1]](#_ftnref) The American Cancer Society, [https://www.cancer.org/cancer/supportive-care/integrative-medicine.html](https://www.cancer.org/cancer/supportive-care/integrative-medicine.html)

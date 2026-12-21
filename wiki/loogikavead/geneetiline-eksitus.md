@@ -8,32 +8,36 @@ keel: "eesti"
 
 # Geneetiline eksitus
 
+(tuntud ka kui: päritolu eksitus)
+
+*Ingliskeelne nimetus: Genetic Fallacy*
+
 **Kirjeldus:**
-Argumendi tõeväite põhjendamine selle väidete või eelduste päritoluga.
+Argumendi tõesuse väite rajamine selle väidete või eelduste päritolule.
 
 **Loogiline vorm:**
 
-* Esitatakse nõude päritolu.
-* Seetõttu on väide tõene/vale.
+Esitatakse väite päritolu.
+
+Seega on väide tõene/väär.
 
 **Näide 1:**
 
-> Lisale tehti lapsena ajupesu, et nad arvasid, et inimesed on üldiselt head.  Seetõttu ei ole inimesed üldiselt head.
+> Lisale tehti lapsena ajupesu, et ta arvaks, et inimesed on üldiselt head. Seega ei ole inimesed üldiselt head.
 
-**Selgitus:** See, et Lisa võidi lapsena ajupestud, ei oma tähtsust väite puhul, et inimesed on üldiselt head.
+**Selgitus:** Asjaolu, et Lisale võidi lapsena ajupesu teha, ei ole oluline väite suhtes, et inimesed on üldiselt head.
 
 **Näide 2:**
 
-> Ta sündis katoliiklastest vanematele ja kasvas katoliiklasena kuni ametisse kinnitamiseni 8. klassis.  Seetõttu soovib ta kindlasti kaitsta mõningaid katoliku traditsioone ja seetõttu ei saa teda tõsiselt võtta.
+> Ta sündis katoliiklastest vanemate perre ja kasvatati katoliiklasena kuni leerini 8. klassis. Seega tahab ta paratamatult mõnda katoliku traditsiooni kaitsta ja teda ei saa seetõttu tõsiselt võtta.
 
-**Selgitus:** Pean siinkohal silmas iseennast.  Kuigi mu kasvatus oli katoliiklane ja ma olen end juba ammu katoliiklaseks pidanud, pole see minu katoliikluse kaitsmise seisukohast oluline – näiteks asjaolu, et paljud kohalikud kirikud keskenduvad kogukonna abistamisele heategevuse kaudu.  Kui ma esitan argumendi millegi katoliikliku kaitsmiseks, tuleks seda argumenti hinnata argumendi enda, mitte argumendi esitaja ajaloo või selle põhjal, kuidas ma väiteid õigeks või valeks pidasin.
+**Selgitus:** Pean siin silmas iseennast. Kuigi mu kasvatus oli katoliiklik ja ma ei ole end juba ammu katoliiklaseks pidanud, ei ole see oluline ühegi minu katoliikluse kaitseks esitatud argumendi suhtes – näiteks selle fakti kohta, et paljud kohalikud kogudused keskenduvad tõepoolest kogukonna aitamisele heategevuse kaudu. Kui esitan argumendi millegi katoliikliku kaitseks, tuleks argumenti hinnata argumendi enda põhjal, mitte argumendi esitaja tausta põhjal või selle põhjal, kuidas ma jõudsin väiteid tõeseks või vääraks pidama.
 
-**Erand:** Mõnikord on väite päritolu oluline väite tõesuse seisukohast.
+**Erand:** Mõnikord on väite päritolu väite tõesuse seisukohast oluline.
 
-Ma usun kapikoletistesse, sest mu suur õde ütles mulle, et kui ma ei tee seda, mida ta mulle ütleb, siis kapikoletised söövad mu ära.
+Ma usun kapikolle, sest mu suur õde ütles mulle, et kui ma ei tee kõike, mida ta käsib, söövad kapikollid mu ära.
 
-**Nipp:** Pidage meeles, et allika arvestamine on sageli kasulik heuristika, et kiiresti hinnata, kas väide on tõenäoliselt tõene või mitte, kuid väite tagasilükkamine või selle tõeseks tunnistamine allika põhjal on ekslik.
+**Nipp:** Pea meeles, et allika arvestamine on sageli kasulik rusikareegel, et kiiresti hinnata, kas väide on tõenäoliselt tõene või mitte, kuid väite tagasilükkamine või tõesena omaksvõtmine allika põhjal on eksitus.
 
 **Viited:**
 - Engel, S. M., Soldan, A., & Durand, K. (2007). *The Study of Philosophy*. Rowman & Littlefield.
-

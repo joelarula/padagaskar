@@ -1,0 +1,20 @@
+{
+  "file": "mitmese-vordluse-eksitus.md",
+  "replaces": "mitme-vordluse-eksitus.md",
+  "title": "Mitmese võrdluse eksitus",
+  "aka": [],
+  "description": "Väide, et ootamatud trendid, mis tekivad suure muutujate arvuga andmestikus puhtalt juhuslikult, on tähenduslikud.\n\nInduktiivsete argumentide puhul on alati võimalus, et järeldus võib olla väär hoolimata eelduste tõesusest. Seda nimetatakse sageli „usaldusnivooks“. Igas uuringus või küsitluses on usaldusnivoo alla 100%. Kui usaldusnivoo on 95%, on ühel 20-st sarnasest uuringust väär järeldus. Kui teed mitu võrdlust (kas samas uuringus või võrreldes mitut uuringut), näiteks 20 või rohkem, kus usaldusnivoo on 95%, saad tõenäoliselt väära järelduse. Eksituseks muutub see siis, kui seda väära järeldust peetakse oluliseks, mitte statistiliseks tõenäosuseks.\n\nSellest eksitusest saab üle õigete testimismeetodite ja -protseduuridega, mis jäävad väljapoole selle raamatu ulatust.",
+  "logical_form": "N uuringust andis A tulemuse X ja B tulemuse Y.\n\nHomsed pealkirjad kuulutavad: „Uuringud näitavad Y-it“.\n\nUuringu olulisuse nivoo oli X.\n\nUuringus võrreldi mitut muutujat, kuni leiti mingi oluline tulemus.",
+  "examples": [
+    {
+      "example": "Tehti 100 sõltumatut uuringut, milles võrreldi mobiiltelefoni kasutajate ja mittekasutajate ajukasvajate esinemissagedust.\n\n90 testi ei näidanud sageduste vahel olulist erinevust.\n\n5 testi näitasid, et mobiiltelefoni kasutajatel on enam kui kaks korda suurem tõenäosus kasvaja tekkeks kui mobiiltelefoni mittekasutajatel.\n\n5 testi näitasid, et mobiiltelefoni kasutajatel on poole väiksem tõenäosus kasvaja tekkeks kui mobiiltelefoni mittekasutajatel.\n\nFunTel Mobile'i uus reklaam: „Uuringud näitavad: mobiiltelefoni kasutajatel on poole väiksem tõenäosus ajukasvaja tekkeks!“",
+      "explanation": "Kuna tegime mitu testi ehk võrdlesime mitut rühma, saame statistiliselt tõenäoliselt tulemusi, mis jäävad vastuvõetava veapiiri sisse. Neid tuleb käsitleda anomaaliatena ja kõrvale jätta või edasi testida, kuid mitte pidada tähenduslikuks, eirates samal ajal teisi tulemusi."
+    },
+    {
+      "example": "Oma uuringus vaatlesime 100 inimest, kes laulsid vahetult enne magamaminekut, ja 100 inimest, kes ei laulnud. Leidsime järgmist: üle 90% laulnud inimestest magasid selili ja vaid 10% kõhuli või külili. Võrdluseks: neist, kes ei laulnud, magas 50% selili ja 50% kõhuli või külili. Seega on laulmisel midagi pistmist magamisasendiga.",
+      "explanation": "See uuring jättis teatamata, et kahe rühma vahel tehti üle 500 võrdluse kõige kohta alates une kvaliteedist kuni selleni, mida nad järgmisel päeval hommikuks sõid. Kõigist võrdlustest olid enamik tähenduseta ja jäeti seetõttu kõrvale – kuid nagu statistika ja tõenäosuse seaduste kohaselt oodata, esines mõningaid anomaaliaid, millest magamisasend oli kõige dramaatilisem."
+    }
+  ],
+  "exceptions": "Ainult nõuetekohane testimine ja tulemuste täpne esitamine viiks mitteeksitavate järeldusteni.\n\n**Lõbus fakt:** 23 juhuslikust inimesest koosnevas rühmas on tõenäolisem kui mitte, et vähemalt kahel rühma liikmel on sama sünnipäev. Seda nimetatakse *sünnipäevaparadoksiks* ja see on klassikaline *mitmese võrdluse eksituse* näide.",
+  "tips": ""
+}

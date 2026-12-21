@@ -1,0 +1,24 @@
+{
+  "file": "faktivastane-hupotees.md",
+  "replaces": "faktile-vastandlik-hupotees.md",
+  "title": "Faktivastane hüpotees",
+  "aka": [
+    "kontrafaktiline eksitus",
+    "spekulatiivne eksitus",
+    "„mis oleks, kui“ eksitus"
+  ],
+  "description": "Halvasti toetatud väite esitamine selle kohta, mis oleks võinud minevikus või tulevikus juhtuda, kui (hüpoteetiline osa) asjaolud või tingimused oleksid olnud teistsugused. Eksitus hõlmab ka tulevaste hüpoteetiliste olukordade käsitlemist faktidena.",
+  "logical_form": "Kui sündmus X oleks toimunud, oleks toimunud sündmus Y (ainult spekulatsiooni põhjal).",
+  "examples": [
+    {
+      "example": "Kui sa oleksid kohe pärast keskkooli läinud CD-mängijate parandamise kursusele, läheks sul praegu hästi ja sul oleks tasuv töö.",
+      "explanation": "See on parimal juhul spekulatsioon, mis ei põhine tõenditel ja on *[falsifitseerimatu](https://www.logicallyfallacious.com/logicalfallacies/Unfalsifiability)*. On palju märksa kasulikumate oskustega inimesi, kes on töötud, ja palju „tasuvalt“ töötavaid inimesi, kellel ei lähe sugugi hästi. Pealegi on võib-olla CD-parandajate tunnistusega inimestel tasuv töö… McDonald'sis."
+    },
+    {
+      "example": "John, kui sa oleksid sagedamini duši all käinud, käiksid sa ikka veel Tinaga.",
+      "explanation": "Faktina esitatud mineviku hüpoteesid on enamasti vaid üks paljudest võimalikest tulemustest. Selliseid väiteid tehes ei saa tõenäosusi eirata. Võib-olla meeldib Tinale meesterahva higi lõhn. Võib-olla oleks Tina eelistanud Renaldot Johnile ikkagi, sõltumata Johni isiklikust hügieenist, Renaldo tohutu intellekti tõttu."
+    }
+  ],
+  "exceptions": "Kas-või-olukordades saab üldisi ennustusi ilmselgelt teha ilma eksituseta:\n\n*Kui mündiviskel poleks tulnud kull, oleks tulnud kiri.*\n\n**Lõbus fakt:** Kohe pärast ülikooli, turunduse kraadiga, töötasin Olive Gardenis (itaaliapärane poolkiirtoiduketi restoran siin USA-s). Võib-olla oleksin pidanud kohe pärast keskkooli valima CD-parandamise ja säästma 120 000 dollarit. Olen üsna kindel, et Olive Garden oleks mind ikkagi tööle võtnud.",
+  "tips": ""
+}

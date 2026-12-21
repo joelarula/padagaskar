@@ -1,0 +1,22 @@
+{
+  "file": "jonnakuse-eksitus.md",
+  "title": "Jonnakuse eksitus",
+  "aka": [
+    "kangekaelsusega argumenteerimine",
+    "võitmatu teadmatuse eksitus"
+  ],
+  "description": "See on keeldumine aktsepteerimast hästi tõestatud argumenti ühel paljudest kangekaelsusega seotud põhjustest. See võib olla ka keeldumine vaielda väite üle, mida inimene ise toetab.",
+  "logical_form": "Argument X on hästi põhjendatud.\n\nIsikul 1 ei ole argumendile vastuväiteid peale lihtsalt järelduse aktsepteerimisest keeldumise.\n\nSeega ei ole argument X tõene.",
+  "examples": [
+    {
+      "example": "Isa: Sa oled matemaatikas läbikukkumas sellest ajast, kui viisid Xboxi oma tuppa. Sellest ajast oled mänginud videomänge vähemalt 6 tundi päevas. Enne seda said sa järjekindlalt viisi ja nelju. Kas sa ei arva, et videomängud on siin tegelik probleem?\n\nBlake: Ei.",
+      "explanation": "Blake ei esita isa hästi sõnastatud argumendi tagasilükkamiseks ühtegi vastuargumenti ega põhjendust. Ta on lihtsalt kangekaelne."
+    },
+    {
+      "example": "Cathy: Ma vihkan kõike Michelle Obama juures!\n\nJorge: Kas sa vihkad seda, et ta algatas laste ülekaalulisuse vähendamiseks riikliku kampaania „Let's Move!“?\n\nCathy: Jah.\n\nJorge: Kas sa vihkad seda, et ta algatas koos dr Jill Bideniga riikliku veteranide kampaania „Joining Forces“?\n\nCathy: Jah.\n\nJorge: Kas sa vihkad seda, et ta sõitis nädalaks Aafrikasse, et keskenduda noorte juhtimisoskustele, haridusele, tervisele ja heaolule?\n\nCathy: Jah.\n\nJorge: Kas sa vihkad seda, et ta algatas riikliku kõrghariduse algatuse „Reach Higher“?\n\nCathy: Jah.\n\nJorge: Kas sa vihkad seda, et ta algatas tüdrukute haridusele keskenduva ülemaailmse kampaania „Let Girls Learn“?\n\nCathy: Jah.\n\nJorge: Kas sa vihkad tema hästi treenitud triitsepseid ja biitsepseid?\n\nCathy: Jah, eriti neid!",
+      "explanation": "Ebamõistlikud inimesed kipuvad mõtlema mustvalgelt ja on pühendunud ideoloogilisele seisukohale mis tahes hinnaga – ka mõistuse hinnaga. Cathy on üks neist inimestest."
+    }
+  ],
+  "exceptions": "Ära aja segi soovimatust arutellu astuda jonnakuse eksitusega.\n\n*Tänavajutlustaja (möödujale, kelle T-särgil on kiri „Tänu Jumalale, et olen ateist!“): Sa põled põrgus!*\n\n*Naine: (kõnnib edasi)*\n\n*Tänavajutlustaja: (tsiteerib meeletult oma väidet toetavaid piiblisalme)*\n\n*Naine: Jah, ma ei usu.*\n\n*Tänavajutlustaja: (karjub piiblisalme üha valjemini, kui naine kaugeneb, püüdes temaga sammu pidada)*\n\n*Naine: Ma ei usu seda, vabandust! Muide, sa astusid just koerajunni sisse.*\n\nSelles näites ei osale naine arutelus siiralt. Tal ei pruugi olla huvi ega aega või näeb ta lihtsalt Piibli kasutamist Piibli väidete toetamiseks *[ringarutlusena](https://www.logicallyfallacious.com/logicalfallacies/Circular-Reasoning)* ega pea tänavajutlustajat väärikaks vestluskaaslaseks.",
+  "tips": "Meeldetuletuseks: väldi absoluutseid väiteid. Selle asemel et öelda, et „vihkad kõike“ kellegi juures, ütle midagi sellist nagu: „seal ei ole palju, mis mulle meeldiks…“"
+}

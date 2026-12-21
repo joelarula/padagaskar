@@ -5,7 +5,7 @@
   "also_known_as": [
     "vacuous argument"
   ],
-  "description": "",
+  "description": "An argument or position is self-sealing if and only if no evidence can be brought against it no matter what.",
   "logical_form": "*Claim X is made.*\n*Reason Y is given for claim X.*\n*Reason Y can not possibly be refuted.*",
   "examples": [
     {

@@ -1,0 +1,19 @@
+{
+  "file": "kiire-kone-eksitus.md",
+  "title": "Kiire kõne eksitus",
+  "aka": [],
+  "description": "Kui kiiret rääkimist nähakse intelligentsuse ja/või oma argumendi tõesuses kindel olemise märgina ning seega tõendina argumendi enda tõesuse kohta.",
+  "logical_form": "Isiku 1 järgi on Y tõene.\n\nIsik 1 räägib väga kiiresti.\n\nSeega on Y tõene.",
+  "examples": [
+    {
+      "example": "(lugeda äärmiselt kiiresti)\n\nKäesolevaga kinnitan, et on kristallselge, et on olemas ainult üks tõeline Jumal, küsimusteta, reservatsioonideta, kõhklemata võin ma seda öelda, sest ma tean tõde ja olen siin, et seda teiega jagada. Kiidetud olgu Allah!",
+      "explanation": "Ülaltoodud väites ei ole absoluutselt mingeid tõendeid ja kui sa loed seda kiiresti ja selgelt, veenad sa rohkem inimesi, kui loeksid seda nagu mõni „Beverly Hillsi maamatsidest“ tegelane. Kui sinu kavatsus oli veenda teisi, andmata neile aega öeldut töödelda, oleksid sa selles eksitavas taktikas süüdi."
+    },
+    {
+      "example": "(sama näide – lugeda äärmiselt kiiresti)\n\nKäesolevaga kinnitan, et on kristallselge, et on olemas ainult üks tõeline Jumal, küsimusteta, reservatsioonideta, kõhklemata võin ma seda öelda, sest ma tean tõde ja olen siin, et seda teiega jagada. Kiidetud olgu Allah!",
+      "explanation": "Seekord, kui sina argumendi hindajana lased argumendi esitamise kiirel tempol olla väite tõendiks, paned eksituse toime sina. Võib-olla kõlab argumenteerija enesekindlalt ja võib-olla on sul piinlik paluda tal argumenti korrata või aeglasemalt rääkida; seetõttu sa lihtsalt aktsepteerid seda. Igal juhul on see ekslik arutlus."
+    }
+  ],
+  "exceptions": "Loomult kiiretel rääkijatel ei ole tõenäoliselt kavatsust petta ja kui sa teadlikult ei anna loomult kiire rääkija väidetele põhjendamatut kaalu, ei ole eksitust toime pandud.",
+  "tips": "Tööta oma kõnetempo kallal kui osa oma esinemisest. See peaks olema just piisavalt aeglane, et sa ei kaotaks kuulajaid, ja mitte aeglasem, kui sa just dramaatilist efekti ei taotle."
+}

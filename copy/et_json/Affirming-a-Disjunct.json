@@ -1,0 +1,28 @@
+{
+  "file": "kas-see-voi-teine-eksitus.md",
+  "title": "„Kas see või teine“ eksitus",
+  "aka": [
+    "alternatiivse disjunkti eksitus",
+    "väär välistav disjunkt",
+    "ühe disjunkti jaatamine",
+    "alternatiivse süllogismi eksitus",
+    "alternatiivi kinnitamine",
+    "ebakorrektne disjunktiivne süllogism",
+    "disjunktiivse süllogismi eksitus"
+  ],
+  "description": "Väär eeldus, et kui esitatakse „kas/või“ võimalus ja üks valikutest on tõene, peab teine olema väär. See juhtub siis, kui „või“ ei ole selgesõnaliselt määratletud kui *välistav*.\n\nSee eksitus sarnaneb *[põhjendamatu kontrasti](https://www.logicallyfallacious.com/logicalfallacies/Unwarranted-Contrast)* eksitusega.",
+  "logical_form": "P või Q.\n\nP.\n\nSeega mitte Q.\n\nP või Q.\n\nQ.\n\nSeega mitte P.",
+  "examples": [
+    {
+      "example": "Ma ei suuda lõpetada nende šokolaadide söömist. Ma kas armastan väga šokolaadi või mul puudub tõsiselt tahtejõud. Ma tean, et ma armastan väga šokolaadi; seega ei saa mul tahtejõud puududa.",
+      "explanation": "Jättes kõrvale võimaliku *[väära dilemma](https://www.logicallyfallacious.com/logicalfallacies/False-Dilemma)*, ei välista tõsiasi, et inimene armastab väga šokolaadi, automaatselt teist võimalust – tahtejõu puudumist."
+    },
+    {
+      "example": "Ma lähen magama või vaatan telerit. Ma olen kurnatud, nii et lähen magama; seega ei saa ma telerit vaadata.",
+      "explanation": "On loogiliselt ja füüsiliselt võimalik minna magama ja vaadata samal ajal telerit – ma tean seda kindlalt, sest teen seda peaaegu igal õhtul. „Või“ ei välista loogiliselt valimata jäänud võimalust."
+    }
+  ],
+  "exceptions": "Kui valikud *on* üksteist välistavad (kas paratamatult või sõnaga „kas… või“ välja öeldud), saab järeldada, et teine valik peab olema väär. Jällegi eeldame, et üks meile antud valikutest esindab tõde.\n\nTäna on kas esmaspäev või pühapäev. Täna on esmaspäev. Seega ei ole täna pühapäev.\n\nFormaalses loogikas nimetatakse ülaltoodut *kehtivaks disjunktiivseks süllogismiks*.\n\nKui mõtled: „Aga kui räägime kahest erinevast ajavööndist, võib olla korraga esmaspäev ja pühapäev“, siis anna endale nutikuse eest kolm punkti ja seejärel lahuta neli punkti selle eest, et jätsid eksituse mõtte täiesti kahe silma vahele.",
+  "tips": "",
+  "local_notes": "Mõisted:\n\n- **Disjunktsioon:** „kas/või“-vormis väide, mis on tõene, kui üks või mõlemad selle osadest on tõesed.\n- **Disjunkt:** disjunktsiooni üks osa.\n\nKui keegi väidab, et kuna üks selgitus on tõene, peab teine olema väär, küsi endalt: „Kas on võimalik, et mõlemad on õiged?“"
+}

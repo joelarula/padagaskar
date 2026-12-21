@@ -1,0 +1,25 @@
+{
+  "file": "meelitamise-eksitus.md",
+  "title": "Meelitamise eksitus",
+  "aka": [
+    "õunte poleerimine",
+    "rataste määrimine",
+    "lipitsemine",
+    "uhkusele viitamine / argumentum ad superbiam",
+    "edevusele viitamine"
+  ],
+  "description": "Kui püütakse võita argumendile toetust mitte argumendi tugevuse, vaid meelituste abil nende suhtes, kellelt soovid oma argumendi aktsepteerimist. See eksitus on sageli põhjus, miks inimesed petetakse tegema midagi, mida nad tegelikult teha ei taha.",
+  "logical_form": "X on tõene.\n\n(siia tuleb meelitus)\n\nSeega on X tõene.",
+  "examples": [
+    {
+      "example": "Just sina peaksid kindlasti nõud ära pesema – sa oled selles lihtsalt nii osav!",
+      "explanation": "Sa võid olla nõudepesus suurepärane, kuid see fakt iseenesest ei ole piisav põhjus, miks just sina peaksid nõud pesema. Kas see töö vajab sinusugust nõudepesu meistrit või on see mõttetu töö, millega saab igaüks suurepäraselt hakkama?"
+    },
+    {
+      "example": "Müügimees: Te peaksite kindlasti selle auto ostma. Te näete selles nii hea välja – roolis paistate vähemalt kümme aastat noorem.\n\nTamera: Ma võtan selle!",
+      "explanation": "Märkus, et auto tõttu paistab ostja kümme aastat noorem, on ilmne meelitus, mitte fakt. See ei kvalifitseeru sellise ostu tegemise kehtivaks põhjuseks."
+    }
+  ],
+  "exceptions": "Siiras kiitus ei ole meelitus ja seda hinnatakse kõikjal. Kuid ka siiras kiitus mõistuse asemel argumendis on eksitus, välja arvatud juhul, kui argument on siira kiitusega otseselt seotud.\n\nSa oled vapustavalt ilus tüdruk – sa peaksid olema modell.\n\n**Lõbus fakt:** Meelitusega võid kuhugi jõuda, kuid tavaliselt on see koht, kus sa olla ei taha.",
+  "tips": ""
+}

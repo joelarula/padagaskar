@@ -1,0 +1,22 @@
+{
+  "file": "kontekstist-valjarebimine.md",
+  "title": "Kontekstist väljarebimine",
+  "aka": [
+    "kontekstist välja tsiteerimise eksitus",
+    "kontekstist välja tsiteerimine"
+  ],
+  "description": "Lõigu eemaldamine seda ümbritsevast materjalist viisil, mis moonutab selle kavandatud tähendust.",
+  "logical_form": "Argumendil X on kontekstis tähendus 1.\n\nArgumendil X on kontekstist välja võetuna tähendus 2.\n\nSeega väidetakse, et tähendus 2 on õige.",
+  "examples": [
+    {
+      "example": "David: Kas sa suudad uskuda, et president ütles: „paksud inimesed on luuserid“?\n\nSam: Kust sa seda kuulsid?\n\nDavid: Lugesin seda BrightBert Newsi pealkirjast.\n\nSam: Tegelikult ütles ta: „Inimesed, kes ütlevad „paksud inimesed on luuserid“, ei ole mitte ainult julmad, vaid nad ka eksivad ja on irratsionaalsed.“",
+      "explanation": "David langes *klikimeelitise* õnge – võte, mida meedia kasutab, et panna inimesi oma linkidele klikkima või oma artiklit arutama. Ta ei vaevunud uurima konteksti, millest tsitaat võeti, ja levitas valet edasi."
+    },
+    {
+      "example": "Trisha: Intervjuus tunnistas sinu kandidaat, et ta oli varas!\n\nDerek: Tegelikult ütles ta, et kolmeaastasena varastas ta poest pulgakommi ja tundis end nii süüdi, et ei varastanud enam kunagi midagi.",
+      "explanation": "Trishal õnnestus väänata kandidaadi lugu, mis näitas kandidaadi tugevat moraalset iseloomu, looks, kus ta on kurjategija. Ilmselgelt on kontekst oluline."
+    }
+  ],
+  "exceptions": "Inimesed kasutavad sageli väljendit „sa võtad seda kontekstist välja“, et pehmendada midagi, mida oleks muidu raske alla neelata, kuid nad ei suuda piisavalt selgitada, kuidas sel mõnes muus kontekstis mõte on.",
+  "tips": "Suurepärane vastus väitele „sa võtad seda kontekstist välja“ on: „palun selgita seda mulle kontekstis.“ Kui nad ei suuda või ei taha, ei tee kontekst argumenti tõenäoliselt sugugi vastuvõetavamaks."
+}

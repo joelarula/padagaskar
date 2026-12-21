@@ -6,8 +6,13 @@
     "moral fallacy"
   ],
   "description": "When the conclusion expresses what is, based only on what one believes ought to be, or what isn’t is based on what one believes ought not to be.\n\nThis is the opposite of the *[naturalistic fallacy](https://www.logicallyfallacious.com/logicalfallacies/Naturalistic-Fallacy)*.\n\nIn his 1957 paper, Edward C. Moore defined the *moralistic fallacy* as the assertion that moral judgments are of a different order from factual judgements. Over the years, this concept has been simplified to deriving an “is” from an “ought.”",
-  "logical_form": "",
+  "logical_form": "X ought to be.\nTherefore, X is.\n\nX ought not to be.\n\nTherefore, X is not.",
   "examples": [
+    {
+      "number": 1,
+      "example": "Adultery, as well as philandering, is wrong.\n\nTherefore, we have no biological tendency for multiple sex partners.",
+      "explanation": "While, morally speaking, adultery and philandering may be wrong, this has no bearing on the biological aspect of the desire or need. In other words, what we shouldn’t do (according to moral norms), is not necessarily the same as what we are biologically influenced to do. Also note that moral judgments are more commonly stated as facts (e.g., “philandering is wrong”) than expressed as “oughts” (e.g., “philandering ought to be wrong”). This causes people to confuse the naturalistic and moralistic fallacies."
+    },
     {
       "number": 2,
       "example": "Being mean to others is wrong.\n\nTherefore, it cannot possibly be part of our nature.",

@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Biased-Sample-Fallacy"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Biased-Sample-Fallacy"
 loogikavea_nimi: "Viltune valim"
 ingliskeelne_nimi: "Biased Sample Fallacy"
 keel: "eesti"
@@ -7,35 +8,38 @@ keel: "eesti"
 
 # Viltune valim
 
-Loogikaviga, mis seisneb järelduse tegemises terve populatsiooni kohta valimi põhjal, mis on kallutatud või ebaesinduslik. See tekib siis, kui andmed kogutakse grupilt, mis ei peegelda populatsiooni tegelikku koosseisu, või kui valim on spetsiaalselt valitud soovitud tulemuse saavutamiseks.
+*Ingliskeelne nimetus: Biased Sample Fallacy*
 
-See erineb [ruttu tehtud üldistusest](ruttu-tehtud-yldistus.md) (hasty generalization) selle poolest, et viltuse valimi puhul on probleem valimi *koosseisus* (see on valitud valest kohast või grupist), samas kui ruttu tehtud üldistuse puhul on valim lihtsalt liiga *väike* (isegi kui see on juhuslik).
+**Kirjeldus:**
+Järelduse tegemine populatsiooni kohta valimi põhjal, mis on kallutatud või valitud nii, et populatsioon paistaks keskmiselt teistsugune, kui see tegelikult on.
 
-Tuntud ka kui: *kallutatud valim*, *ebaesinduslik valim*.
+See erineb *[kiirustatud üldistuse](kiirustav-uldistus.md)* eksitusest, kus kallutatud valim on spetsiaalselt valitud konkreetsest rühmast ning väike valim on lihtsalt juhuslik valim, kuid liiga väike, et saada täpset teavet.
 
-### Loogiline vorm
+**Loogiline vorm:**
 
 Populatsioonist P võetakse kallutatud valim S.
-Valimi S põhjal tehakse järeldus C terve populatsiooni P kohta.
 
-### Näide #1
-"Küsitlus 1000 Ameerika koduomaniku seas näitas, et 99%-l neist on kaks või enam autot, mille keskmine väärtus on 100 000 dollarit. Järelikult on ameeriklased väga rikkad."
+S-i põhjal tehakse populatsiooni P kohta järeldus C.
 
-**Selgitus:** Kui see küsitlus viidi läbi Beverly Hillsis, siis on see ebaesinduslik terve USA suhtes. Kui sama küsitlus tehtaks Detroidis, oleksid tulemused sootuks teistsugused. On ekslik teha järeldusi kogu riigi elanikkonna kohta, tuginedes ainult ühele jõukale piirkonnale ja ainult koduomanikele.
+**Näide 1:**
 
-### Näide #2
-"Pastor Pete: Inimesed pöörduvad kõikjal Jumala poole! Üheksal inimesel kümnest, keda ma küsitlesin, on isiklik suhe Jeesuse Kristusega.
-Fred: Kus sa neid inimesi küsitlesid?
-Pastor Pete: Oma kirikus."
+> 1000 Ameerika koduomaniku küsitluse põhjal on 99%-l vastanutest kaks või rohkem autot, mille väärtus on keskmiselt 100 000 dollarit tükk. Seega on ameeriklased väga jõukad.
 
-**Selgitus:** Pastor Pete on teinud järelduse inimeste usuliste veendumuste kohta "kõikjal", tuginedes ainult oma koguduse liikmetele. See on sama nagu teha järeldus, et kogu maailmale meeldib võõraste ees alasti tantsida, küsitledes selleks rühma stripiklubi töötajaid.
+**Selgitus:** Kus need koduomanikud elasid? Beverly Hillsis, Californias. Kui sama küsitlus oleks tehtud Detroidis, oleksid tulemused üsna teistsugused. On eksitav võtta omaks järeldus Ameerika elanikkonna kohta üldiselt, tuginedes mitte ainult geograafilisele valimile, vaid ka asjaolule, et küsitleti ainult koduomanikke.
 
-### Erand
-See, mis täpselt on "kallutatud", võib teatud juhtudel olla subjektiivne, kuid enamik kallutatud valimi juhtumeid on andmete analüüsimisel väga selgesti tuvastatavad.
+**Näide 2:**
 
-### Nõuanne
-Ole statistika ja küsitluste suhtes alati ettevaatlik. Uuri alati andmete allikat ja seda, kuidas valim moodustati. Väga sageli peidab end statistiliste väidete taga mingit liiki kallutatus, mis muudab järelduse kehtetuks.
+> Pastor Pete: Inimesed pöörduvad kõikjal Jumala poole! 9 inimest 10-st, keda ma küsitlesin, ütlesid, et neil on isiklik suhe Jeesus Kristusega.
+>
+> Fred: Kust sa need küsitletud inimesed leidsid?
+>
+> Pastor Pete: Oma kirikust.
+
+**Selgitus:** Pastor Pete on teinud järelduse inimeste usuliste veendumuste kohta „kõikjal“, tuginedes inimestele, keda ta küsitles oma kirikus. See on sama, mis järeldada pärast striptiisitantsijate rühma küsitlemist, et maailmale meeldib võõraste ees alasti tantsida.
+
+**Erand:** See, mis täpselt on „kallutatud“, on subjektiivne, kuid mõned kalded on väga selged.
+
+**Nipp:** Ole statistika suhtes väga ettevaatlik. Vaata statistika aluseks olnud uuringute allikat ja üksikasju. Väga sageli leiad mingisuguse kalde.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Biased Sample Fallacy." https://www.logicallyfallacious.com/logicalfallacies/Biased-Sample-Fallacy
+- Halverson, W. H. (1984). *A Concise Logic*. McGraw-Hill Higher Education.

@@ -1,0 +1,19 @@
+{
+  "file": "usule-viitamise-eksitus.md",
+  "title": "Usule viitamise eksitus",
+  "aka": [],
+  "description": "See on argumendis mõistusest loobumine ja üleskutse usule, tavaliselt siis, kui mõistus viib selgelt argumendi järelduse ümberlükkamiseni. See on väide, et argumendi mõistmiseks peab olema (õiget tüüpi) usk.\n\nIsegi argumendid, mis toetuvad tugevalt mõistusele, kuid nõuavad lõppkokkuvõttes usku, loobuvad mõistusest.",
+  "logical_form": "X on tõene.\n\nKui sul on usku, näed sa seda.",
+  "examples": [
+    {
+      "example": "Jimmie: Joseph Smith, see läbinisti ameerika prohvet, oli blondide juuste ja siniste silmadega Jumala hääl.\n\nHollie: Mis tõendid sul selle kohta on?\n\nJimmie: Mul pole tõendeid vaja – mul on vaja ainult *usku*.",
+      "explanation": "Mõned usuvad, et on asju, mis on väljaspool mõistust ja loogikat. Olgu pealegi, kuid hetkel, mil me selle omaks võtame, ilma ühegi objektiivse meetodita, mis ütleks, mis on väljaspool mõistust ja miks, *on kõik lubatud* – kõike saab ära seletada, ilma et peaks midagi selgitama."
+    },
+    {
+      "example": "Tom: Kas sa teadsid, et hinged („teetanid“) kehastuvad uuesti ja on elanud teistel planeetidel enne Maal elamist ning et Xenu oli Galaktilise Konföderatsiooni türannist valitseja?\n\nMike: Ei, ma ei teadnud seda. Kust sa seda tead?\n\nTom: Ma tean seda oma *usu* kaudu. Kas sa arvad, et kõike saab teada ainult teaduse abil? Sinu usk on nõrk, mu sõber.",
+      "explanation": "Peaks olema ilmne, et siin ei kasutata mõistust ja loogikat, vaid „usku“. Kuigi Tomil võib õigus olla, ei esitata ikkagi ühtegi kehtivat põhjust. Probleem tekib ka *usule viitamise* ebamäärasusest. Tomi vastusega saab vastata praktiliselt igale mõeldavale küsimusele, kuid tegelikult on vastus kõrvalepõige.\n\nPüha Bingo: Sa pead mu jalgu masseerima.\n\nTina: Miks?\n\nPüha Bingo: Mu laps, sa näed seda vastust selgelt vaid usu silmade läbi."
+    }
+  ],
+  "exceptions": "Erandeid pole – *usule viitamine* on alati eksitus, kui seda kasutatakse järelduse õigustamiseks mõistuse puudumisel.",
+  "tips": "Ateistide ja teistide vaidlus taandub sageli usu mõistele, mõnikord alles pärast mitut tundi. Sageli on hea mõte alustada küsimusega: „Kas usk on usaldusväärne meetod asjade teadmiseks?“"
+}

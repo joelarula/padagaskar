@@ -4,8 +4,19 @@
   "latin_name": "",
   "also_known_as": [],
   "description": "A formal fallacy in which the first premise states that at least one of the two *conjuncts* (antecedent and consequent) is false and concludes that the other conjunct must be true.",
-  "logical_form": "",
-  "examples": [],
+  "logical_form": "Not both P and Q.\n\nNot P.\n\nTherefore, Q.\n\nNot both P and Q.\n\nNot Q.\n\nTherefore, P.",
+  "examples": [
+    {
+      "number": 1,
+      "example": "I am not both a moron and an idiot.\n\nI am not a moron.\n\nTherefore, I am an idiot.",
+      "explanation": "I might be an idiot, but the truth of both premises does not guarantee that I am; therefore, this argument is invalid -- technically, the form of this formal argument is invalid.  Being “not both” a moron and an idiot, only means that if I am not one of the two, I am simply not one of the two -- we cannot logically conclude that I am the other."
+    },
+    {
+      "number": 2,
+      "example": "I am not both a Christian and a Satanist.\n\nI am not a Satanist.\n\nTherefore, I am a Christian.",
+      "explanation": "The truth of both premises does not guarantee that I am a Christian; therefore, this argument is invalid -- the form of this formal argument is invalid.  Being “not both” a Satanist and a Christian, only means that if I am not one of the two, I am simply not one of the two -- we cannot logically conclude that I am the other."
+    }
+  ],
   "exceptions": "No exceptions.\n\n**Fun Fact:** Atheists don’t eat babies.",
   "tips": "",
   "references": [

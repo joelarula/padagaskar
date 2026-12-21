@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Alleged-Certainty"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Alleged-Certainty"
 loogikavea_nimi: "Kindluse teesklus"
 ingliskeelne_nimi: "Alleged Certainty"
 keel: "eesti"
@@ -7,45 +8,50 @@ keel: "eesti"
 
 # Kindluse teesklus
 
-Väite või järelduse esitamine kindla tõena ilma tõendite või põhjendusteta, kasutades sõnastust, mis jätab mulje, et tegemist on vaieldamatu faktiga.
+(tuntud ka kui: järelduse eeldamine)
 
-Seda loogikaviga kasutatakse sageli selleks, et vältida sisulist arutelu või küsimusi, eeldades, et auditoorium nõustub väitega pelgalt selle "ilmselguse" tõttu.
+*Ingliskeelsed nimetused: Alleged Certainty, assuming the conclusion*
 
-Tuntud ka kui: *järelduse eeldamine*, *kõik ju teavad* eksitus.
+**Kirjeldus:**
+Järelduse väitmine ilma tõendite või eeldusteta, kasutades väidet, mis jätab mulje, et järeldus on kindel, kuigi tegelikult see seda ei ole.
 
-### Tüüpilised väljendid
-- "Kõik ju teavad, et..."
-- "On ilmselge, et..."
-- "Pole mingit kahtlust, et..."
-- "Keegi ei vaidle vastu sellele, et..."
-- "See on üldteada tõde, et..."
+**Loogiline vorm:**
 
-### Loogiline vorm
+Kõik teavad, et X on tõene.
 
-Kõik teavad (või on ilmselge), et väide X on tõene.
-Seega on väide X tõene.
+Seega on X tõene.
 
-### Näide #1
-"Inimesed kõikjal maailmas mõistavad vajadust aidata nälga jäävaid lapsi."
+**Näide 1:**
 
-**Selgitus:** Kuigi see võib tunduda rääkijale ja paljudele kuulajatele "terve mõistusena", on tegelikkuses palju inimesi, kes ei jaga seda vaadet või eelistavad teistsuguseid lahendusi. Väide, et "kõik mõistavad", väldib vajadust selgitada, *miks* ja *kuidas* abi andmine peaks toimuma.
+> Inimesed kõikjal tunnistavad vajadust aidata maailma nälgivaid lapsi.
 
-### Näide #2
-"Kõik teavad, et ilma meie kultuurile omase religioonita oleksime me kõik nagu eksinud lambad."
+**Selgitus:** Tegelikult ei tunnista inimesed kõikjal seda. See võib tunduda terve mõistusena neile, kes väite esitavad, ja paljudele, kes väidet kuulevad, kuid sellel maal on palju inimesi, kes seda vaadet ei jaga ja keda tuleb kõigepealt veenda.
 
-**Selgitus:** See ei ole universaalne teadmine. Inimesed, kes ei kuulu samasse kultuuriruumi, ei pruugi seda tõena aktsepteerida. Rääkija eeldab, et tema ringkonna tõed on universaalsed tõed.
+**Näide 2:**
 
-### Näide #3
-"Pole mingit küsimust, et see poliitik on täielik idioot."
+> Kõik teavad, et ilma meie kultuuri religioonita oleksime kõik nagu eksinud lambad.
 
-**Selgitus:** Selle asemel, et tuua tõendeid poliitiku ebakompetentsuse kohta, asendab rääkija tõendid "kindluse teesklusega" (nt "pole küsimustki"). See takistab sisulist analüüsi ja surub peale emotsionaalset hinnangut kui fakti.
+**Selgitus:** Kõik ei tea seda. Mõnikord, kui sa oma sotsiaalsest või kultuurilisest ruumist välja ei astu, võib tunduda, et see, mida sa universaalsete tõdedena aktsepteerid, on lihtsalt tõed sinu enda sotsiaalses või kultuurilises ruumis. Ära eelda universaalseid tõdesid.
 
-### Erand
-Fakte, mida oleks absurdne eitada, võib eeldada ühise teadmisena (nt "Me kõik teame, et ilma veeta me ellu ei jää"), kuid ka sel juhul peab rääkija olema valmis oma väidet tõenditega toetama, kui keegi peaks seda siiski vaidlustama.
+**Näide 3:**
 
-### Nõuanne
-Püüa oma kõnes asendada sõna "kindel" fraasidega nagu "väga tõenäoline" või "olen üsna veendunud, et...". See jätab ruumi ratsionaalsele arutelule ja vähendab loogikavea tegemise ohtu.
+> Pole mingit küsimust, et meie president on suur idioot.
+
+**Selgitus:** Ükskõik kui ahvatlev võib sellise väite tõesena aktsepteerimine mõne jaoks olla, tuleb seda tunnistada eksitusena, mis see on. Lihtsalt öelda „meie president on suur idioot“ ja seejärel seda väidet tõenditega toetada on väga erinev tõendite asendamisest kindlust väljendava väitega (st „pole mingit küsimust, et…“).
+
+**Erand:** Fakte, mille eeldamata jätmine tunduks rumal, võib eeldada – kuid inimene peaks olema valmis eeldust toetama, ükskõik kui kindel ta ka poleks.
+
+Me kõik teame, et ilma veeta ei jää me ellu.
+
+**Nipp:** Asenda oma elus sõna „kindel“ väljenditega „väga tõenäoline“ või „väga veendunud“.
+
+**Lisa (Eesti):** Tüüpilised väljendid:
+
+- „Kõik ju teavad, et…“
+- „On ilmselge, et…“
+- „Pole mingit kahtlust, et…“
+- „Keegi ei vaidle vastu sellele, et…“
+- „See on üldteada tõde, et…“
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Alleged Certainty." https://www.logicallyfallacious.com/logicalfallacies/Alleged-Certainty
+- Yoos, G. E. (2007). Deceptions, blunders, and confusions. In *Reframing Rhetoric* (pp. 245–255). Palgrave Macmillan US. https://doi.org/10.1057/9780230607514_25

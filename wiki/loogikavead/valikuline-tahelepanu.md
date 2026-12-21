@@ -8,25 +8,32 @@ keel: "eesti"
 
 # Valikuline tähelepanu
 
+*Ingliskeelne nimetus: Selective Attention*
+
 **Kirjeldus:**
-Keskenduge oma tähelepanu argumendi teatud aspektidele, jättes samal ajal täielikult tähelepanuta või jättes tähelepanuta muud osad.  Selle tulemuseks on tavaliselt asjakohatud ümberlükkamised, *[kõrremehe eksitus](https://www.logicallyfallacious.com/logicalfallacies/Strawman-Fallacy)* ja tarbetult venitatud argumendid.
+Tähelepanu koondamine argumendi teatud aspektidele, jättes teised osad täielikult tähelepanuta või märkamata. Selle tulemuseks on tavaliselt asjakohatud vastuväited, *[õlgmehe eksitus](olgmehe-eksitus.md)* ja asjatult veninud vaidlused.
 
 **Loogiline vorm:**
 
-* Teave esitatakse.*
-* Vastuses käsitletakse ainult osa teabest, ülejäänud ignoreeritakse täielikult.*
+Esitatakse teave.
+
+Vastus käsitleb ainult osa teabest, jättes ülejäänu täielikult tähelepanuta.
 
 **Näide 1:**
 
-> * Uudisteankur televisioonis: Dow Jones tõusis täna 200 punkti võrra, NASDAQ sulgus 120 punkti võrra, tööpuudus väheneb ja on pidevalt vähenenud, kuid sunniraha sulgemine ei ole langenud.
-> **Jimbo: Kas sa kuulsid seda?  Meie majandus on jamas!*
+> Uudisteankur telerist: Dow Jones tõusis täna 200 punkti, NASDAQ sulgus 120 punkti kõrgemal, töötus on vähenenud ja väheneb jätkuvalt, kuid sundvõõrandamiste arv ei ole liikunud.
+>
+> Jimbo: Kas sa kuulsid? Meie majandus on täiesti persses!
 
-**Selgitus:** Ehkki Jimbo arutluskäiguga on palju probleeme, ei lasknud ta tema *valikulise tähelepanu* ja võimaliku pessimismi tõttu majanduse osas headel uudistel registreerida ja/või ei võtnud seda teavet arvesse, enne kui jõudis selle ühe arestimise uudise põhjal järeldusele, et meie majandus on endiselt "kraperis".
+**Selgitus:** Kuigi Jimbo arutluses on palju probleeme, ei lasknud ta oma *valikulise tähelepanu* ja võimaliku majanduspessimismi tõttu häid uudiseid endani jõuda ja/või ei võtnud seda teavet arvesse, enne kui järeldas selle ühe sundvõõrandamisi puudutava uudise põhjal, et meie majandus on endiselt „persses“.
 
-**Erand:** Ebaolulise teabe ignoreerimine on argumentide hindamisel hea asi.  Peaasi on teada, mis on ebaoluline.****
+**Näide 2:**
 
-**Lõbus fakt:** *Selektiivne tähelepanu* on enamasti kognitiivne eelarvamus, kuna see toimub alateadlikult. See muutub eksituseks, kui see ilmneb argumentatsioonis.
+> Enamik meist on süüdi *valikulises tähelepanus*, kui teave puudutab meid endid. Me kipume omaks võtma teavet, mis paneb meid end hästi tundma, ja eirama teavet, mis seda ei tee.
+
+**Erand:** Ebaolulise teabe eiramine on argumentide hindamisel hea asi. Võti on teada, mis on ebaoluline.
+
+**Lõbus fakt:** *Valikuline tähelepanu* on enamasti kognitiivne kalduvus selles mõttes, et see toimub alateadlikult. Eksituseks muutub see siis, kui see ilmneb argumenteerimisel.
 
 **Viited:**
 - This a logical fallacy frequently used on the Internet. No academic sources could be found.
-

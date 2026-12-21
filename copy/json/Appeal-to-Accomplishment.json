@@ -6,7 +6,7 @@
     "appeal to success"
   ],
   "description": "When the argument being made is sheltered from criticism based on the level of accomplishment of the one making the argument.  A form of this fallacy also occurs when arguments are evaluated on the accomplishments, or success, of the person making the argument, rather than on the merits of the argument itself.",
-  "logical_form": "",
+  "logical_form": "Person 1 claims that Y is true.\n\nPerson 1 is very accomplished.\n\nTherefore, Y is true.\n\nPerson 1 presents evidence against claim Y.\n\nPerson 1 is told to shut up until person 1 becomes as accomplished as person 2.",
   "examples": [
     {
       "number": 1,

@@ -1,0 +1,21 @@
+{
+  "file": "igaks-juhuks-eksitus.md",
+  "title": "Igaks juhuks eksitus",
+  "aka": [
+    "halvima stsenaariumi eksitus"
+  ],
+  "description": "Argumendi rajamine halvimale, mitte kõige tõenäolisemale stsenaariumile, lastes hirmul mõistuse üle võimust võtta.",
+  "logical_form": "Oleks hea mõte võtta omaks väide X, kuna sündmus Y on võimalik.",
+  "examples": [
+    {
+      "example": "Maury, sa peaksid tõesti male mängides kiivrit kandma. Sa võid kergesti elevile minna, toolilt maha kukkuda ja pea lõhki lüüa.",
+      "explanation": "Igal otsusel, mille teed, on nii kulud kui ka tulud. Ekslikud argumendid, nagu ülaltoodu, püüavad panna sind otsustama hirmu, mitte mõistuse põhjal, suurendades seeläbi kiivri kandmata jätmise *tajutavat* kulu. Muidugi on male mängides kiivri kandmise kulu ajaloolise ulatusega pilkamine kaaslaste poolt."
+    },
+    {
+      "example": "Kui põrgu on olemas, oleks sul tark võtta kristlus tõena omaks.",
+      "explanation": "Eesmärk on panna sind otsustama hirmu, mitte mõistuse põhjal, suurendades seeläbi kristluse tõena omaks võtmata jätmise *tajutavat* kulu. On palju kristlasi, kes lükkavad tagasi põrgu ja täiesti armastava Jumala poolt igavese piinamise idee. Lisaks on üle miljardi inimese, kes järgivad religiooni, mille kohaselt toob kellegi muu kui Allahi kummardamine sulle ühe otsa pileti põrgu tulistesse aukudesse. Mõistuse abil saad neid valikuid hinnata ja teha otsuse mõistuse, mitte hirmu põhjal."
+    }
+  ],
+  "exceptions": "Kui jõuad mõistliku järelduseni, et halvimaks stsenaariumiks valmistumine on majanduslikult kõige mõistlikum tegevusviis (kulude ja tulude mõttes – mitte tingimata rahaliselt), siis eksitust ei tehta.",
+  "tips": "Kindlustuse või garantii ostmine ei ole alati hea mõte – riskide maandamisega kaasnevad kulud, mis ei ole sageli ilmsed."
+}

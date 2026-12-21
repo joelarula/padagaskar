@@ -1,5 +1,6 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Ridicule"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Ridicule"
 loogikavea_nimi: "Naeruvääristamise eksitus"
 ingliskeelne_nimi: "Appeal to Ridicule"
 ladinakeelne_nimi: "reductio ad ridiculum"
@@ -8,34 +9,42 @@ keel: "eesti"
 
 # Naeruvääristamise eksitus
 
-Loogikaviga, kus argumendi või seisukoha sisu asemel rünnatakse selle esitusviisi, muutes see naeruväärseks, absurdseks või rumalaks. Tavaliselt saavutatakse see algse väite moonutamise või äärmusliku liialdamise kaudu.
+*reductio ad ridiculum*
 
-Selle asemel, et esitada ratsionaalseid vastuväiteid, kasutatakse pilkamist, sarkasmi või kohatuid võrdlusi, et panna kuulajaskond väite üle naerma ja seeläbi seda ebaoluliseks pidama.
+(tuntud ka kui: pilkele viitamine, hobusenaer)
 
-Tuntud ka kui: *pilkamisele rõhumine*, *reductio ad ridiculum*.
+*Ingliskeelsed nimetused: Appeal to Ridicule, appeal to mockery, the horse laugh*
 
-### Loogiline vorm
+**Kirjeldus:**
+Argumendi esitamine viisil, mis muudab argumendi naeruväärseks, tavaliselt argumenti moonutades või liialdades.
+
+**Loogiline vorm:**
 
 Isik 1 väidab, et X on tõene.
-Isik 2 esitab väidet X naeruväärsel või moonutatud kujul.
-Seega on X vale.
 
-### Näide #1
-"Jumalasse uskumine on täpselt sama, mis uskuda lihavõttejänesesse. Ainult et lihavõttejänes põhineb vähemalt päriselt olemasoleval loomul!"
+Isik 2 muudab X-i naeruväärseks, moonutades X-i.
 
-**Selgitus:** See võrdlus on katse naeruvääristada uskliku seisukohta, mitte argument Jumala olemasolu vastu või poolt. See ei lükka algset väidet loogiliselt ümber, vaid püüab seda lihtsalt alandada.
+Seega on X väär.
 
-### Näide #2
-"Evolutsiooniteooria? Sa tahad öelda, et me kõik põlvneme mingist tiigimudast, mis lihtsalt ühel päeval otsustas käima hakata?"
+**Näide 1:**
 
-**Selgitus:** See on evolutsiooniteooria äärmuslik moonutus (inglise keeles tuntud ka kui *straw man* ehk õlgmehe argument). Muutes teadusliku teooria absurdseks pildiks "tiigimudast", välditakse sisulist arutelu bioloogiliste protsesside üle.
+> Jumalasse uskumiseks on vaja usku, nagu ka lihavõttejänesesse uskumiseks – aga lihavõttejänes põhineb vähemalt olendil, kes on päriselt olemas!
 
-### Erand
-Satiir ja huumor on legitiimsed väljendusvormid ning vahel võib absurdse väite naeruvääristamine paljastada selle tegeliku sisutühjuse. Siiski on see riskantne tee, sest naeruvääristamine on subjektiivne – see, mis tundub ühele vaimukas, võib teisele tunduda pelga meeleheitena sisuliste argumentide puudumisel.
+**Selgitus:** Jumalausu võrdlemine lihavõttejänesesse uskumisega on naeruvääristamise katse, mitte hea argument. Tegelikult näitab selline eksitus tavaliselt selle toimepanija meeleheidet.
 
-### Nõuanne
-Kui keegi püüab sinu argumenti naeruvääristada, jää rahulikuks ja osuta sellele, et pilkamine ei asenda tõendusmaterjali. Palu tal pöörduda tagasi algse väite sisu juurde ilma moonutusteta.
+**Näide 2:**
+
+> Evolutsioon on idee, et inimesed pärinevad tiigilimast.
+
+**Selgitus:** On naeruväärne arvata, et me pärineme tiigilimast, ja see ei ole tõsi. Täpsem on öelda, et me pärineme plahvatavatest tähtedest, sest iga aatom meie kehas oli kunagi tähes. Naeruväärse ja eksitava kujundi loomisega jäetakse argumendi tõesusväide tähelepanuta.
+
+**Erand:** Naeruvääristamise kasutamine on õigustatud, kui seisukoht väärib naeruvääristamist. See on aga riskantne ettevõtmine, sest see, milline argument tegelikult naeruvääristamist väärib, on subjektiivne. Nagu nägime, võib valesti paigutatud naeruvääristamine paista meeleheite märgina, kuid hoolikalt paigutatud naeruvääristamine võib olla vaimukas käik, mis toimib loogiliselt ja võidab ka kuulajaskonna emotsionaalselt enda poolele.
+
+Matt: Sa kitsarinnaline loll! Nägemine ei ole uskumine, uskumine on nägemine!
+
+Cindy: Kas see kehtib ka lihavõttejänese kohta või ainult sinu valitud kujuteldavate olendite kohta?
+
+**Nipp:** Püüa säilitada enesevalitsus, kui keegi selle eksituse sinu arvel toime paneb. Pea meeles, et arutlusvea panid toime nemad. Juhi neile sellele taktitundeliselt tähelepanu.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Ridicule." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Ridicule
+- Moore, B. N., & Parker, R. (1989). *Critical thinking: Evaluating claims and arguments in everyday life*. Mayfield Pub. Co.

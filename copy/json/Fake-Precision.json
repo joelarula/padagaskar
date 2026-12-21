@@ -9,7 +9,7 @@
     "spurious accuracy"
   ],
   "description": "Using implausibly precise statistics to give the appearance of truth and certainty, or using a negligible difference in data to draw incorrect inferences.",
-  "logical_form": "",
+  "logical_form": "*Statistic X is unnecessarily precise and has probability A of being true.*\n*Statistic X is interpreted as having probability A+B as being true.*\n\n*Statistic X represents position A.*\n*Statistic Y represents position B.*\n*Statistic Y is insignificantly different from statistic X.*\n*Position A is seen as significantly different from position B.*",
   "examples": [
     {
       "number": 1,

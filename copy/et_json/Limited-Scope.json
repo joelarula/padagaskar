@@ -1,0 +1,19 @@
+{
+  "file": "piiratud-ulatus.md",
+  "title": "Piiratud ulatus",
+  "aka": [],
+  "description": "Teooria ei seleta midagi peale nähtuse, mida see seletab (selle ühe asja), ja on parimal juhul tõenäoliselt puudulik. Sageli tehakse seda mõiste või väljendi lihtsalt ümberdefineerimisega, selle asemel et seda seletada.",
+  "logical_form": "Y seletamiseks pakutakse välja teooria X.\n\nTeooria X ei seleta midagi muud peale Y.",
+  "examples": [
+    {
+      "example": "Mu auto läks katki, sest see ei tööta enam.",
+      "explanation": "„See ei tööta“ on lihtsalt teine viis öelda „läks katki“ ega seleta, *miks* see katki läks."
+    },
+    {
+      "example": "Inimesed teevad sageli rutakaid otsuseid, sest nad ei võta piisavalt aega oma valikute kaalumiseks.",
+      "explanation": "Valikute kaalumiseks piisava aja mittevõtmine ongi täpselt see, mis on rutakas otsus. Jällegi ei pakuta seletust, vaid seletuse asemel definitsiooni."
+    }
+  ],
+  "exceptions": "Kui „sest“ asendada väljendiga nagu „teisisõnu“, on see teadlik täpsustus, mitte eksitus.\n\n**Lõbus fakt:** *[Piiratud sügavuse](https://www.logicallyfallacious.com/logicalfallacies/Limited-Depth)* ja *piiratud ulatuse* eksitusi nimetatakse mõnikord *seletuse eksitusteks*.",
+  "tips": ""
+}

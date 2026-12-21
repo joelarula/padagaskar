@@ -1,51 +1,49 @@
 ---
-allikas: "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Accomplishment"
+allikad:
+  - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Accomplishment"
 loogikavea_nimi: "Saavutustele viitamise eksitus"
 ingliskeelne_nimi: "Appeal to Accomplishment"
 keel: "eesti"
-alternatiivsed_nimed:
-  - "edu argument"
-  - "saavutuste argument"
-  - "autoriteedi saavutuste eksitus"
 ---
 
 # Saavutustele viitamise eksitus
 
-Loogikaviga, mis tekib siis, kui argumendi tõesust hinnatakse selle esitaja saavutuste või edu põhjal, mitte argumendi sisu või tõendusmaterjali järgi. See hõlmab ka kriitika tõrjumist argumendiga: "Ole vait, kuni sa oled saavutanud sama palju kui mina."
+(tuntud ka kui: edule viitamine)
 
-See eksitus eeldab vääralt, et edu ühes valdkonnas (või edu üldiselt) tähendab automaatselt tarkust ja õigust mis tahes muus küsimuses. See on tihedalt seotud autoriteedile viitamisega, kuid keskendub spetsiifiliselt väitleja isiklikele saavutustele kui "joker-kaardile".
+*Ingliskeelsed nimetused: Appeal to Accomplishment, appeal to success*
 
-Tuntud ka kui: *edu argument*, *saavutuste argument*, *appeal to success*.
+**Kirjeldus:**
+Kui esitatavat argumenti kaitstakse kriitika eest argumendi esitaja saavutuste taseme põhjal. Selle eksituse üks vorm esineb ka siis, kui argumente hinnatakse argumendi esitaja saavutuste või edu, mitte argumendi enda väärtuse põhjal.
 
-### Loogilised vormid
+**Loogiline vorm:**
 
-**Vorm A:**
-Isik 1 väidab, et X on tõene.
-Isik 1 on oma elus väga palju saavutanud ja on edukas.
-Seetõttu peab X olema tõene.
+Isik 1 väidab, et Y on tõene.
 
-**Vorm B:**
-Isik 1 esitab argumenteeritud kriitika väite Y vastu.
-Isikule 1 vastatakse: "Kust sina seda võtad? Kas sul on ette näidata samasuguseid saavutusi nagu väite Y esitajal?"
-Kriitika lükatakse tagasi, sest kriitikul puuduvad vastavad saavutused.
+Isik 1 on väga saavutusterohke.
 
-### Näide #1
-"Ma olen üles ehitanud miljardi dollari suuruse impeeriumi ja olnud edukas kõiges, mida ette võtan. Seega uskuge mind, kui ma ütlen, et parim viis kliimamuutuste peatamiseks on istutada ainult kirsipuid."
+Seega on Y tõene.
 
-**Selgitus:** Äriline edu ei tee kedagi automaatselt eksperdiks klimatoloogias või botaanikas. Saavutused ühes valdkonnas ei anna usaldusväärsust asjakohatutele väidetele teises valdkonnas.
+Isik 1 esitab tõendeid väite Y vastu.
 
-### Näide #2
-"Mul on doktorikraad teoloogias, olen kirjutanud kaksteist raamatut ja kohtunud isiklikult paavstiga. Seetõttu, kui ma väidan, et Jeesuse lemmiksnäkk oli veinisse kastetud rosinad, siis te peaksite mind uskuma."
+Isikul 1 kästakse vait olla, kuni isik 1 on saavutanud sama palju kui isik 2.
 
-**Selgitus:** Muljetavaldavad tiitlid ja kohtumised ei muuda Rosina-teooriat tõeseks. Selline väide vajab ajaloolisi ja arheoloogilisi tõendeid, mitte viidet väitja CV-le.
+**Näide 1:**
 
-### Erand
-See ei ole loogikaviga, kui inimese saavutused on otseselt seotud arutatava teemaga ja neid kasutatakse asjakohase pädevuse näitamiseks.
-*Näide: "Ma olen selles valdkonnas tegutsenud 20 aastat ja suutnud päästa kümneid ettevõtteid pankrotist. Minu kogemus ütleb, et teie praegune strateegia on liiga riskantne."*
+> Ma olen elus nii mõndagi näinud ja mul on olnud oma osa edust. Nii et usu mind, kui ma ütlen, et ei ole paremat hobi kui kassidega žongleerimine.
 
-### Nõuanne
-Edukad inimesed püüavad sageli kasutada oma edu universaalse autoriteedina. Ära lase kellegi sotsiaalsel staatusel või saavutustel uinutada oma kriitilist meelt. Hinda argumenti ennast, mitte karikat väitleja riiulil.
+**Selgitus:** Me kõik võime saavutusi ja edu imetleda, kuid see on kassidega žongleerimise suhtes ebaoluline. On palju saavutusterohkeid ja edukaid inimesi, kes on ebamoraalsed, õelad, tundetud, vihkavad, valetajad, õnnetud ja paljudes asjades lihtsalt valel arvamusel.
+
+**Näide 2:**
+
+> Mul on teoloogia doktorikraad, olen kirjutanud 12 raamatut ja kohtunud isiklikult paavstiga. Seega, kui ma ütlen, et Jeesuse lemmiknäks olid veini kastetud rosinad, peaksid sa mind uskuma.
+
+**Selgitus:** Kuigi väite esitaja volitused on kahtlemata muljetavaldavad, ei anna need volitused mingil moel usaldusväärsust uskumusele, et Jeesuse lemmiknäks olid veini kastetud rosinad.
+
+**Erand:** Kui inimese saavutused on argumendiga otseselt seotud, on see tähendusrikkam.
+
+Ma olen elus nii mõndagi näinud ja mul on olnud kinnisvaraäris oma osa edust. Nii et usu mind, kui ma ütlen, et kui tead, mida teed, võib kinnisvara olla suurepärane viis korralikult ära elada.
+
+**Nipp:** Paljud edukad inimesed püüavad kasutada oma edu jokkerina, et olla autoriteet kõiges. Ära lase kellegi edul hägustada oma hinnangut tema väidetele. Hinda ennekõike tõendeid.
 
 **Viited:**
-- Bennett, Bo. *Logically Fallacious: The Ultimate Collection of Over 300 Logical Fallacies*. eBookIt.com, 2012.
-- Logically Fallacious. "Appeal to Accomplishment." https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Accomplishment
+- This a logical fallacy frequently used on the Internet. No academic sources could be found.
