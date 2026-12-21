@@ -10,7 +10,7 @@
     "keskmise eksitus",
     "vahe pooleks jagamine"
   ],
-  "description": "Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab olema õige.",
+  "description": "Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab õige olema.",
   "logical_form": "Isik 1 ütleb A.\n\nIsik 2 ütleb Z.\n\nSeega peab õige olema kusagil M-i kandis.",
   "examples": [
     {

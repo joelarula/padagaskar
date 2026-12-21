@@ -8,7 +8,7 @@
     "Galilei gambiit",
     "Galilei-wannabe"
   ],
-  "description": "Väide, et kuna mingi idee on keelatud, taga kiusatud, põlatud või muul moel naeruvääristatud, peab see olema tõene või peaks seda pidama usaldusväärsemaks. See pärineb Galileo Galilei kuulsast tagakiusamisest Rooma-Katoliku Kiriku poolt heliotsentrismi kaitsmise eest ajal, mil üldiselt aktsepteeritud uskumus oli Maa-keskne universum.",
+  "description": "Väide, et kuna mingi idee on keelatud, taga kiusatud, põlatud või muul moel naeruvääristatud, peab see tõene olema või peaks seda pidama usaldusväärsemaks. See pärineb Galileo Galilei kuulsast tagakiusamisest Rooma-Katoliku Kiriku poolt heliotsentrismi kaitsmise eest ajal, mil üldiselt aktsepteeritud uskumus oli Maa-keskne universum.",
   "logical_form": "Esitatakse väide X.\n\nVäide X on naeruväärne.\n\nIsik A väidab, et väidet Y peeti omal ajal naeruväärseks, kuid see osutus õigeks.\n\nSeega on väide X tõene (või seda tuleks pidada usaldusväärsemaks).",
   "examples": [
     {

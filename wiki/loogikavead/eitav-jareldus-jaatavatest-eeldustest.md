@@ -27,7 +27,7 @@ Kui A on B alamhulk ja B on C alamhulk, siis A ei ole C alamhulk.
 >
 > Seega mõned lemmikloomad ei ole loomad.
 
-**Selgitus:** Järeldus võib olla tõene – mul oli lapsena lemmikkivi –, kuid argument ei toeta seda ikkagi loogiliselt. Mõtle hulkadele ja alamhulkadele. Kõik kassid on loomad: meil on loomade hulk ja kasside alamhulk. „Mõned“ lemmikloomad on kassid: seega teame ainult seda, et on osa meie hulgast „lemmikloomad“, mis lõikub alamhulgaga „kassid“, kuid meil puudub info, mida vajame, et loogiliselt järeldada, et mõned lemmikloomad ei ole loomad. See argument on kehtetu ja seega formaalse argumendina ekslik.
+**Selgitus:** Järeldus võib tõene olla – mul oli lapsena lemmikkivi –, kuid argument ei toeta seda ikkagi loogiliselt. Mõtle hulkadele ja alamhulkadele. Kõik kassid on loomad: meil on loomade hulk ja kasside alamhulk. „Mõned“ lemmikloomad on kassid: seega teame ainult seda, et on osa meie hulgast „lemmikloomad“, mis lõikub alamhulgaga „kassid“, kuid meil puudub info, mida vajame, et loogiliselt järeldada, et mõned lemmikloomad ei ole loomad. See argument on kehtetu ja seega formaalse argumendina ekslik.
 
 **Näide 2:**
 
@@ -37,7 +37,7 @@ Kui A on B alamhulk ja B on C alamhulk, siis A ei ole C alamhulk.
 >
 > Seega mõned pagarid ei ole spordifännid.
 
-**Selgitus:** Järeldus võib olla tõene – kuid argument ei toeta seda ikkagi loogiliselt samadel põhjustel nagu esimeses näites. See argument on kehtetu ja seega formaalse argumendina ekslik.
+**Selgitus:** Järeldus võib tõene olla – kuid argument ei toeta seda ikkagi loogiliselt samadel põhjustel nagu esimeses näites. See argument on kehtetu ja seega formaalse argumendina ekslik.
 
 **Lõbus fakt:** Ma õpetasin oma lemmikkivi surnut mängima. See oli tema ainus trikk.
 

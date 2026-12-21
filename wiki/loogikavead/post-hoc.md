@@ -11,7 +11,7 @@ keel: "eesti"
 
 *post hoc ergo propter hoc*
 
-(tuntud ka kui: pärast seda, järelikult selle tõttu, post hoc ratsionaliseerimine)
+(tuntud ka kui: pärast seda, järelikult selle tõttu; post hoc ratsionaliseerimine)
 
 *Ingliskeelsed nimetused: Post Hoc, after this, therefore because of this, post hoc rationalization*
 

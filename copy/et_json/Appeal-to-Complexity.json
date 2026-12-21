@@ -2,8 +2,8 @@
   "file": "liigselt-keerukaks-pidamise-eksitus.md",
   "title": "Liigselt keerukaks pidamise eksitus",
   "aka": [],
-  "description": "Järeldamine, et kuna sa millestki aru ei saa, ei saa see olla tõene, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* spetsiifiline vorm.",
-  "logical_form": "Ma ei saa argumendist X aru.\n\nSeega ei saa argument X olla tõene / on vigane / ebatõenäoline.",
+  "description": "Järeldamine, et kuna sa millestki aru ei saa, ei saa see tõene olla, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* spetsiifiline vorm.",
+  "logical_form": "Ma ei saa argumendist X aru.\n\nSeega ei saa argument X tõene olla / on vigane / ebatõenäoline.",
   "examples": [
     {
       "example": "Silmamees Bill: Silma areng on monofüleetiline, mis tähendab, et silmad pärinevad algsilmast, mis arenes umbes 540 miljonit aastat tagasi. Paralleelselt arenesid mitmed silmatüübid ja -alatüübid. Me teame seda osaliselt sellepärast, et eri loomade silmad näitavad kohastumist nende vajadustega.\n\nToby: Ee, see kõlab väljamõelduna. Ma ei usu, et silm oleks saanud areneda.",

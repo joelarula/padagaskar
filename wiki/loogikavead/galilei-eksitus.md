@@ -13,7 +13,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Galileo Fallacy, Galileo argument, Galileo defense, Galileo gambit, Galileo wannabe*
 
 **Kirjeldus:**
-Väide, et kuna mingi idee on keelatud, taga kiusatud, põlatud või muul moel naeruvääristatud, peab see olema tõene või peaks seda pidama usaldusväärsemaks. See pärineb Galileo Galilei kuulsast tagakiusamisest Rooma-Katoliku Kiriku poolt heliotsentrismi kaitsmise eest ajal, mil üldiselt aktsepteeritud uskumus oli Maa-keskne universum.
+Väide, et kuna mingi idee on keelatud, taga kiusatud, põlatud või muul moel naeruvääristatud, peab see tõene olema või peaks seda pidama usaldusväärsemaks. See pärineb Galileo Galilei kuulsast tagakiusamisest Rooma-Katoliku Kiriku poolt heliotsentrismi kaitsmise eest ajal, mil üldiselt aktsepteeritud uskumus oli Maa-keskne universum.
 
 **Loogiline vorm:**
 

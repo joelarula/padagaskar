@@ -4,7 +4,7 @@
   "title": "Vastaspoole eksitus",
   "aka": [],
   "description": "Väide, et need, kes sinuga ei nõustu, peavad eksima ega mõtle selgelt – peamiselt seetõttu, et nad on vastaspool.",
-  "logical_form": "Isik 1 väidab X-i.\n\nIsik 1 on vastaspool.\n\nSeega peab X olema väär.",
+  "logical_form": "Isik 1 väidab X-i.\n\nIsik 1 on vastaspool.\n\nSeega peab X väär olema.",
   "examples": [
     {
       "example": "President Trump ütles, et on uhke selle aasta eriolümpial osalenud laste üle. Need lapsed on üks luuserite punt.",

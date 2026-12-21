@@ -21,7 +21,7 @@ Isik 1 ütleb, et Y on tõene.
 
 Isik 1 on väga rikas.
 
-Seega peab Y olema tõene (rikkusele viitamine) / väär (vaesusele viitamine).
+Seega peab Y tõene olema (rikkusele viitamine) / väär olema (vaesusele viitamine).
 
 **Näide 1:**
 

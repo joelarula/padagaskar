@@ -1,9 +1,11 @@
 {
-  "file": "aarmustesse-viimise-eksitus.md",
-  "title": "Äärmustesse viimise eksitus",
+  "file": "aarmuseni-viimise-eksitus.md",
+  "replaces": "aarmustesse-viimise-eksitus.md",
+  "title": "Äärmuseni viimise eksitus",
   "aka": [],
-  "description": "Ekslik katse muuta mõistlik argument absurdseks, viies argumendi äärmusteni. Pane tähele, et see ei ole kehtiv *reductio ad absurdum*.",
-  "logical_form": "Kui X on tõene, siis peab ka Y olema tõene (kus Y on X-i äärmus).",
+  "latin_name": "reductio ad extremum",
+  "description": "Ekslik katse muuta mõistlik argument absurdseks, viies argument äärmusteni. Pane tähele, et see ei ole kehtiv *reductio ad absurdum*.",
+  "logical_form": "Kui X on tõene, siis peab ka Y tõene olema (kus Y on X-i äärmus).",
   "examples": [
     {
       "example": "Need skaudid ei saanud kuidagi kõiki neid küpsisekaste ühe tunniga maha müüa. Kui nad seda tegid, pidid nad teenima ühe tunniga 500 dollarit, mis 8-tunnise tööpäeva põhjal teeb üle miljoni dollari aastas. See on rohkem, kui teenib enamik juriste, arste ja edukaid ärimehi!",

@@ -182,6 +182,7 @@ server.tool(
         examples: item.examples_et.length > 0 ? item.examples_et : item.examples_en,
         exceptions: item.exceptions_et || item.exceptions_en,
         tips: item.tips_et || item.tips_en,
+        notes: item.notes_et || null,
         references: item.references,
         backlinks: {
           wiki_file: item.wiki_file ? `wiki/loogikavead/${item.wiki_file}` : null,
@@ -222,6 +223,7 @@ server.tool(
         exceptions_et: item.exceptions_et,
         tips_en: item.tips_en,
         tips_et: item.tips_et,
+        notes_et: item.notes_et || null,
         references: item.references,
         image_url: item.image_url || null,
         backlinks: {

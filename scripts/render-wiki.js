@@ -3,11 +3,16 @@
  * Renders wiki/loogikavead/*.md from reviewed Estonian translations in copy/et_json
  * combined with the English originals in copy/json (source URL, names, references).
  *
+ * The .md pages are now the master copy of the Estonian text and are edited by hand,
+ * so an existing page is never overwritten: only missing pages are created.
+ * --force overwrites anyway (hand edits are lost).
+ *
  * copy/et_json/<source-file>.json fields:
  *   file             target wiki filename (e.g. "vale-dilemma.md")
  *   replaces         optional old filename to remove (when a page is renamed)
  *   title            Estonian name
  *   aka              Estonian alternative names (array)
+ *   latin_name       optional Latin name; overrides the English source's latin_name
  *   description      text
  *   logical_form     text (lines kept as written)
  *   examples         [{ example, explanation }] — same order as the original
@@ -15,7 +20,7 @@
  *   local_notes      optional markdown — other Estonian additions (rendered as **Lisa (Eesti):**)
  *   exceptions, tips optional text
  *
- * Usage: node scripts/render-wiki.js [source-file.json ...]   (no args: all)
+ * Usage: node scripts/render-wiki.js [--force] [source-file.json ...]   (no args: all)
  */
 const fs = require('fs');
 const path = require('path');
@@ -55,9 +60,10 @@ function render(src, et) {
 
 function renderRaw(src, et) {
   const out = ['---', 'allikad:', `  - ${q(src.source_url)}`, `loogikavea_nimi: ${q(et.title)}`, `ingliskeelne_nimi: ${q(src.title)}`];
-  if (src.latin_name && src.latin_name.trim()) out.push(`ladinakeelne_nimi: ${q(src.latin_name.trim())}`);
+  const latin = (et.latin_name || src.latin_name || '').trim();
+  if (latin) out.push(`ladinakeelne_nimi: ${q(latin)}`);
   out.push('keel: "eesti"', '---', '', `# ${et.title}`, '');
-  if (src.latin_name && src.latin_name.trim()) out.push(`*${src.latin_name.trim()}*`, '');
+  if (latin) out.push(`*${latin}*`, '');
   if (et.aka && et.aka.length) out.push(`(tuntud ka kui: ${et.aka.join(', ')})`, '');
   if (src.also_known_as && src.also_known_as.length) out.push(`*Ingliskeelsed nimetused: ${[src.title, ...src.also_known_as].join(', ')}*`, '');
   else out.push(`*Ingliskeelne nimetus: ${src.title}*`, '');
@@ -84,11 +90,16 @@ function renderRaw(src, et) {
 }
 
 function main() {
-  const files = process.argv.slice(2).length ? process.argv.slice(2) : fs.readdirSync(ET).filter(f => f.endsWith('.json'));
+  const args = process.argv.slice(2);
+  const force = args.includes('--force');
+  const named = args.filter(a => a !== '--force');
+  const files = named.length ? named : fs.readdirSync(ET).filter(f => f.endsWith('.json'));
+  let skipped = 0;
   for (const f of files) {
     const name = path.basename(f);
     const et = JSON.parse(fs.readFileSync(path.join(ET, name), 'utf8'));
     const src = JSON.parse(fs.readFileSync(path.join(SRC, name), 'utf8'));
+    if (!force && fs.existsSync(path.join(WIKI, et.file))) { skipped++; continue; }
     const md = render(src, et);
     if (et.replaces && et.replaces !== et.file && fs.existsSync(path.join(WIKI, et.replaces))) {
       fs.unlinkSync(path.join(WIKI, et.replaces));
@@ -97,6 +108,7 @@ function main() {
     fs.writeFileSync(path.join(WIKI, et.file), md, 'utf8');
     console.log(`wrote ${et.file}`);
   }
+  if (skipped) console.log(`skipped ${skipped} existing page(s): the .md files are edited by hand (use --force to overwrite)`);
 }
 
 main();

@@ -11,13 +11,13 @@ keel: "eesti"
 *Ingliskeelne nimetus: Appeal to Complexity*
 
 **Kirjeldus:**
-Järeldamine, et kuna sa millestki aru ei saa, ei saa see olla tõene, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* spetsiifiline vorm.
+Järeldamine, et kuna sa millestki aru ei saa, ei saa see tõene olla, see on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* spetsiifiline vorm.
 
 **Loogiline vorm:**
 
 Ma ei saa argumendist X aru.
 
-Seega ei saa argument X olla tõene / on vigane / ebatõenäoline.
+Seega ei saa argument X tõene olla / on vigane / ebatõenäoline.
 
 **Näide 1:**
 

@@ -20,7 +20,7 @@ Järelduse tegemine vastase vaikimise põhjal, kui vastane keeldub mis tahes põ
 
 Isik 1 väidab, et X on tõene, ja jääb seejärel vait.
 
-Isik 2 järeldab seejärel, et X peab olema tõene.
+Isik 2 järeldab seejärel, et X peab tõene olema.
 
 **Näide 1:**
 

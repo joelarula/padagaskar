@@ -6,7 +6,7 @@
     "usaldusväärsusele viitamine"
   ],
   "description": "Veendumus, et kui allikat peetakse usaldusväärseks või ebausaldusväärseks, siis peab igasugune sellest allikast pärinev teave olema vastavalt tõene või väär. See on problemaatiline, sest iga argumenti, väidet või seisukohta tuleks hinnata selle enda väärtuste põhjal.\n\nSiia ei kuulu kellegi või millegi **peale** lootmine. Näiteks kui me usaldame oma lapsi, et nad teevad teatud olukorras õigeid otsuseid, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie turvavööd töötavad, kui neid vaja on, ei kasuta me eksitavat arutlust. Kui me usaldame, et meie kutsikas jätab meile vaibale kingituse, kui me teda kella 7.00-ks hommikul välja ei lase, ei kasuta me eksitavat arutlust. Kui me väljendame kellegi vastu usaldust, väljendame sisuliselt teatud kindlusastet, **mitte ei esita absoluutset väidet millegi tõesuse või vääruse kohta**.",
-  "logical_form": "Allikas X on usaldusväärne teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y olema tõene.\n\nAllikas X on umbusaldatud teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y olema väär.",
+  "logical_form": "Allikas X on usaldusväärne teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y tõene olema.\n\nAllikas X on umbusaldatud teabeallikas.\n\nVäite Y esitas allikas X.\n\nSeega peab väide Y väär olema.",
   "examples": [
     {
       "example": "Ma lugesin ajalehest Wall Street Journal, et seakõhud on hea investeering. Kas ma võiksin siis miljon dollarit laenata, et investeerida?",

@@ -8,7 +8,7 @@ keel: "eesti"
 
 # Ebaoluline põhjus
 
-(tuntud ka kui: ebaolulise eksitus, tõeline, kuid ebaoluline põhjus, ebapiisav põhjus)
+(tuntud ka kui: ebaolulise eksitus; tõeline, kuid ebaoluline põhjus; ebapiisav põhjus)
 
 *Ingliskeelsed nimetused: Insignificant Cause, fallacy of insignificant, genuine but insignificant cause, insufficient cause*
 

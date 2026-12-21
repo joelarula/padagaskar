@@ -13,7 +13,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Affirming a Disjunct, the fallacy of the alternative disjunct, false exclusionary disjunct, affirming one disjunct, the fallacy of the alternative syllogism, asserting an alternative, improper disjunctive syllogism, fallacy of the disjunctive syllogism*
 
 **Kirjeldus:**
-Väär eeldus, et kui esitatakse „kas/või“ võimalus ja üks valikutest on tõene, peab teine olema väär. See juhtub siis, kui „või“ ei ole selgesõnaliselt määratletud kui *välistav*.
+Väär eeldus, et kui esitatakse „kas/või“ võimalus ja üks valikutest on tõene, peab teine väär olema. See juhtub siis, kui „või“ ei ole selgesõnaliselt määratletud kui *välistav*.
 
 See eksitus sarnaneb *[põhjendamatu kontrasti](pohjendamatu-kontrast.md)* eksitusega.
 
@@ -43,7 +43,7 @@ Seega mitte P.
 
 **Selgitus:** On loogiliselt ja füüsiliselt võimalik minna magama ja vaadata samal ajal telerit – ma tean seda kindlalt, sest teen seda peaaegu igal õhtul. „Või“ ei välista loogiliselt valimata jäänud võimalust.
 
-**Erand:** Kui valikud *on* üksteist välistavad (kas paratamatult või sõnaga „kas… või“ välja öeldud), saab järeldada, et teine valik peab olema väär. Jällegi eeldame, et üks meile antud valikutest esindab tõde.
+**Erand:** Kui valikud *on* üksteist välistavad (kas paratamatult või sõnaga „kas… või“ välja öeldud), saab järeldada, et teine valik peab väär olema. Jällegi eeldame, et üks meile antud valikutest esindab tõde.
 
 Täna on kas esmaspäev või pühapäev. Täna on esmaspäev. Seega ei ole täna pühapäev.
 
@@ -56,7 +56,7 @@ Kui mõtled: „Aga kui räägime kahest erinevast ajavööndist, võib olla kor
 - **Disjunktsioon:** „kas/või“-vormis väide, mis on tõene, kui üks või mõlemad selle osadest on tõesed.
 - **Disjunkt:** disjunktsiooni üks osa.
 
-Kui keegi väidab, et kuna üks selgitus on tõene, peab teine olema väär, küsi endalt: „Kas on võimalik, et mõlemad on õiged?“
+Kui keegi väidab, et kuna üks selgitus on tõene, peab teine väär olema, küsi endalt: „Kas on võimalik, et mõlemad on õiged?“
 
 **Viited:**
 - Kilgore, W. J. (1979). *An introductory logic*. Holt, Rinehart and Winston.

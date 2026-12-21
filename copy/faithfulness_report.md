@@ -4,7 +4,7 @@ Kontrollitud: 237 · PASS 216 · WARN 21 · FAIL 0
 
 | Fail | Ingliskeelne nimi | Staatus | Toortõlge | Vead | Hoiatused |
 |---|---|---|---|---|---|
-| aarmustesse-viimise-eksitus.md | Appeal to Extremes | PASS |  |  |  |
+| aarmuseni-viimise-eksitus.md | Appeal to Extremes | WARN |  |  | NUMBERS_CHANGED (8) |
 | ad-hominem-olukorrast-tingitud.md | Ad Hominem (Circumstantial) | PASS |  |  |  |
 | ad-hominem-sina-ise-ka.md | Ad Hominem (Tu quoque) | PASS |  |  |  |
 | ad-hominem-solvav.md | Ad Hominem (Abusive) | PASS |  |  |  |
@@ -14,7 +14,7 @@ Kontrollitud: 237 · PASS 216 · WARN 21 · FAIL 0
 | allasurutud-korrelatiiv.md | Suppressed Correlative | PASS | jah |  |  |
 | anonyymse-autoriteedi-eksitus.md | Anonymous Authority | PASS |  |  |  |
 | antropomorfism.md | Anthropomorphism | PASS |  |  |  |
-| argumendid.md |  | WARN |  |  | INTRO_PAGE_NO_SOURCE_TEXT |
+| argumendid.md | Arguments | PASS |  |  |  |
 | autoriteedile-viitamise-eksitus.md | Appeal to Authority | PASS |  |  |  |
 | baassageduse-eksitus.md | Base Rate Fallacy | PASS |  |  |  |
 | bulverism.md | Bulverism | PASS |  |  |  |

@@ -16,7 +16,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Argument to Moderation, appeal to moderation, middle ground, false compromise, gray fallacy, golden mean fallacy, fallacy of the mean, splitting the difference*
 
 **Kirjeldus:**
-Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab olema õige.
+Väitmine, et mis tahes kahe seisukoha vahel on olemas kompromiss, mis peab õige olema.
 
 **Loogiline vorm:**
 

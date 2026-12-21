@@ -23,13 +23,13 @@ Allikas X on usaldusväärne teabeallikas.
 
 Väite Y esitas allikas X.
 
-Seega peab väide Y olema tõene.
+Seega peab väide Y tõene olema.
 
 Allikas X on umbusaldatud teabeallikas.
 
 Väite Y esitas allikas X.
 
-Seega peab väide Y olema väär.
+Seega peab väide Y väär olema.
 
 **Näide 1:**
 

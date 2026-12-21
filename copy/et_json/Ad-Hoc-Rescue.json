@@ -5,7 +5,7 @@
     "asjade väljamõtlemine",
     "MSU-eksitus"
   ],
-  "description": "Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski olla tõene ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.",
+  "description": "Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski tõene olla ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.",
   "logical_form": "Väide X on tõene tõendi Y tõttu.\n\nNäidatakse, et tõend Y ei ole vastuvõetav tõend.\n\nSeega peab see siis olema oletus Z, kuigi oletuse Z kohta ei ole tõendeid.",
   "examples": [
     {

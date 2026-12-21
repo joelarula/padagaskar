@@ -303,7 +303,7 @@ Kokku: **236** loogikaviga
 
 ## Ä
 
-- [Äärmustesse viimise eksitus](aarmustesse-viimise-eksitus.md) *(Appeal to Extremes)*
+- [Äärmuseni viimise eksitus](aarmuseni-viimise-eksitus.md) *(Appeal to Extremes)*
 
 ## Ö
 

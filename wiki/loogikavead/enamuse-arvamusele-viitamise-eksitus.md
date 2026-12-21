@@ -22,7 +22,7 @@ Kui väidet, et enamik või paljud inimesed üldiselt või teatud rühmas aktsep
 
 Paljud inimesed usuvad X-i.
 
-Seega peab X olema tõene.
+Seega peab X tõene olema.
 
 **Näide 1:**
 

@@ -8,7 +8,7 @@
     "isiklik vastuolu"
   ],
   "description": "Väitmine, et argument on vigane, osutades sellele, et argumendi esitaja ei käitu argumendi väidetega kooskõlas.",
-  "logical_form": "Isik 1 väidab, et Y on tõene, kuid isik 1 käitub nii, nagu Y ei oleks tõene.\n\nSeega ei saa Y olla tõene.",
+  "logical_form": "Isik 1 väidab, et Y on tõene, kuid isik 1 käitub nii, nagu Y ei oleks tõene.\n\nSeega ei saa Y tõene olla.",
   "examples": [
     {
       "example": "Helga: Sa ei peaks seda sööma… on teaduslikult tõestatud, et rasvased burgerid on tervisele kahjulikud.\n\nHugh: Sa sööd ise kogu aeg rasvaseid burgereid, nii et see ei saa tõsi olla.",

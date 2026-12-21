@@ -90,10 +90,8 @@ function check(file, content, { src, raw }) {
   if (!s && fm.ingliskeelne_nimi) s = src.get(norm(fm.ingliskeelne_nimi));
   if (!s) return { file, status: 'UNMATCHED', issues: ['NO_SOURCE_MATCH'], errors: 1, warnings: 0 };
 
-  // Source pages with no fallacy content (e.g. the "Arguments" intro page) cannot be compared.
-  if (!(s.description || '').trim() && !(s.examples || []).length && fm.liik === 'sissejuhatus') {
-    return { file, source: s._file, status: 'WARN', examples: '0/0', length_ratio: null, errors: [], warnings: ['INTRO_PAGE_NO_SOURCE_TEXT'], english_samples: [] };
-  }
+  // Intro pages (e.g. "Arguments") have no fallacy sections, so the layout check does not apply.
+  const isIntro = fm.liik === 'sissejuhatus';
 
   const errors = [], warnings = [];
   const srcEx = (s.examples || []).length;
@@ -103,7 +101,7 @@ function check(file, content, { src, raw }) {
   const srcExpl = (s.examples || []).filter(e => e.explanation && e.explanation.trim()).length;
   if (expl < srcExpl) errors.push(`MISSING_EXPLANATIONS (${expl}/${srcExpl})`);
 
-  if (s.description && !has(body, /\*\*Kirjeldus:?\*\*|###\s*Kirjeldus/i)) warnings.push('NONSTANDARD_LAYOUT');
+  if (s.description && !isIntro && !has(body, /\*\*Kirjeldus:?\*\*|###\s*Kirjeldus/i)) warnings.push('NONSTANDARD_LAYOUT');
   if (s.logical_form && s.logical_form.trim() && !has(body, /Loogiline vorm/i)) errors.push('MISSING_LOGICAL_FORM');
   if (s.exceptions && s.exceptions.trim() && !has(body, /\*\*Erand|###\s*Erand/i)) errors.push('MISSING_EXCEPTION');
   if (s.tips && s.tips.trim() && !has(body, /\*\*(Nipp|Nõuanne|Soovitus)|###\s*(Nipp|Nõuanne|Soovitus)/i)) errors.push('MISSING_TIP');

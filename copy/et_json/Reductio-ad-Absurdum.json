@@ -5,7 +5,7 @@
     "absurdini viimine"
   ],
   "description": "Argumenteerimisviis või argumendivorm, mille puhul väide lükatakse ümber, järgides loogiliselt selle järelmeid kuni absurdse järelduseni. Argumendid, mis kasutavad üldistusi nagu „alati“, „mitte kunagi“, „kõik“, „mitte keegi“ jne, on altid absurdsete järeldusteni taandamisele. **Eksitus peitub argumendis, mida saab absurdini viia – nii et sisuliselt on *reductio ad absurdum* võte eksituse paljastamiseks.**",
-  "logical_form": "Oletame, et P on tõene.\n\nSellest oletusest tuleta, et Q on tõene.\n\nTuleta samuti, et Q on väär.\n\nSeega järeldub P-st nii Q kui ka mitte-Q (vastuolu, mis on paratamatult väär).\n\nSeega peab P ise olema väär.",
+  "logical_form": "Oletame, et P on tõene.\n\nSellest oletusest tuleta, et Q on tõene.\n\nTuleta samuti, et Q on väär.\n\nSeega järeldub P-st nii Q kui ka mitte-Q (vastuolu, mis on paratamatult väär).\n\nSeega peab P ise väär olema.",
   "examples": [
     {
       "example": "Mul on homme operatsioon, nii et palun palvetage minu eest. Kui piisavalt palju inimesi minu eest palvetab, kaitseb Jumal mind kahju eest ja hoolitseb selle eest, et mu operatsioon õnnestuks ja ma kiiresti paraneksin.",
@@ -16,6 +16,6 @@
       "explanation": "Kõigepealt oletame, et eeldus on tõene: kui igaüks elaks oma elu *täpselt* nii, nagu Jeesus elas oma elu, oleks maailm imeilus paik. Kui see oleks tõsi, rändaks sellel maal linnast linna 7 miljardit inimest, kes elatuksid teiste heategevusest ja jutlustaksid Jumalast (ilma et keegi kuulaks). Kui keegi rikkust ei looks, ei oleks kelleltki heategevust saada – oleks lihtsalt 7 miljardit inimest, kes kõik püüavad üksteisele Jumalast rääkida. Mõne nädala pärast nälgiksid kõik lõpuks surnuks. See maailm võiks olla imeilus paik raisakotkastele ja tõukudele, kes toituvad kõigist Jeesuse-wannabe'dest, kuid inimese vaatenurgast kaugel imeilusast maailmast. Kuna maailm ei saa olla korraga imeilus ja kohutav paik, on väide väär."
     }
   ],
-  "exceptions": "Vaata kindlasti ka *[äärmustesse viimise](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Extremes)* eksitust.",
+  "exceptions": "Vaata kindlasti ka *[äärmuseni viimise](https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Extremes)* eksitust.",
   "tips": ""
 }

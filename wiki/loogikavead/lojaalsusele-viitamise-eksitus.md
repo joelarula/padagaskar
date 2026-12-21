@@ -39,7 +39,7 @@ Seega ei sea X lojaalsusest väidet Z kahtluse alla.
 >
 > Liberaalne sõber: keeldub allikat otsimast, sest see „kõlab nagu midagi, mida [see konservatiiv] ütleks“.
 
-**Selgitus:** Kuigi mu liberaalne sõber ei nõudnud, et tsitaat oleks tõene, keeldus ta seda oma ideoloogilisele seisukohale lojaalsusest edasi uurimast. Nii poliitikas kui ka religioonis aktsepteerivad või lükkavad inimesed sotsiaalmeedias teavet kriitikavabalt tagasi, lähtudes lojaalsusest oma ideoloogiale. Need on kaudsed, mitte otsesed argumendid. Vihjatakse, et kuna teave on inimese ideoloogiaga kooskõlas / sellega vastuolus, peab see olema tõene/väär. See on konkreetsele argumendile rakendatud kinnituskalde vorm.
+**Selgitus:** Kuigi mu liberaalne sõber ei nõudnud, et tsitaat oleks tõene, keeldus ta seda oma ideoloogilisele seisukohale lojaalsusest edasi uurimast. Nii poliitikas kui ka religioonis aktsepteerivad või lükkavad inimesed sotsiaalmeedias teavet kriitikavabalt tagasi, lähtudes lojaalsusest oma ideoloogiale. Need on kaudsed, mitte otsesed argumendid. Vihjatakse, et kuna teave on inimese ideoloogiaga kooskõlas / sellega vastuolus, peab see tõene/väär olema. See on konkreetsele argumendile rakendatud kinnituskalde vorm.
 
 **Erand:** Eksitust ei ole, kui inimene väidab, et järgib kedagi või toetab teda lojaalsusest; eksitus pannakse toime siis, kui lojaalsust võetakse tõesusväite hindamisel arvesse.
 

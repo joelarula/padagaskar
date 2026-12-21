@@ -35,7 +35,7 @@ Seega X ei ole.
 >
 > Seega ei ole meil bioloogilist kalduvust mitme seksuaalpartneri poole.
 
-**Selgitus:** Kuigi moraalselt võttes võivad abielurikkumine ja naistemehelikkus olla väärad, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Teisisõnu: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse. Pane tähele ka seda, et moraalseid otsustusi väljendatakse sagedamini faktidena (nt „naistemehelikkus on väär“) kui „peab“-väidetena (nt „naistemehelikkus peaks olema väär“). See paneb inimesi naturalistlikku ja moralistlikku eksitust segi ajama.
+**Selgitus:** Kuigi moraalselt võttes võivad abielurikkumine ja naistemehelikkus väärad olla, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Teisisõnu: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse. Pane tähele ka seda, et moraalseid otsustusi väljendatakse sagedamini faktidena (nt „naistemehelikkus on väär“) kui „peab“-väidetena (nt „naistemehelikkus peaks väär olema“). See paneb inimesi naturalistlikku ja moralistlikku eksitust segi ajama.
 
 **Näide 2:**
 
@@ -43,7 +43,7 @@ Seega X ei ole.
 >
 > Seega ei saa see kuidagi olla osa meie loomusest.
 
-**Selgitus:** Kuigi moraalselt võttes võib teiste vastu õel olemine olla väär, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Jällegi: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse.
+**Selgitus:** Kuigi moraalselt võttes võib teiste vastu õel olemine väär olla, ei ole sellel mingit mõju soovi või vajaduse bioloogilisele küljele. Jällegi: see, mida me (moraalinormide kohaselt) tegema ei peaks, ei ole tingimata sama, mida meid bioloogiliselt tegema mõjutatakse.
 
 **Erand:** Kindlasti võib esitada argumendi, et „peab“ on sama mis „on“, kuid seda lihtsalt ei saa eeldada.
 

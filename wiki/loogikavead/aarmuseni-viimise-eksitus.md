@@ -3,41 +3,40 @@ allikad:
   - "https://www.logicallyfallacious.com/logicalfallacies/Appeal-to-Extremes"
 loogikavea_nimi: "Äärmustesse viimise eksitus"
 ingliskeelne_nimi: "Appeal to Extremes"
+ladinakeelne_nimi: "reductio ad extremum"
 keel: "eesti"
 ---
 
-# Äärmustesse viimise eksitus
+# Äärmusesse viimise eksitus
 
 *Ingliskeelne nimetus: Appeal to Extremes*
 
 **Kirjeldus:**
-Ekslik katse muuta mõistlik argument absurdseks, viies argumendi äärmusteni. Pane tähele, et see ei ole kehtiv *reductio ad absurdum*.
+Äärmusesse viimise eksitus on katse muuta mõistlik argument absurdseks, viies argument äärmuseni. Pane aga tähele, et see ei ole sama mis *reductio ad absurdum*.
 
 **Loogiline vorm:**
 
-Kui X on tõene, siis peab ka Y olema tõene (kus Y on X-i äärmus).
+Kui X on tõene, siis peab ka Y tõene olema (kus Y on X-i äärmus).
 
 **Näide 1:**
 
-> Need skaudid ei saanud kuidagi kõiki neid küpsisekaste ühe tunniga maha müüa. Kui nad seda tegid, pidid nad teenima ühe tunniga 500 dollarit, mis 8-tunnise tööpäeva põhjal teeb üle miljoni dollari aastas. See on rohkem, kui teenib enamik juriste, arste ja edukaid ärimehi!
+> Siin ei ole vähimatki võimalust, et gaidid müüsid kõik need küpsisekarbid ühe tunniga maha. Kui nad seda oleksid teinud, teeniksid nad ühe tunniga 500 dollarit, mis teeb kaheksa tundi tööpäevas, rohkem kui miljon dollarit aastas. Seda on rohkem, kui teenib enamik juriste, arste ja edukaid ärimehi!
 
-**Selgitus:** Skaudid töötasid ainult ühe tunni – mitte 40 tundi nädalas terve aasta. Äärmuse pakkumine viib absurdse järelduseni, et skaudid on maailma kõige paremini tasustatud inimeste seas. Rääkimata sellest, et tööd tegi terve salk, mitte üks tüdruk.
+**Selgitus:** Gaidid töötasid ainult ühe tunni – mitte 40 tundi nädalas terve aasta. Äärmuse pakkumine viib absurdse järelduseni, et gaidid on maailma kõige paremini tasustatud inimeste seas. Rääkimata sellest, et tööd tegi terve salk, mitte üks tüdruk.
 
 **Näide 2:**
 
-> Ära unusta Jumala käsku: „Sa ei tohi tappa.“ Suuvett kasutades tapad 99,9% halba hingeõhku põhjustavatest bakteritest. Valmistu põrguks.
+> Ära unusta Jumala käsku: „Sina ei pea mitte tapma.“ Kasutades suuvett, tapad 99,9 protsenti halba hingeõhku põhjustavatest bakteritest. Valmistu põrguks.
 
-**Selgitus:** On ebatõenäoline, et Jumal pidas seda käsku andes silmas suuvett, aga kui pidas, siis oleme kõik hukas (vähemalt need meist, kelle hingeõhk on värske).
+**Selgitus:** On üsna ebatõenäoline, et Jumal pidas silmas suuvettm kui ta andis selle käsu, aga kui ta pidas, siis oleme me kõik omadega hukas (vähemalt see osa meist, kelle hingeõhk on värske).
 
-**Erand:** See eksitus on ühe argumenteerimise suurima võtte, *reductio ad absurdum*'i ehk argumendi absurdini viimise väärkasutus. Erinevus seisneb selles, kus absurdsus tegelikult asub – kas argumendis endas või selle inimese arutluses, kes püüab argumenti absurdseks näidata.
+**Erand:**  Antud eksitus esindab ühe parima argumenteerimisvõtte - *reductio ad absurdum*'i ehk argumendi absurdini viimine - väärkasutust. Erinevus seisneb selles, kus asub absurd – kas argumendis endas või selle inimese arutluses, kes püüab argumenti absurdsena näidata.
 
-Siin on näide argumendist, mis on õigustatult absurdini viimise teel vääraks tõestatud.
+Siin on näide argumendist, mis on absurdini viimise teel õigesti kummutatud.
 
 Suur Tony: Mida rohkem trenni teed, seda tugevamaks saad!
 
-Nohik Ned: Tegelikult, kui sa lihtsalt teeksid trenni ja ei lõpetakski, kukuksid sa surnult maha. Trenni tegemisel on piir. Mingist hetkest muutub trenn liigseks ja teeb rohkem kahju kui kasu.
+Nohik Ned: Tegelikult, kui sa teeksid aina rohkem trenni ja ei lõpetaks, kukuksid sa surnult maha. Trenni tegemisel on piir. Mingist hetkest muutub trenn liigseks ja põhjustab rohkem kahju kui kasu.
 
-**Nipp:** Inimesed ütlevad väga sageli rumalaid asju. Mõnikord on lihtne nende argumente absurdini viia, kuid pea meeles, et enamasti peaks sinu eesmärk olema diplomaatia, mitte teise inimese rumalana näitamine. Eriti abikaasaga suheldes – kui sulle just väga ei meeldi diivanil magada.
+**Nipp:** Inimesed kõnelevad üsna sageli rumalusi. Mõnikord on lihtne nende argumente absurdini viia, kuid pea meeles, et enamasti peaks sinu eesmärk olema diplomaatia, mitte teise isiku naeruvääristamine. Eriti oma kaasaga suheldes – kui sulle just väga ei meeldigi diivanil magada.
 
-**Viited:**
-- This a logical fallacy frequently used on the Internet. No academic sources could be found.

@@ -31,7 +31,7 @@ Internetist võib leida palju niinimetatud loogikavigu, mis ei vasta ühele või
 
 **Kadedusele viitamine** (*Appeal to Envy*, argumentum ad invidiam): püüd veenda kedagi kadedaks tehes, mitte tõenditega. See eksitus ei ole piisavalt levinud ja pealegi ei ole teadliku veenmisvõtte puhul vaidleja poolt tegemist arutlusveaga.
 
-**Saladusele viitamine** (*Appeal to Mystery*): argument pakub seletuse asemel väite, et seletust ei saagi olla, s.t et seletatav fakt on seletamatu. Ma ei pea seda arutlusveaks, sest ei väideta, et saladuse tõttu peab argument olema tõene või väär. On asju, mida ei saa (praegu) seletada. Kui väidame, et kuna seda ei saa seletada, peab see olema tõene, siis viitame teadmatusele.
+**Saladusele viitamine** (*Appeal to Mystery*): argument pakub seletuse asemel väite, et seletust ei saagi olla, s.t et seletatav fakt on seletamatu. Ma ei pea seda arutlusveaks, sest ei väideta, et saladuse tõttu peab argument tõene olema või väär. On asju, mida ei saa (praegu) seletada. Kui väidame, et kuna seda ei saa seletada, peab see tõene olema, siis viitame teadmatusele.
 
 **Privaatsusele viitamine** (*Appeal to Privacy*): keeldumine teemat arutelule avamast, kuna seda peetakse „privaatseks“ ja seega vaikimisi vastuvõetavaks. Mõnikord nimetatakse seda ka „Pole sinu asi“ eksituseks. Ma ei näe siin arutlusviga. Kui teema on isiklik või privaatne, siis on see seda selle inimese jaoks. Pealegi ei ole see piisavalt levinud.
 
@@ -177,7 +177,7 @@ Internetist võib leida palju niinimetatud loogikavigu, mis ei vasta ühele või
 
 **Sherlock Holmesi eksitus** (*Sherlock Holmes Fallacy*): pea meeles, et Sherlock Holmes oli väljamõeldud tegelane, isegi kui ta põhines päris inimesel. Tema deduktsioonimeetodit sõnastati sageli nii: „Kui oled võimatu välistanud, peab see, mis järele jääb, olgu kui ebatõenäoline tahes, olema tõde.“ Päriselus on sellel meetodil palju vigu. See väide ei ole argumenteerimises levinud.
 
-**Kavalad vihjed** (*Sly Suggestions*): vihjamine, et su ideed võivad olla tõesed, ilma kindlaid väiteid esitamata, mida saaks ümber lükata. „Sina võid olla meie järgmine miljonär! Telli lihtsalt see teenus ja saad teada, kas oled või mitte.“ See on turundustrikk, mida argumenteerimises tavaliselt ei kasutata.
+**Kavalad vihjed** (*Sly Suggestions*): vihjamine, et su ideed võivad tõesed olla, ilma kindlaid väiteid esitamata, mida saaks ümber lükata. „Sina võid olla meie järgmine miljonär! Telli lihtsalt see teenus ja saad teada, kas oled või mitte.“ See on turundustrikk, mida argumenteerimises tavaliselt ei kasutata.
 
 **Hapud viinamarjad** (*Sour Grapes*): millegi halvustamine lihtsalt sellepärast, et sa seda saada ei saa. „Su uus Lamborghini on okei, aga istmed on liiga madalal. Mina eelistan oma Chevyt.“ Argumenteerimises tavaliselt ei kasutata.
 

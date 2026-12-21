@@ -13,7 +13,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Modal (Scope) Fallacy, fallacy of modal logic, misconditionalization, fallacy of neccessity*
 
 **Kirjeldus:**
-*Modaalloogika* uurib viise, kuidas väited võivad olla tõesed või väärad; kõige tavalisemad on *paratamatus* ja *võimalikkus*. Mõned väited on paratamatult tõesed/väärad, teised võimalikult tõesed/väärad. Lühidalt: modaalne eksitus seisneb formaalse argumendi kehtetuks muutmises, ajades segi selle *ulatuse*, mis on tegelikult paratamatu või võimalik.
+*Modaalloogika* uurib viise, kuidas väited võivad tõesed olla või väärad; kõige tavalisemad on *paratamatus* ja *võimalikkus*. Mõned väited on paratamatult tõesed/väärad, teised võimalikult tõesed/väärad. Lühidalt: modaalne eksitus seisneb formaalse argumendi kehtetuks muutmises, ajades segi selle *ulatuse*, mis on tegelikult paratamatu või võimalik.
 
 **Loogiline vorm:**
 

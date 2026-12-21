@@ -11,7 +11,7 @@ keel: "eesti"
 *Ingliskeelne nimetus: Denying a Conjunct*
 
 **Kirjeldus:**
-Formaalne eksitus, mille esimene eeldus väidab, et vähemalt üks kahest *konjunktist* on väär, ja mille järeldus on, et teine konjunkt peab olema tõene.
+Formaalne eksitus, mille esimene eeldus väidab, et vähemalt üks kahest *konjunktist* on väär, ja mille järeldus on, et teine konjunkt peab tõene olema.
 
 **Loogiline vorm:**
 

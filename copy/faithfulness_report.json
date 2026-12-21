@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T20:05:11.252Z",
+  "generated": "2026-12-21T21:14:50.957Z",
   "summary": {
     "checked": 237,
     "pass": 216,
@@ -9,24 +9,25 @@
     "raw_machine_translation": 146,
     "missing_pages": [],
     "issue_counts": {
-      "INTRO_PAGE_NO_SOURCE_TEXT": 1,
+      "NUMBERS_CHANGED": 10,
       "OLD_SOURCE_URL": 11,
-      "TOO_LONG": 1,
-      "NUMBERS_CHANGED": 9
+      "TOO_LONG": 1
     }
   },
   "pages": [
     {
-      "file": "aarmustesse-viimise-eksitus.md",
-      "title_ee": "Äärmustesse viimise eksitus",
+      "file": "aarmuseni-viimise-eksitus.md",
+      "title_ee": "Äärmuseni viimise eksitus",
       "title_en": "Appeal to Extremes",
       "source": "Appeal-to-Extremes.json",
       "raw_machine_translation": false,
-      "status": "PASS",
+      "status": "WARN",
       "examples": "2/2",
-      "length_ratio": 1.02,
+      "length_ratio": 1.05,
       "errors": [],
-      "warnings": [],
+      "warnings": [
+        "NUMBERS_CHANGED (8)"
+      ],
       "english_samples": []
     },
     {
@@ -148,14 +149,15 @@
     },
     {
       "file": "argumendid.md",
+      "title_ee": "Argumendid (sissejuhatus)",
+      "title_en": "Arguments",
       "source": "Arguments.json",
-      "status": "WARN",
+      "raw_machine_translation": false,
+      "status": "PASS",
       "examples": "0/0",
-      "length_ratio": null,
+      "length_ratio": 1.03,
       "errors": [],
-      "warnings": [
-        "INTRO_PAGE_NO_SOURCE_TEXT"
-      ],
+      "warnings": [],
       "english_samples": []
     },
     {

@@ -22,7 +22,7 @@ Kui hirmu, mis ei põhine tõenditel ega mõistusel, kasutatakse peamise motivaa
 
 Kui sa ei aktsepteeri X-i tõesena, juhtub sinuga midagi kohutavat.
 
-Seega peab X olema tõene.
+Seega peab X tõene olema.
 
 **Näide 1:**
 

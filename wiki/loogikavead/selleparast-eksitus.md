@@ -8,7 +8,7 @@ keel: "eesti"
 
 # Sellepärast-eksitus
 
-(tuntud ka kui: usalda mind, ema teab kõige paremini, sellepärast, et mina ütlesin, küll sa näed)
+(tuntud ka kui: usalda mind; ema teab kõige paremini; sellepärast, et mina ütlesin; küll sa näed)
 
 *Ingliskeelsed nimetused: Just Because Fallacy, trust me, mother knows best fallacy, because I said so, you’ll see*
 

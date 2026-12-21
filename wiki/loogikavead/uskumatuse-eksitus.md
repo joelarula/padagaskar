@@ -13,7 +13,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Argument from Incredulity, argument from personal astonishment, argument from personal incredulity, personal incredulity*
 
 **Kirjeldus:**
-Järeldamine, et kuna sa ei suuda või keeldud midagi uskumast, ei saa see olla tõene, on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* spetsiifiline vorm.
+Järeldamine, et kuna sa ei suuda või keeldud midagi uskumast, ei saa see tõene olla, on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](teadmatusel-pohinev-argument.md)* spetsiifiline vorm.
 
 **Loogiline vorm:**
 
@@ -41,7 +41,7 @@ Isik 2 järeldab ilma muu põhjuseta peale selle, et ta ei suuda või keeldub se
 
 **Näide (Eesti):**
 
-> „Ma lihtsalt ei suuda uskuda, et inimene arenes miljonite aastate jooksul üherakulistest organismidest. See kõlab täiesti absurdselt! Seega peab evolutsiooniteooria olema vale.“
+> „Ma lihtsalt ei suuda uskuda, et inimene arenes miljonite aastate jooksul üherakulistest organismidest. See kõlab täiesti absurdselt! Seega peab evolutsiooniteooria vale olema.“
 
 **Selgitus:** See, et evolutsiooniprotsess on keeruline ja raskesti hoomatav, ei muuda seda valeks. Uskumatus ei ole teaduslik ega loogiline tõend teooria vastu.
 

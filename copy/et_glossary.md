@@ -13,6 +13,8 @@
 | fallacy | eksitus / loogikaviga | pealkirjades „… eksitus“ |
 | Appeal to X | X-le viitamise eksitus | nt „Populaarsusele viitamise eksitus“ |
 | Therefore, … | Seega … | loogilistes vormides |
+| proven false, refuted | kummutatud | nt „argument on absurdini viimise teel kummutatud“; mitte „vääraks tõestatud“ |
+| Appeal to Extremes | Äärmuseni viimise eksitus | mitte „äärmustesse“ |
 | Person 1 / Person A | Isik 1 / Isik A | |
 | claim | väide | |
 | argument / arguer | argument / vaidleja | |

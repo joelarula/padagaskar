@@ -6,7 +6,7 @@
     "isiklikust uskumatusest lähtuv argument",
     "isiklik uskumatus"
   ],
-  "description": "Järeldamine, et kuna sa ei suuda või keeldud midagi uskumast, ei saa see olla tõene, on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* spetsiifiline vorm.",
+  "description": "Järeldamine, et kuna sa ei suuda või keeldud midagi uskumast, ei saa see tõene olla, on ebatõenäoline või argument peab olema vigane. See on *[teadmatusel põhineva argumendi](https://www.logicallyfallacious.com/logicalfallacies/Argument-from-Ignorance)* spetsiifiline vorm.",
   "logical_form": "Isik 1 esitab väite.\n\nIsik 2 ei suuda väidet uskuda.\n\nIsik 2 järeldab ilma muu põhjuseta peale selle, et ta ei suuda või keeldub seda uskumast, et väide on väär või ebatõenäoline.",
   "examples": [
     {
@@ -20,7 +20,7 @@
   ],
   "local_examples": [
     {
-      "example": "„Ma lihtsalt ei suuda uskuda, et inimene arenes miljonite aastate jooksul üherakulistest organismidest. See kõlab täiesti absurdselt! Seega peab evolutsiooniteooria olema vale.“",
+      "example": "„Ma lihtsalt ei suuda uskuda, et inimene arenes miljonite aastate jooksul üherakulistest organismidest. See kõlab täiesti absurdselt! Seega peab evolutsiooniteooria vale olema.“",
       "explanation": "See, et evolutsiooniprotsess on keeruline ja raskesti hoomatav, ei muuda seda valeks. Uskumatus ei ole teaduslik ega loogiline tõend teooria vastu."
     }
   ],

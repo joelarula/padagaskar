@@ -43,7 +43,7 @@ Seega mõned Z on Y.
 >
 > Seega elavad mõned leprechaunid metsas.
 
-**Selgitus:** Mõlemas näites tehakse eksitus, sest meil on kaks üldist eeldust ja osaline järeldus – kuid näite 1 järeldus tundub ju mõistlik? **See, et järeldus *võib* olla tõene, ei tähenda, et selle saamiseks kasutatud loogika oli kehtiv.** Just nii panevad SAT- ja GRE-testid meid ära ning tehniliselt on ülaltoodud näites vistrikud *kõigil* lapsehoidjate klubi liikmetel, mitte ainult *mõnel*.
+**Selgitus:** Mõlemas näites tehakse eksitus, sest meil on kaks üldist eeldust ja osaline järeldus – kuid näite 1 järeldus tundub ju mõistlik? **See, et järeldus *võib* tõene olla, ei tähenda, et selle saamiseks kasutatud loogika oli kehtiv.** Just nii panevad SAT- ja GRE-testid meid ära ning tehniliselt on ülaltoodud näites vistrikud *kõigil* lapsehoidjate klubi liikmetel, mitte ainult *mõnel*.
 
 Vaata nüüd teist näidet. Vorm on sama, kuid kui kasutame klasse, millel (enamiku inimeste jaoks ilmselgelt) ei ole liikmeid (leprechaunid), näeme, et tulemuseks on väär järeldus.
 

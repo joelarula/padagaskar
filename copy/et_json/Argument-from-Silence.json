@@ -3,7 +3,7 @@
   "title": "Vaikuse eksitus",
   "aka": [],
   "description": "Järelduse tegemine vastase vaikimise põhjal, kui vastane keeldub mis tahes põhjusel tõendeid esitamast.",
-  "logical_form": "Isik 1 väidab, et X on tõene, ja jääb seejärel vait.\n\nIsik 2 järeldab seejärel, et X peab olema tõene.",
+  "logical_form": "Isik 1 väidab, et X on tõene, ja jääb seejärel vait.\n\nIsik 2 järeldab seejärel, et X peab tõene olema.",
   "examples": [
     {
       "example": "Jay: Mees, kus mu autovõtmed on?\n\nVaikne Bob: (ei ütle midagi)\n\nJay: Ma TEADSIN, et sa võtsid need!",

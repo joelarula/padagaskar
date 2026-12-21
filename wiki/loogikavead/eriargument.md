@@ -16,7 +16,7 @@ keel: "eesti"
 *Ingliskeelsed nimetused: Ad Hoc Rescue, making stuff up, MSU fallacy*
 
 **Kirjeldus:**
-Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski olla tõene ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.
+Väga sageli tahame meeleheitlikult, et meil oleks õigus, ja hoiame teatud uskumustest kinni vaatamata mis tahes vastupidistele tõenditele. Selle tulemusena hakkame välja mõtlema vabandusi, miks meie uskumus võiks siiski tõene olla ja on endiselt tõene, hoolimata sellest, et meil ei ole väljamõeldu kohta mingeid tegelikke tõendeid.
 
 **Loogiline vorm:**
 

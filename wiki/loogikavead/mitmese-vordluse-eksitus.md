@@ -13,7 +13,7 @@ keel: "eesti"
 **Kirjeldus:**
 Väide, et ootamatud trendid, mis tekivad suure muutujate arvuga andmestikus puhtalt juhuslikult, on tähenduslikud.
 
-Induktiivsete argumentide puhul on alati võimalus, et järeldus võib olla väär hoolimata eelduste tõesusest. Seda nimetatakse sageli „usaldusnivooks“. Igas uuringus või küsitluses on usaldusnivoo alla 100%. Kui usaldusnivoo on 95%, on ühel 20-st sarnasest uuringust väär järeldus. Kui teed mitu võrdlust (kas samas uuringus või võrreldes mitut uuringut), näiteks 20 või rohkem, kus usaldusnivoo on 95%, saad tõenäoliselt väära järelduse. Eksituseks muutub see siis, kui seda väära järeldust peetakse oluliseks, mitte statistiliseks tõenäosuseks.
+Induktiivsete argumentide puhul on alati võimalus, et järeldus võib väär olla hoolimata eelduste tõesusest. Seda nimetatakse sageli „usaldusnivooks“. Igas uuringus või küsitluses on usaldusnivoo alla 100%. Kui usaldusnivoo on 95%, on ühel 20-st sarnasest uuringust väär järeldus. Kui teed mitu võrdlust (kas samas uuringus või võrreldes mitut uuringut), näiteks 20 või rohkem, kus usaldusnivoo on 95%, saad tõenäoliselt väära järelduse. Eksituseks muutub see siis, kui seda väära järeldust peetakse oluliseks, mitte statistiliseks tõenäosuseks.
 
 Sellest eksitusest saab üle õigete testimismeetodite ja -protseduuridega, mis jäävad väljapoole selle raamatu ulatust.
 

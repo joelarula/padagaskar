@@ -22,7 +22,7 @@ Väitmine, et argument on vigane, osutades sellele, et argumendi esitaja ei käi
 
 Isik 1 väidab, et Y on tõene, kuid isik 1 käitub nii, nagu Y ei oleks tõene.
 
-Seega ei saa Y olla tõene.
+Seega ei saa Y tõene olla.
 
 **Näide 1:**
 

@@ -29,7 +29,7 @@ Seega on Y tõene.
 
 **Näide 2:**
 
-> Kuidas sa saad tema väidet üldse eitada? William kirjutas terve raamatu, püüdes selgitada, miks ta arvab, et tema väide on tõene. Seega peab see olema tõene.
+> Kuidas sa saad tema väidet üldse eitada? William kirjutas terve raamatu, püüdes selgitada, miks ta arvab, et tema väide on tõene. Seega peab see tõene olema.
 
 **Selgitus:** See, et William tegi oma väite tõestamiseks *märkimisväärse pingutuse*, ei tähenda, et ta selle tõestas.
 

@@ -28,7 +28,7 @@ Tuleta samuti, et Q on väär.
 
 Seega järeldub P-st nii Q kui ka mitte-Q (vastuolu, mis on paratamatult väär).
 
-Seega peab P ise olema väär.
+Seega peab P ise väär olema.
 
 **Näide 1:**
 
@@ -42,7 +42,7 @@ Seega peab P ise olema väär.
 
 **Selgitus:** Kõigepealt oletame, et eeldus on tõene: kui igaüks elaks oma elu *täpselt* nii, nagu Jeesus elas oma elu, oleks maailm imeilus paik. Kui see oleks tõsi, rändaks sellel maal linnast linna 7 miljardit inimest, kes elatuksid teiste heategevusest ja jutlustaksid Jumalast (ilma et keegi kuulaks). Kui keegi rikkust ei looks, ei oleks kelleltki heategevust saada – oleks lihtsalt 7 miljardit inimest, kes kõik püüavad üksteisele Jumalast rääkida. Mõne nädala pärast nälgiksid kõik lõpuks surnuks. See maailm võiks olla imeilus paik raisakotkastele ja tõukudele, kes toituvad kõigist Jeesuse-wannabe'dest, kuid inimese vaatenurgast kaugel imeilusast maailmast. Kuna maailm ei saa olla korraga imeilus ja kohutav paik, on väide väär.
 
-**Erand:** Vaata kindlasti ka *[äärmustesse viimise](aarmustesse-viimise-eksitus.md)* eksitust.
+**Erand:** Vaata kindlasti ka *[äärmuseni viimise](aarmuseni-viimise-eksitus.md)* eksitust.
 
 **Viited:**
 - Eemeren, F. H. van, Garssen, B., & Meuffels, B. (2009). *Fallacies and Judgments of Reasonableness: Empirical Research Concerning the Pragma-Dialectical Discussion Rules*. Springer Science & Business Media.

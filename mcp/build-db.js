@@ -9,6 +9,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { DatabaseSync } from 'node:sqlite';
+import { parseWikiEt } from './wiki-et.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -17,7 +18,8 @@ const ROOT_DIR = path.resolve(__dirname, '..');
 const COPY_JSON_DIR = path.join(ROOT_DIR, 'copy', 'json');
 const WIKI_DIR = path.join(ROOT_DIR, 'wiki', 'loogikavead');
 const CACHE_DIR = path.join(ROOT_DIR, 'copy', 'translated_json');
-// Curated, faithfulness-checked translations (preferred over the older machine cache).
+// Older curated translations. The wiki .md pages are the master Estonian text;
+// et_json is only a fallback for a fallacy that has no wiki page.
 const ET_DIR = path.join(ROOT_DIR, 'copy', 'et_json');
 const DB_PATH = path.join(__dirname, 'fallacies.db');
 
@@ -75,6 +77,7 @@ export function buildDatabase() {
       exceptions_et TEXT,
       tips_en TEXT,
       tips_et TEXT,
+      notes_et TEXT,
       source_url TEXT,
       image_url TEXT,
       wiki_file TEXT,
@@ -162,14 +165,14 @@ export function buildDatabase() {
       description_en, description_et,
       logical_form_en, logical_form_et,
       exceptions_en, exceptions_et,
-      tips_en, tips_et,
+      tips_en, tips_et, notes_et,
       source_url, image_url, wiki_file
     ) VALUES (
       ?, ?, ?, ?,
       ?, ?,
       ?, ?,
       ?, ?,
-      ?, ?,
+      ?, ?, ?,
       ?, ?, ?
     )
   `);
@@ -203,9 +206,11 @@ export function buildDatabase() {
     const wikiEntry = wikiBySlug.get(slugKey);
 
     let et = null;
-    const etPath = path.join(ET_DIR, jf);
-    if (fs.existsSync(etPath)) {
-      et = JSON.parse(fs.readFileSync(etPath, 'utf-8'));
+    if (wikiEntry) {
+      et = parseWikiEt(wikiEntry.body, wikiEntry.frontmatter);
+    } else {
+      const etPath = path.join(ET_DIR, jf);
+      if (fs.existsSync(etPath)) et = JSON.parse(fs.readFileSync(etPath, 'utf-8'));
     }
     const pick = (curated, ...fallbacks) =>
       (curated && String(curated).trim()) ? curated : (fallbacks.find(v => v && String(v).trim()) || '');
@@ -221,7 +226,7 @@ export function buildDatabase() {
 
     const title_en = enData.title || '';
     const title_et = pick(et && et.title, wikiEntry && wikiEntry.frontmatter.loogikavea_nimi, etData && etData.title_et, title_en);
-    const latin_name = enData.latin_name || (wikiEntry && wikiEntry.frontmatter.ladinakeelne_nimi) || '';
+    const latin_name = (et && et.latin_name) || enData.latin_name || '';
     const description_en = enData.description || '';
     const description_et = pick(et && et.description, etData && etData.description_et, descWiki);
     const logical_form_en = enData.logical_form || '';
@@ -230,6 +235,7 @@ export function buildDatabase() {
     const exceptions_et = pick(et && et.exceptions, etData && etData.exceptions_et);
     const tips_en = enData.tips || '';
     const tips_et = pick(et && et.tips, etData && etData.tips_et);
+    const notes_et = (et && (et.notes || et.local_notes)) || '';
     const source_url = enData.source_url || '';
     const image_url = enData.image_url || '';
     const wiki_file = wikiEntry ? wikiEntry.filename : null;
@@ -247,6 +253,7 @@ export function buildDatabase() {
       exceptions_et,
       tips_en,
       tips_et,
+      notes_et,
       source_url,
       image_url,
       wiki_file
@@ -289,10 +296,11 @@ export function buildDatabase() {
       }
     }
 
-    // Estonian-only examples added on top of the originals (rendered as "Näide (Eesti)")
-    if (et && et.local_examples) {
+    // Estonian-only examples: numbered ones past the original count, then "Näide (Eesti)"
+    if (et) {
       const base = (enData.examples || []).length;
-      et.local_examples.forEach((lx, j) => {
+      const extra = [...(et.examples || []).slice(base), ...(et.local_examples || [])];
+      extra.forEach((lx, j) => {
         insertExampleStmt.run(fallacyId, base + j + 1, '', '', lx.example || '', lx.explanation || '', 1);
       });
     }

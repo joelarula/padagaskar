@@ -7,7 +7,7 @@
     "rahale viitamine"
   ],
   "description": "Järeldamine, et argumendi tõeväärtus on tõene või väär argumendi autori majandusliku seisu või tõega seotud rahalise väärtuse põhjal. *Vaesusele viitamine* on see, kui tõde eeldatakse rikkuse puudumise põhjal, samas kui *rikkusele viitamine* on see, kui tõde eeldatakse rikkuse külluse põhjal.",
-  "logical_form": "Isik 1 ütleb, et Y on tõene.\n\nIsik 1 on väga rikas.\n\nSeega peab Y olema tõene (rikkusele viitamine) / väär (vaesusele viitamine).",
+  "logical_form": "Isik 1 ütleb, et Y on tõene.\n\nIsik 1 on väga rikas.\n\nSeega peab Y tõene olema (rikkusele viitamine) / väär olema (vaesusele viitamine).",
   "examples": [
     {
       "example": "Mike: Kas sa teadsid, et raamatu „Logically Fallacious“ autor tegi internetis varanduse?\n\nJon: Ja siis?\n\nMike: See tähendab, et see raamat peab olema vinge!",

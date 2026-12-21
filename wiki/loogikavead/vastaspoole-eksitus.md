@@ -19,7 +19,7 @@ Isik 1 väidab X-i.
 
 Isik 1 on vastaspool.
 
-Seega peab X olema väär.
+Seega peab X väär olema.
 
 **Näide 1:**
 

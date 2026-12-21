@@ -25,7 +25,7 @@
     "vox populi"
   ],
   "description": "Kui väidet, et enamik või paljud inimesed üldiselt või teatud rühmas aktsepteerivad mingit uskumust tõesena, esitatakse selle väite tõendina. Teise inimese või paljude inimeste uskumuse aktsepteerimine, nõudmata tõendeid selle kohta, miks see inimene uskumust aktsepteerib, on laisk mõtlemine ja ohtlik viis teabe vastuvõtmiseks.",
-  "logical_form": "Paljud inimesed usuvad X-i.\n\nSeega peab X olema tõene.",
+  "logical_form": "Paljud inimesed usuvad X-i.\n\nSeega peab X tõene olema.",
   "examples": [
     {
       "example": "Kuni 16. sajandi lõpuni uskus enamik inimesi, et Maa on universumi keskpunkt. Tol ajal peeti seda piisavaks põhjuseks, et seda tõena aktsepteerida.",

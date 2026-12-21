@@ -7,7 +7,7 @@
     "hirmutamistaktika"
   ],
   "description": "Kui hirmu, mis ei põhine tõenditel ega mõistusel, kasutatakse peamise motivaatorina, et panna teisi aktsepteerima mingit ideed, väidet või järeldust.",
-  "logical_form": "Kui sa ei aktsepteeri X-i tõesena, juhtub sinuga midagi kohutavat.\n\nSeega peab X olema tõene.",
+  "logical_form": "Kui sa ei aktsepteeri X-i tõesena, juhtub sinuga midagi kohutavat.\n\nSeega peab X tõene olema.",
   "examples": [
     {
       "example": "Kui me ei päästa suuri autotootjaid, kukub USA majandus kokku. Seega peame autotootjad päästma.",

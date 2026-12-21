@@ -2,7 +2,7 @@
   "file": "konjunkti-eitamine.md",
   "title": "Konjunkti eitamine",
   "aka": [],
-  "description": "Formaalne eksitus, mille esimene eeldus väidab, et vähemalt üks kahest *konjunktist* on väär, ja mille järeldus on, et teine konjunkt peab olema tõene.",
+  "description": "Formaalne eksitus, mille esimene eeldus väidab, et vähemalt üks kahest *konjunktist* on väär, ja mille järeldus on, et teine konjunkt peab tõene olema.",
   "logical_form": "Mitte korraga P ja Q.\n\nMitte P.\n\nSeega Q.\n\nMitte korraga P ja Q.\n\nMitte Q.\n\nSeega P.",
   "examples": [
     {
